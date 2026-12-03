@@ -1,0 +1,291 @@
+{
+ "track": "screening",
+ "development_cycle": "2009-2010",
+ "external_cycle": "2011-2012",
+ "n_dev": 5999,
+ "events_dev": 2176,
+ "n_ext": 5336,
+ "events_ext": 2028,
+ "prevalence_dev": 0.36272712118686445,
+ "prevalence_ext": 0.3800599700149925,
+ "weighted_prevalence_ext_WTMEC2YR": 0.35185808016635794,
+ "selected_model_by_inner_cv_on_dev": "LogisticRegression",
+ "inner_cv_auc_dev": {
+  "LogisticRegression": 0.7325262090677805,
+  "RandomForest": 0.7123460343554598,
+  "XGBoost": 0.7019433705574798,
+  "LightGBM": 0.6976144274324881,
+  "CatBoost": 0.7208732117660913
+ },
+ "youden_threshold_from_dev_oof": 0.43094106196019094,
+ "models": {
+  "LogisticRegression": {
+   "roc_auc": 0.7348012051353602,
+   "average_precision": 0.5769440055999835,
+   "brier": 0.2103181304861943,
+   "log_loss": 0.6095190912961986,
+   "f1": 0.6194535519125683,
+   "sensitivity": 0.6987179487179487,
+   "specificity": 0.658403869407497,
+   "ece": 0.104751188618695,
+   "calibration_slope": 0.9624575026943076,
+   "calibration_intercept": -0.5115962404547949,
+   "calibration_in_the_large": -0.5158164392866397,
+   "roc_auc_ci95_bootstrap": [
+    0.7212674163882191,
+    0.7500881943152575
+   ],
+   "average_precision_ci95_bootstrap": [
+    0.5560916459313242,
+    0.5994875342779465
+   ],
+   "brier_ci95_bootstrap": [
+    0.20581304037354783,
+    0.2146100274770439
+   ],
+   "weighted_roc_auc_WTMEC2YR_descriptive": 0.7106853551674066,
+   "is_selected": true
+  },
+  "RandomForest": {
+   "roc_auc": 0.7203939287698938,
+   "average_precision": 0.5674334034776134,
+   "brier": 0.21040182932716534,
+   "log_loss": 0.6054982437295539,
+   "f1": 0.6138063688822398,
+   "sensitivity": 0.7080867850098619,
+   "specificity": 0.6327085852478839,
+   "ece": 0.07666654323997137,
+   "calibration_slope": 0.753559669906473,
+   "calibration_intercept": -0.37022113013376634,
+   "calibration_in_the_large": -0.38308140474243446,
+   "roc_auc_ci95_bootstrap": [
+    0.7059165728322231,
+    0.734292248306061
+   ],
+   "average_precision_ci95_bootstrap": [
+    0.5460420702795274,
+    0.5924672780098897
+   ],
+   "brier_ci95_bootstrap": [
+    0.20530631850514441,
+    0.2154448534080672
+   ],
+   "weighted_roc_auc_WTMEC2YR_descriptive": 0.7021179490413834,
+   "is_selected": false
+  },
+  "XGBoost": {
+   "roc_auc": 0.7055124120833125,
+   "average_precision": 0.5545632324292793,
+   "brier": 0.21621794762311547,
+   "log_loss": 0.6295473364161189,
+   "f1": 0.5076060848678943,
+   "sensitivity": 0.46893491124260356,
+   "specificity": 0.7678355501813785,
+   "ece": 0.08807792412971911,
+   "calibration_slope": 0.5347195580230377,
+   "calibration_intercept": -0.09753697212337978,
+   "calibration_in_the_large": 0.10973292364613592,
+   "roc_auc_ci95_bootstrap": [
+    0.6909970621397175,
+    0.7205508331514778
+   ],
+   "average_precision_ci95_bootstrap": [
+    0.5330248409738468,
+    0.577868862175426
+   ],
+   "brier_ci95_bootstrap": [
+    0.2100190010914063,
+    0.22177024679358662
+   ],
+   "weighted_roc_auc_WTMEC2YR_descriptive": 0.6821352992340359,
+   "is_selected": false
+  },
+  "LightGBM": {
+   "roc_auc": 0.7061008337924438,
+   "average_precision": 0.5521038371308087,
+   "brier": 0.2220128838592019,
+   "log_loss": 0.6445985140648423,
+   "f1": 0.5781842516172206,
+   "sensitivity": 0.6390532544378699,
+   "specificity": 0.6496372430471584,
+   "ece": 0.10173386101794062,
+   "calibration_slope": 0.504371367093134,
+   "calibration_intercept": -0.3301458429505813,
+   "calibration_in_the_large": -0.3461995821976661,
+   "roc_auc_ci95_bootstrap": [
+    0.6916876694833396,
+    0.7204880911495413
+   ],
+   "average_precision_ci95_bootstrap": [
+    0.5310419893260621,
+    0.577171185308296
+   ],
+   "brier_ci95_bootstrap": [
+    0.21543742912141184,
+    0.2285526666846625
+   ],
+   "weighted_roc_auc_WTMEC2YR_descriptive": 0.6806427468562879,
+   "is_selected": false
+  },
+  "CatBoost": {
+   "roc_auc": 0.7258165012676221,
+   "average_precision": 0.5703976890340816,
+   "brier": 0.21142239630597395,
+   "log_loss": 0.6090286619228603,
+   "f1": 0.6158345519114268,
+   "sensitivity": 0.7268244575936884,
+   "specificity": 0.6115477629987908,
+   "ece": 0.08748144515771283,
+   "calibration_slope": 0.7190853063855254,
+   "calibration_intercept": -0.4027860127545052,
+   "calibration_in_the_large": -0.43737563338978447,
+   "roc_auc_ci95_bootstrap": [
+    0.7115920436888399,
+    0.7393658856123104
+   ],
+   "average_precision_ci95_bootstrap": [
+    0.5485645176973133,
+    0.5956658237877014
+   ],
+   "brier_ci95_bootstrap": [
+    0.20633736744225933,
+    0.21673138839486825
+   ],
+   "weighted_roc_auc_WTMEC2YR_descriptive": 0.703467301193325,
+   "is_selected": false
+  },
+  "Majority": {
+   "roc_auc": 0.5,
+   "average_precision": 0.3800599700149925,
+   "brier": 0.2359148168556942,
+   "log_loss": 0.6647390376600789,
+   "f1": 0.0,
+   "sensitivity": 0.0,
+   "specificity": 1.0,
+   "ece": 0.01733284882812791,
+   "calibration_slope": 0.2092546533568319,
+   "calibration_intercept": -0.37131704506641616,
+   "calibration_in_the_large": 0.07425343428807109,
+   "roc_auc_ci95_bootstrap": [
+    0.5,
+    0.5
+   ],
+   "average_precision_ci95_bootstrap": [
+    0.36712893553223386,
+    0.391304347826087
+   ],
+   "brier_ci95_bootstrap": [
+    0.23238909570851654,
+    0.23920771949588943
+   ],
+   "weighted_roc_auc_WTMEC2YR_descriptive": 0.5,
+   "is_selected": false
+  },
+  "AgeOnly_LR": {
+   "roc_auc": 0.7101591175776134,
+   "average_precision": 0.5697508033703673,
+   "brier": 0.2074755702935547,
+   "log_loss": 0.6009273595385883,
+   "f1": 0.4452012383900929,
+   "sensitivity": 0.35453648915187375,
+   "specificity": 0.8539903264812576,
+   "ece": 0.031216833585974515,
+   "calibration_slope": 1.0045478821285336,
+   "calibration_intercept": 0.12709905616203973,
+   "calibration_in_the_large": 0.1246347135365827,
+   "roc_auc_ci95_bootstrap": [
+    0.6958254256014348,
+    0.7257368146582667
+   ],
+   "average_precision_ci95_bootstrap": [
+    0.547256438087401,
+    0.5924749253063621
+   ],
+   "brier_ci95_bootstrap": [
+    0.2026301619044592,
+    0.2120700656914716
+   ],
+   "weighted_roc_auc_WTMEC2YR_descriptive": 0.68919903630006,
+   "is_selected": false
+  },
+  "AgeBMI_LR": {
+   "roc_auc": 0.7229038324401547,
+   "average_precision": 0.5621797926337753,
+   "brier": 0.2046778876819222,
+   "log_loss": 0.5926737979962652,
+   "f1": 0.45705614567526553,
+   "sensitivity": 0.371301775147929,
+   "specificity": 0.8446191051995163,
+   "ece": 0.043444139500085716,
+   "calibration_slope": 1.018028934215689,
+   "calibration_intercept": 0.14969536961321345,
+   "calibration_in_the_large": 0.13969772956222373,
+   "roc_auc_ci95_bootstrap": [
+    0.7097548953406839,
+    0.7390924502550746
+   ],
+   "average_precision_ci95_bootstrap": [
+    0.5411013748786134,
+    0.5844661749747463
+   ],
+   "brier_ci95_bootstrap": [
+    0.19984044786314076,
+    0.2090576390036957
+   ],
+   "weighted_roc_auc_WTMEC2YR_descriptive": 0.7013214427546248,
+   "is_selected": false
+  }
+ },
+ "selected_minus_AgeBMI_LR_auc": {
+  "mean_paired_bootstrap_delta": 0.012006947326307145,
+  "ci95": [
+   0.006861021351025176,
+   0.017278135203284604
+  ]
+ },
+ "calibration_protocol": {
+  "n_random_half_splits": 50,
+  "summary_by_method": [
+   {
+    "method": "as_is",
+    "split_mean": 24.5,
+    "split_std": 14.57738,
+    "brier_mean": 0.2101,
+    "brier_std": 0.0024,
+    "ece_mean": 0.10561,
+    "ece_std": 0.00235,
+    "calibration_slope_mean": 0.96884,
+    "calibration_slope_std": 0.0355,
+    "calibration_in_the_large_mean": -0.51956,
+    "calibration_in_the_large_std": 0.01088
+   },
+   {
+    "method": "recal_intercept_only",
+    "split_mean": 24.5,
+    "split_std": 14.57738,
+    "brier_mean": 0.20006,
+    "brier_std": 0.00234,
+    "ece_mean": 0.03631,
+    "ece_std": 0.00546,
+    "calibration_slope_mean": 0.96845,
+    "calibration_slope_std": 0.03553,
+    "calibration_in_the_large_mean": -0.00752,
+    "calibration_in_the_large_std": 0.02178
+   },
+   {
+    "method": "recal_slope_intercept",
+    "split_mean": 24.5,
+    "split_std": 14.57738,
+    "brier_mean": 0.20005,
+    "brier_std": 0.00235,
+    "ece_mean": 0.03494,
+    "ece_std": 0.00587,
+    "calibration_slope_mean": 1.01465,
+    "calibration_slope_std": 0.07398,
+    "calibration_in_the_large_mean": -0.00712,
+    "calibration_in_the_large_std": 0.02077
+   }
+  ],
+  "note": "Recalibration parameters fit on one stratified half of the external cycle and evaluated on the other half; split-to-split SD reflects split variability, not a population CI."
+ }
+}

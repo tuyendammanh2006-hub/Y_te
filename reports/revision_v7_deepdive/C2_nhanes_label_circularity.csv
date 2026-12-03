@@ -1,0 +1,3 @@
+variant,defining_features_added,model,auc_cv5_mean,auc_cv5_sd
+features used in benchmark (no BP),,LogReg,0.7384,0.0043
+benchmark features + measured BP (label-defining),"BPXSY_mean,BPXDI_mean",LogReg,0.9703,0.0022

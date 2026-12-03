@@ -1,0 +1,53 @@
+  [diabetes_screening] repeat 1/5 (seed=42)
+    outer 1/5: chọn LogisticRegression (inner AUC 0.8285) -> outer AUC 0.8365
+    outer 2/5: chọn LogisticRegression (inner AUC 0.8320) -> outer AUC 0.8223
+    outer 3/5: chọn LogisticRegression (inner AUC 0.8303) -> outer AUC 0.8297
+    outer 4/5: chọn CatBoost (inner AUC 0.8298) -> outer AUC 0.8320
+    outer 5/5: chọn LogisticRegression (inner AUC 0.8304) -> outer AUC 0.8293
+    xong repeat 1 trong 238.9s | pooled nested AUC=0.8297
+  [diabetes_screening] repeat 2/5 (seed=1042)
+    outer 1/5: chọn LogisticRegression (inner AUC 0.8300) -> outer AUC 0.8307
+    outer 2/5: chọn LogisticRegression (inner AUC 0.8296) -> outer AUC 0.8330
+    outer 3/5: chọn LogisticRegression (inner AUC 0.8299) -> outer AUC 0.8308
+    outer 4/5: chọn LogisticRegression (inner AUC 0.8324) -> outer AUC 0.8210
+    outer 5/5: chọn LogisticRegression (inner AUC 0.8286) -> outer AUC 0.8357
+    xong repeat 2 trong 244.2s | pooled nested AUC=0.8302
+  [diabetes_screening] repeat 3/5 (seed=2042)
+    outer 1/5: chọn LogisticRegression (inner AUC 0.8295) -> outer AUC 0.8324
+    outer 2/5: chọn LogisticRegression (inner AUC 0.8301) -> outer AUC 0.8299
+    outer 3/5: chọn CatBoost (inner AUC 0.8309) -> outer AUC 0.8308
+    outer 4/5: chọn LogisticRegression (inner AUC 0.8313) -> outer AUC 0.8258
+    outer 5/5: chọn LogisticRegression (inner AUC 0.8291) -> outer AUC 0.8335
+    xong repeat 3 trong 237.3s | pooled nested AUC=0.8304
+  [diabetes_screening] repeat 4/5 (seed=3042)
+    outer 1/5: chọn LogisticRegression (inner AUC 0.8309) -> outer AUC 0.8267
+    outer 2/5: chọn LogisticRegression (inner AUC 0.8289) -> outer AUC 0.8351
+    outer 3/5: chọn LogisticRegression (inner AUC 0.8308) -> outer AUC 0.8276
+    outer 4/5: chọn LogisticRegression (inner AUC 0.8321) -> outer AUC 0.8228
+    outer 5/5: chọn LogisticRegression (inner AUC 0.8280) -> outer AUC 0.8386
+    xong repeat 4 trong 240.3s | pooled nested AUC=0.8302
+  [diabetes_screening] repeat 5/5 (seed=4042)
+    outer 1/5: chọn CatBoost (inner AUC 0.8311) -> outer AUC 0.8302
+    outer 2/5: chọn LogisticRegression (inner AUC 0.8303) -> outer AUC 0.8296
+    outer 3/5: chọn LogisticRegression (inner AUC 0.8293) -> outer AUC 0.8341
+    outer 4/5: chọn LogisticRegression (inner AUC 0.8288) -> outer AUC 0.8350
+    outer 5/5: chọn CatBoost (inner AUC 0.8316) -> outer AUC 0.8275
+    xong repeat 5 trong 232.0s | pooled nested AUC=0.8309
+[diabetes/screening/research/strict_v3] status=COMPLETE repeats=5/5
+  ROC-AUC fold-level mean=0.8304 corrected 95% CI=(0.8255, 0.8354)
+Traceback (most recent call last):
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 604, in <module>
+    s = run_repeated_nested_cv(a.disease, a.mode, a.track, a.repeats, resume=not a.no_resume,
+                               cleaning_policy=a.cleaning_policy, grouping_strategy=a.grouping_strategy,
+                               ignore_overrides=a.ignore_overrides,
+                               log=lambda m: print(m, flush=True))
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 434, in run_repeated_nested_cv
+    log(f"  [{tag}] repeat {r}: \u0111� c� checkpoint, b\u1ecf qua")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 607, in <lambda>
+    log=lambda m: print(m, flush=True))
+                  ~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\damma\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u0111' in position 33: character maps to <undefined>

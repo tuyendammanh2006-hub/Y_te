@@ -1,0 +1,77 @@
+  [hypertension] repeat 1/5 (seed=42)
+    outer 1/5: chọn LightGBM (inner AUC 0.5019) -> outer AUC 0.5004
+  [hypertension] repeat 1/5 (seed=42)
+Traceback (most recent call last):
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 440, in run_repeated_nested_cv
+    rec, arr = run_one_repeat(X, y, disease, build, prof["models"], prof["outer"], prof["inner"], seed, log,
+               ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              groups=groups, grouping_strategy=grouping_strategy)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 317, in run_one_repeat
+    log(f"    outer {o + 1}/{outer}: ch\u1ecdn {selected} (inner AUC {inner_mean[selected]:.4f}) "
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        f"-> outer AUC {rec['nested_selected']['roc_auc']:.4f}")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 607, in <lambda>
+    log=lambda m: print(m, flush=True))
+                  ~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\damma\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u1ecd' in position 17: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 604, in <module>
+    s = run_repeated_nested_cv(a.disease, a.mode, a.track, a.repeats, resume=not a.no_resume,
+                               cleaning_policy=a.cleaning_policy, grouping_strategy=a.grouping_strategy,
+                               ignore_overrides=a.ignore_overrides,
+                               log=lambda m: print(m, flush=True))
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 446, in run_repeated_nested_cv
+    log(f"    L\u1ed6I repeat {r}: {e!r}")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 607, in <lambda>
+    log=lambda m: print(m, flush=True))
+                  ~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\damma\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u1ed6' in position 5: character maps to <undefined>
+  [hypertension] repeat 1/5 (seed=42)
+    outer 1/5: chọn LightGBM (inner AUC 0.5019) -> outer AUC 0.5004
+    outer 2/5: chọn XGBoost (inner AUC 0.5001) -> outer AUC 0.5007
+    outer 3/5: chọn RandomForest (inner AUC 0.5012) -> outer AUC 0.4908
+    outer 4/5: chọn RandomForest (inner AUC 0.5007) -> outer AUC 0.4964
+    outer 5/5: chọn XGBoost (inner AUC 0.4998) -> outer AUC 0.5022
+    xong repeat 1 trong 1001.1s | pooled nested AUC=0.4991
+  [hypertension] repeat 2/5 (seed=1042)
+    outer 1/5: chọn LogisticRegression (inner AUC 0.5008) -> outer AUC 0.4912
+    outer 2/5: chọn RandomForest (inner AUC 0.4986) -> outer AUC 0.4995
+    outer 3/5: chọn LightGBM (inner AUC 0.5010) -> outer AUC 0.4999
+    outer 4/5: chọn LightGBM (inner AUC 0.4985) -> outer AUC 0.5003
+    outer 5/5: chọn RandomForest (inner AUC 0.5002) -> outer AUC 0.4976
+    xong repeat 2 trong 924.1s | pooled nested AUC=0.4979
+  [hypertension] repeat 3/5 (seed=2042)
+    outer 1/5: chọn RandomForest (inner AUC 0.5025) -> outer AUC 0.4975
+    outer 2/5: chọn XGBoost (inner AUC 0.5011) -> outer AUC 0.4962
+    outer 3/5: chọn LightGBM (inner AUC 0.5009) -> outer AUC 0.4971
+    outer 4/5: chọn CatBoost (inner AUC 0.5027) -> outer AUC 0.4980
+    outer 5/5: chọn CatBoost (inner AUC 0.5016) -> outer AUC 0.5015
+    xong repeat 3 trong 828.3s | pooled nested AUC=0.4987
+  [hypertension] repeat 4/5 (seed=3042)
+    outer 1/5: chọn XGBoost (inner AUC 0.5004) -> outer AUC 0.5008
+    outer 2/5: chọn LightGBM (inner AUC 0.4994) -> outer AUC 0.5035
+    outer 3/5: chọn LightGBM (inner AUC 0.4988) -> outer AUC 0.5055
+    outer 4/5: chọn LightGBM (inner AUC 0.5000) -> outer AUC 0.4966
+    outer 5/5: chọn LightGBM (inner AUC 0.5019) -> outer AUC 0.4964
+    xong repeat 4 trong 808.9s | pooled nested AUC=0.5004
+  [hypertension] repeat 5/5 (seed=4042)
+    outer 1/5: chọn LightGBM (inner AUC 0.5010) -> outer AUC 0.5002
+    outer 2/5: chọn XGBoost (inner AUC 0.5000) -> outer AUC 0.4974
+    outer 3/5: chọn RandomForest (inner AUC 0.5009) -> outer AUC 0.4967
+    outer 4/5: chọn CatBoost (inner AUC 0.5014) -> outer AUC 0.4990
+    outer 5/5: chọn LightGBM (inner AUC 0.5021) -> outer AUC 0.5035
+    xong repeat 5 trong 796.2s | pooled nested AUC=0.5000
+[hypertension/full/research/strict_v3] status=COMPLETE repeats=5/5
+  ROC-AUC fold-level mean=0.4988 corrected 95% CI=(0.4949, 0.5026)

@@ -1,0 +1,923 @@
+{
+ "generated_at_utc": "2026-12-03T15:41:35Z",
+ "datasets": {
+  "cardio": {
+   "source_artifact": "reports/experiments/robustness_extended/cardio_robustness_extended.json",
+   "source_sha256": "210f382ea145d063ac15497329e057440dd9e84a43667643034d822006e4781a",
+   "data": {
+    "disease": "cardio",
+    "track": "full",
+    "n_test": 13740,
+    "baseline_test_auc": 0.8011832330804077,
+    "model": "CatBoost",
+    "evaluated_on": "independent test split of the frozen (60%-train) model",
+    "timestamp_utc": "2026-11-20T11:56:48Z",
+    "random_noise": [
+     {
+      "sigma_x_sd": 0.05,
+      "auc_mean": 0.7998201070450879,
+      "auc_drop": 0.0013631260353198504
+     },
+     {
+      "sigma_x_sd": 0.1,
+      "auc_mean": 0.7983663691672604,
+      "auc_drop": 0.002816863913147283
+     },
+     {
+      "sigma_x_sd": 0.2,
+      "auc_mean": 0.7940639294466676,
+      "auc_drop": 0.007119303633740137
+     },
+     {
+      "sigma_x_sd": 0.3,
+      "auc_mean": 0.7884952760176152,
+      "auc_drop": 0.012687957062792576
+     }
+    ],
+    "missingness_mcar": [
+     {
+      "missing_rate": 0.05,
+      "auc_mean": 0.7954348216059177,
+      "auc_drop": 0.005748411474490012
+     },
+     {
+      "missing_rate": 0.1,
+      "auc_mean": 0.7903091233054725,
+      "auc_drop": 0.010874109774935192
+     },
+     {
+      "missing_rate": 0.2,
+      "auc_mean": 0.7780701499176943,
+      "auc_drop": 0.023113083162713433
+     },
+     {
+      "missing_rate": 0.4,
+      "auc_mean": 0.7503356508873932,
+      "auc_drop": 0.05084758219301455
+     }
+    ],
+    "feature_perturbation_plus1sd": [
+     {
+      "feature": "ap_hi",
+      "auc_after_plus1sd": 0.7773868546200036,
+      "auc_drop": 0.023796378460404166
+     },
+     {
+      "feature": "age_years",
+      "auc_after_plus1sd": 0.7808063436158297,
+      "auc_drop": 0.020376889464578052
+     },
+     {
+      "feature": "bmi",
+      "auc_after_plus1sd": 0.7997806477896668,
+      "auc_drop": 0.0014025852907408876
+     },
+     {
+      "feature": "ap_lo",
+      "auc_after_plus1sd": 0.8002255312055255,
+      "auc_drop": 0.0009577018748821997
+     },
+     {
+      "feature": "weight",
+      "auc_after_plus1sd": 0.80093522567392,
+      "auc_drop": 0.0002480074064877824
+     },
+     {
+      "feature": "height",
+      "auc_after_plus1sd": 0.8013096948201479,
+      "auc_drop": -0.00012646173974018016
+     }
+    ],
+    "distribution_shift": {
+     "all_numeric_plus_0.5sd_auc": 0.7743148175589158,
+     "mean_predicted_prob_baseline": 0.49719499631176695,
+     "mean_predicted_prob_shifted": 0.589293742167624,
+     "brier_baseline": 0.18010075364844524,
+     "brier_shifted": 0.2030980523632147,
+     "note": "AUC dựa trên thứ hạng nên bất biến với dịch chuyển hằng số của mô hình tuyến tính; ảnh hưởng của dịch chuyển nằm ở hiệu chuẩn (mean prob, Brier), không ở AUC.",
+     "oldest_quartile_subset_auc": 0.738498130775917,
+     "oldest_quartile_n": 3474
+    },
+    "limits": [
+     "Gaussian noise/MCAR/dịch chuyển mô phỏng KHÔNG đại diện cho data drift thực tế.",
+     "Đánh giá trên một tập test độc lập duy nhất (một seed chia dữ liệu)."
+    ]
+   }
+  },
+  "diabetes": {
+   "source_artifact": "reports/experiments/robustness_extended/diabetes_robustness_extended.json",
+   "source_sha256": "a58bd68c21dc3d25d79302fe889ed541e6d896c24803f5246c11148ac87f3e79",
+   "data": {
+    "disease": "diabetes",
+    "track": "full",
+    "n_test": 19226,
+    "baseline_test_auc": 0.9776186745901904,
+    "model": "CatBoost",
+    "evaluated_on": "independent test split of the frozen (60%-train) model",
+    "timestamp_utc": "2026-11-20T11:56:49Z",
+    "random_noise": [
+     {
+      "sigma_x_sd": 0.05,
+      "auc_mean": 0.9709796458541872,
+      "auc_drop": 0.006639028736003194
+     },
+     {
+      "sigma_x_sd": 0.1,
+      "auc_mean": 0.968321550971022,
+      "auc_drop": 0.009297123619168346
+     },
+     {
+      "sigma_x_sd": 0.2,
+      "auc_mean": 0.9582168831419273,
+      "auc_drop": 0.01940179144826304
+     },
+     {
+      "sigma_x_sd": 0.3,
+      "auc_mean": 0.9472394695347061,
+      "auc_drop": 0.030379205055484304
+     }
+    ],
+    "missingness_mcar": [
+     {
+      "missing_rate": 0.05,
+      "auc_mean": 0.9735387639607932,
+      "auc_drop": 0.004079910629397165
+     },
+     {
+      "missing_rate": 0.1,
+      "auc_mean": 0.9691126812705623,
+      "auc_drop": 0.008505993319628091
+     },
+     {
+      "missing_rate": 0.2,
+      "auc_mean": 0.9582000263698888,
+      "auc_drop": 0.019418648220301593
+     },
+     {
+      "missing_rate": 0.4,
+      "auc_mean": 0.9269720517298289,
+      "auc_drop": 0.05064662286036148
+     }
+    ],
+    "feature_perturbation_plus1sd": [
+     {
+      "feature": "blood_glucose_level",
+      "auc_after_plus1sd": 0.9518712362365325,
+      "auc_drop": 0.025747438353657892
+     },
+     {
+      "feature": "HbA1c_level",
+      "auc_after_plus1sd": 0.9628334580072976,
+      "auc_drop": 0.01478521658289278
+     },
+     {
+      "feature": "age",
+      "auc_after_plus1sd": 0.974864938407474,
+      "auc_drop": 0.0027537361827163487
+     },
+     {
+      "feature": "bmi",
+      "auc_after_plus1sd": 0.9774385924668223,
+      "auc_drop": 0.00018008212336806384
+     }
+    ],
+    "distribution_shift": {
+     "all_numeric_plus_0.5sd_auc": 0.9289645984242646,
+     "mean_predicted_prob_baseline": 0.1713398196298799,
+     "mean_predicted_prob_shifted": 0.4252054127893765,
+     "brier_baseline": 0.054794702188592496,
+     "brier_shifted": 0.28539171543405306,
+     "note": "AUC dựa trên thứ hạng nên bất biến với dịch chuyển hằng số của mô hình tuyến tính; ảnh hưởng của dịch chuyển nằm ở hiệu chuẩn (mean prob, Brier), không ở AUC.",
+     "oldest_quartile_subset_auc": 0.9617705212820419,
+     "oldest_quartile_n": 5043
+    },
+    "limits": [
+     "Gaussian noise/MCAR/dịch chuyển mô phỏng KHÔNG đại diện cho data drift thực tế.",
+     "Đánh giá trên một tập test độc lập duy nhất (một seed chia dữ liệu)."
+    ]
+   }
+  },
+  "hypertension_nhanes": {
+   "source_artifact": "reports/experiments/robustness_extended/hypertension_nhanes_robustness_extended.json",
+   "source_sha256": "4117d8c6280c4bc15d90048c93e68cda3fef12229d03c57220cdfed7ce50d10d",
+   "data": {
+    "disease": "hypertension_nhanes",
+    "track": "full",
+    "n_test": 836,
+    "baseline_test_auc": 0.7145105976274808,
+    "model": "LogisticRegression",
+    "evaluated_on": "independent test split of the frozen (60%-train) model",
+    "timestamp_utc": "2026-11-20T11:56:48Z",
+    "random_noise": [
+     {
+      "sigma_x_sd": 0.05,
+      "auc_mean": 0.7141691081085021,
+      "auc_drop": 0.0003414895189787215
+     },
+     {
+      "sigma_x_sd": 0.1,
+      "auc_mean": 0.7117328719060322,
+      "auc_drop": 0.0027777257214486317
+     },
+     {
+      "sigma_x_sd": 0.2,
+      "auc_mean": 0.7115475513743913,
+      "auc_drop": 0.0029630462530895185
+     },
+     {
+      "sigma_x_sd": 0.3,
+      "auc_mean": 0.7111206894756679,
+      "auc_drop": 0.003389908151812948
+     }
+    ],
+    "missingness_mcar": [
+     {
+      "missing_rate": 0.05,
+      "auc_mean": 0.7082076172985263,
+      "auc_drop": 0.006302980328954488
+     },
+     {
+      "missing_rate": 0.1,
+      "auc_mean": 0.7016839181341346,
+      "auc_drop": 0.01282667949334626
+     },
+     {
+      "missing_rate": 0.2,
+      "auc_mean": 0.689359061653434,
+      "auc_drop": 0.025151535974046846
+     },
+     {
+      "missing_rate": 0.4,
+      "auc_mean": 0.6699347630083561,
+      "auc_drop": 0.04457583461912473
+     }
+    ],
+    "feature_perturbation_plus1sd": [
+     {
+      "feature": "Age",
+      "auc_after_plus1sd": 0.7145105976274808,
+      "auc_drop": 0.0
+     },
+     {
+      "feature": "BMI",
+      "auc_after_plus1sd": 0.7145105976274808,
+      "auc_drop": 0.0
+     },
+     {
+      "feature": "TotChol",
+      "auc_after_plus1sd": 0.7145105976274808,
+      "auc_drop": 0.0
+     },
+     {
+      "feature": "DirectChol",
+      "auc_after_plus1sd": 0.7145105976274808,
+      "auc_drop": 0.0
+     },
+     {
+      "feature": "Pulse",
+      "auc_after_plus1sd": 0.7145105976274808,
+      "auc_drop": 0.0
+     },
+     {
+      "feature": "SleepHrsNight",
+      "auc_after_plus1sd": 0.7145105976274808,
+      "auc_drop": 0.0
+     }
+    ],
+    "distribution_shift": {
+     "all_numeric_plus_0.5sd_auc": 0.7145105976274808,
+     "mean_predicted_prob_baseline": 0.48155247441992166,
+     "mean_predicted_prob_shifted": 0.6277455453699126,
+     "brier_baseline": 0.21793985525698953,
+     "brier_shifted": 0.2752568122155599,
+     "note": "AUC dựa trên thứ hạng nên bất biến với dịch chuyển hằng số của mô hình tuyến tính; ảnh hưởng của dịch chuyển nằm ở hiệu chuẩn (mean prob, Brier), không ở AUC.",
+     "oldest_quartile_subset_auc": 0.5551005551005551,
+     "oldest_quartile_n": 210
+    },
+    "limits": [
+     "Gaussian noise/MCAR/dịch chuyển mô phỏng KHÔNG đại diện cho data drift thực tế.",
+     "Đánh giá trên một tập test độc lập duy nhất (một seed chia dữ liệu)."
+    ]
+   }
+  },
+  "hypertension": {
+   "source_artifact": "reports/experiments/robustness_extended/hypertension_robustness_extended.json",
+   "source_sha256": "777b3cc8b1eeea96e5e2e8ec17814fd5f08fb3c4ed47739ce55826ba71acdabd",
+   "data": {
+    "disease": "hypertension",
+    "track": "full",
+    "n_test": 34997,
+    "baseline_test_auc": 0.4979438677948015,
+    "model": "LightGBM",
+    "evaluated_on": "independent test split of the frozen (60%-train) model",
+    "timestamp_utc": "2026-11-20T11:56:50Z",
+    "random_noise": [
+     {
+      "sigma_x_sd": 0.05,
+      "auc_mean": 0.5026792367239966,
+      "auc_drop": -0.004735368929195127
+     },
+     {
+      "sigma_x_sd": 0.1,
+      "auc_mean": 0.4991028468588538,
+      "auc_drop": -0.0011589790640523234
+     },
+     {
+      "sigma_x_sd": 0.2,
+      "auc_mean": 0.4991298561025917,
+      "auc_drop": -0.001185988307790209
+     },
+     {
+      "sigma_x_sd": 0.3,
+      "auc_mean": 0.5007038346608771,
+      "auc_drop": -0.0027599668660756027
+     }
+    ],
+    "missingness_mcar": [
+     {
+      "missing_rate": 0.05,
+      "auc_mean": 0.49764557643042345,
+      "auc_drop": 0.00029829136437803383
+     },
+     {
+      "missing_rate": 0.1,
+      "auc_mean": 0.4971121209751272,
+      "auc_drop": 0.000831746819674295
+     },
+     {
+      "missing_rate": 0.2,
+      "auc_mean": 0.49683959463566096,
+      "auc_drop": 0.001104273159140523
+     },
+     {
+      "missing_rate": 0.4,
+      "auc_mean": 0.49804349619349836,
+      "auc_drop": -9.962839869687157e-05
+     }
+    ],
+    "feature_perturbation_plus1sd": [
+     {
+      "feature": "Cholesterol",
+      "auc_after_plus1sd": 0.49561236330155567,
+      "auc_drop": 0.0023315044932458173
+     },
+     {
+      "feature": "Sleep_Duration",
+      "auc_after_plus1sd": 0.49623847804890975,
+      "auc_drop": 0.0017053897458917389
+     },
+     {
+      "feature": "Salt_Intake",
+      "auc_after_plus1sd": 0.496442992478778,
+      "auc_drop": 0.0015008753160234978
+     },
+     {
+      "feature": "Stress_Level",
+      "auc_after_plus1sd": 0.4967746777877208,
+      "auc_drop": 0.0011691900070807115
+     },
+     {
+      "feature": "Triglycerides",
+      "auc_after_plus1sd": 0.4975430919839667,
+      "auc_drop": 0.00040077581083480807
+     },
+     {
+      "feature": "Glucose",
+      "auc_after_plus1sd": 0.4975965570364453,
+      "auc_drop": 0.00034731075835620073
+     },
+     {
+      "feature": "Heart_Rate",
+      "auc_after_plus1sd": 0.4978596386239134,
+      "auc_drop": 8.422917088807269e-05
+     },
+     {
+      "feature": "HDL",
+      "auc_after_plus1sd": 0.49788025508748157,
+      "auc_drop": 6.361270731991553e-05
+     },
+     {
+      "feature": "Age",
+      "auc_after_plus1sd": 0.4980970319402284,
+      "auc_drop": -0.00015316414542693169
+     },
+     {
+      "feature": "Systolic_BP",
+      "auc_after_plus1sd": 0.4988967293526734,
+      "auc_drop": -0.0009528615578718869
+     },
+     {
+      "feature": "Diastolic_BP",
+      "auc_after_plus1sd": 0.4989840347334189,
+      "auc_drop": -0.001040166938617415
+     },
+     {
+      "feature": "Alcohol_Intake",
+      "auc_after_plus1sd": 0.4994336057364628,
+      "auc_drop": -0.0014897379416612955
+     },
+     {
+      "feature": "BMI",
+      "auc_after_plus1sd": 0.5010533685851228,
+      "auc_drop": -0.003109500790321351
+     },
+     {
+      "feature": "LDL",
+      "auc_after_plus1sd": 0.5032479463925895,
+      "auc_drop": -0.005304078597788031
+     }
+    ],
+    "distribution_shift": {
+     "all_numeric_plus_0.5sd_auc": 0.49695533593746716,
+     "mean_predicted_prob_baseline": 0.5142394829207505,
+     "mean_predicted_prob_shifted": 0.5266164221196822,
+     "brier_baseline": 0.24618372796533422,
+     "brier_shifted": 0.24535889960299162,
+     "note": "AUC dựa trên thứ hạng nên bất biến với dịch chuyển hằng số của mô hình tuyến tính; ảnh hưởng của dịch chuyển nằm ở hiệu chuẩn (mean prob, Brier), không ở AUC.",
+     "oldest_quartile_subset_auc": 0.49452200958982595,
+     "oldest_quartile_n": 8792
+    },
+    "limits": [
+     "Gaussian noise/MCAR/dịch chuyển mô phỏng KHÔNG đại diện cho data drift thực tế.",
+     "Đánh giá trên một tập test độc lập duy nhất (một seed chia dữ liệu)."
+    ]
+   }
+  }
+ },
+ "calibration": {
+  "cardio": {
+   "source_artifact": "reports/experiments/calibration_extended/cardio_calibration_extended.json",
+   "source_sha256": "4df5634ca5f0bb679997e4dc80819cbb70a311b02cf120cc23df8c7ba210adec",
+   "data": {
+    "disease": "cardio",
+    "timestamp_utc": "2026-11-20T11:57:24Z",
+    "nested_oof": {
+     "roc_auc": 0.8014286604532798,
+     "average_precision": 0.782950444485516,
+     "brier": 0.18040191431973385,
+     "log_loss": 0.540854541450891,
+     "f1": 0.7228923001949318,
+     "sensitivity": 0.697976708622515,
+     "specificity": 0.7715520968439257,
+     "ece": 0.006198396891602304,
+     "calibration_slope": 0.9868131713041968,
+     "calibration_intercept": -0.020954102565729577,
+     "mean_predicted_prob": 0.49870808854673737,
+     "prevalence": 0.49497081471346016,
+     "reliability_bins": [
+      {
+       "bin": 0,
+       "n": 2485,
+       "mean_pred": 0.07040539627001668,
+       "frac_pos": 0.07645875251509054
+      },
+      {
+       "bin": 1,
+       "n": 7363,
+       "mean_pred": 0.15288442440166825,
+       "frac_pos": 0.14817329892706776
+      },
+      {
+       "bin": 2,
+       "n": 11072,
+       "mean_pred": 0.25120357623467116,
+       "frac_pos": 0.25234826589595377
+      },
+      {
+       "bin": 3,
+       "n": 9486,
+       "mean_pred": 0.3500428599848422,
+       "frac_pos": 0.3435589289479233
+      },
+      {
+       "bin": 4,
+       "n": 6633,
+       "mean_pred": 0.44792716415837064,
+       "frac_pos": 0.4426353083069501
+      },
+      {
+       "bin": 5,
+       "n": 6247,
+       "mean_pred": 0.5481349834072943,
+       "frac_pos": 0.5376980950856411
+      },
+      {
+       "bin": 6,
+       "n": 3731,
+       "mean_pred": 0.6450237087209366,
+       "frac_pos": 0.6459394264272313
+      },
+      {
+       "bin": 7,
+       "n": 4766,
+       "mean_pred": 0.761769783984259,
+       "frac_pos": 0.7729752412924885
+      },
+      {
+       "bin": 8,
+       "n": 15852,
+       "mean_pred": 0.8486609063037412,
+       "frac_pos": 0.84184960888216
+      },
+      {
+       "bin": 9,
+       "n": 1064,
+       "mean_pred": 0.9143025629171123,
+       "frac_pos": 0.8796992481203008
+      }
+     ]
+    },
+    "frozen_model_test": {
+     "algorithm": "CatBoost",
+     "n_calibration": 13740,
+     "n_test": 13740,
+     "uncalibrated": {
+      "roc_auc": 0.8011832330804077,
+      "average_precision": 0.7807801758913225,
+      "brier": 0.18010075364844524,
+      "log_loss": 0.540642801420637,
+      "f1": 0.7206490127047298,
+      "sensitivity": 0.6922511395383032,
+      "specificity": 0.7756160830090791,
+      "ece": 0.010082029710365592,
+      "calibration_slope": 0.9963484008563209,
+      "calibration_intercept": -0.012494540424640387
+     },
+     "platt_fit_on_calibration": {
+      "roc_auc": 0.8011832330804077,
+      "average_precision": 0.7807801758913225,
+      "brier": 0.18014685109221568,
+      "log_loss": 0.5406874520693478,
+      "f1": 0.7184510953409442,
+      "sensitivity": 0.6847522423173062,
+      "specificity": 0.7829658452226546,
+      "ece": 0.010335089670017433,
+      "calibration_slope": 1.0189914353412293,
+      "calibration_intercept": 0.016531202571758462
+     },
+     "isotonic_fit_on_calibration": {
+      "roc_auc": 0.8008976770474423,
+      "average_precision": 0.7757325474998529,
+      "brier": 0.1801108485296929,
+      "log_loss": 0.5437019390586667,
+      "f1": 0.7159393086188018,
+      "sensitivity": 0.67298926628437,
+      "specificity": 0.7970889177114858,
+      "ece": 0.008354792619813388,
+      "calibration_slope": 1.000011209804544,
+      "calibration_intercept": 0.01824943467637122
+     },
+     "note": "Hiệu chuẩn chỉ fit trên calibration split; test không tham gia. Không áp dụng vào mô hình triển khai."
+    }
+   }
+  },
+  "diabetes": {
+   "source_artifact": "reports/experiments/calibration_extended/diabetes_calibration_extended.json",
+   "source_sha256": "14101d545e08cca3d1e48bb626869313a566120fe4bc7e820c593a2751cd7221",
+   "data": {
+    "disease": "diabetes",
+    "timestamp_utc": "2026-11-20T11:57:25Z",
+    "nested_oof": {
+     "roc_auc": 0.9787104798001938,
+     "average_precision": 0.8866136426139068,
+     "brier": 0.0559523844591429,
+     "log_loss": 0.16461758165930573,
+     "f1": 0.6376465747788521,
+     "sensitivity": 0.9135817024286725,
+     "specificity": 0.9078794240467335,
+     "ece": 0.08587321981665422,
+     "calibration_slope": 0.9786160854351741,
+     "calibration_intercept": -2.1850914197104974,
+     "mean_predicted_prob": 0.1741097377926862,
+     "prevalence": 0.08823651797603196,
+     "reliability_bins": [
+      {
+       "bin": 0,
+       "n": 67370,
+       "mean_pred": 0.007799307644728166,
+       "frac_pos": 0.0011429419622977586
+      },
+      {
+       "bin": 1,
+       "n": 4190,
+       "mean_pred": 0.14573757049540367,
+       "frac_pos": 0.023627684964200476
+      },
+      {
+       "bin": 2,
+       "n": 3044,
+       "mean_pred": 0.24801761571939765,
+       "frac_pos": 0.04172141918528252
+      },
+      {
+       "bin": 3,
+       "n": 2821,
+       "mean_pred": 0.3502624776941292,
+       "frac_pos": 0.06770648706132577
+      },
+      {
+       "bin": 4,
+       "n": 2880,
+       "mean_pred": 0.45076524570043086,
+       "frac_pos": 0.08298611111111111
+      },
+      {
+       "bin": 5,
+       "n": 3074,
+       "mean_pred": 0.5499731965075074,
+       "frac_pos": 0.11678594664931685
+      },
+      {
+       "bin": 6,
+       "n": 2860,
+       "mean_pred": 0.6494120444734213,
+       "frac_pos": 0.1597902097902098
+      },
+      {
+       "bin": 7,
+       "n": 2442,
+       "mean_pred": 0.7479679823493621,
+       "frac_pos": 0.24856674856674857
+      },
+      {
+       "bin": 8,
+       "n": 1505,
+       "mean_pred": 0.8427973870238356,
+       "frac_pos": 0.34551495016611294
+      },
+      {
+       "bin": 9,
+       "n": 5942,
+       "mean_pred": 0.9957248712665695,
+       "frac_pos": 0.9771120834735779
+      }
+     ]
+    },
+    "frozen_model_test": {
+     "algorithm": "CatBoost",
+     "n_calibration": 19226,
+     "n_test": 19226,
+     "uncalibrated": {
+      "roc_auc": 0.9776186745901904,
+      "average_precision": 0.8823377222658985,
+      "brier": 0.054794702188592496,
+      "log_loss": 0.16161570728392843,
+      "f1": 0.6408746846089151,
+      "sensitivity": 0.8985849056603774,
+      "specificity": 0.9123787792355961,
+      "ece": 0.08312594258837362,
+      "calibration_slope": 0.9553875817853426,
+      "calibration_intercept": -2.12748427430634
+     },
+     "platt_fit_on_calibration": {
+      "roc_auc": 0.9776186745901906,
+      "average_precision": 0.8823377222658985,
+      "brier": 0.023864246196910292,
+      "log_loss": 0.08367565417352205,
+      "f1": 0.8067516362383741,
+      "sensitivity": 0.6904481132075472,
+      "specificity": 0.9979463776383343,
+      "ece": 0.005375891043334443,
+      "calibration_slope": 0.974740006142932,
+      "calibration_intercept": -0.11213760936628658
+     },
+     "isotonic_fit_on_calibration": {
+      "roc_auc": 0.977512976407022,
+      "average_precision": 0.8737360016569536,
+      "brier": 0.02387421091757489,
+      "log_loss": 0.08326551956683943,
+      "f1": 0.8039284461592424,
+      "sensitivity": 0.6757075471698113,
+      "specificity": 0.9994865944095835,
+      "ece": 0.0038743682078534523,
+      "calibration_slope": 0.8972732675254234,
+      "calibration_intercept": -0.25608028308271463
+     },
+     "note": "Hiệu chuẩn chỉ fit trên calibration split; test không tham gia. Không áp dụng vào mô hình triển khai."
+    }
+   }
+  },
+  "hypertension": {
+   "source_artifact": "reports/experiments/calibration_extended/hypertension_calibration_extended.json",
+   "source_sha256": "5d63dcd40a887e8559c4f8b3a46017a3b5e558a5775b124c91d7655b0f9da9c8",
+   "data": {
+    "disease": "hypertension",
+    "timestamp_utc": "2026-11-20T11:57:25Z",
+    "nested_oof": {
+     "roc_auc": 0.49898991823462524,
+     "average_precision": 0.7183259002840482,
+     "brier": 0.2478317884880646,
+     "log_loss": 0.6887975368135414,
+     "f1": 0.6666154869747684,
+     "sensitivity": 0.6213180051041095,
+     "specificity": 0.37934188329505497,
+     "ece": 0.21209498011753128,
+     "calibration_slope": -0.02712891289704021,
+     "calibration_intercept": 0.9394932452911132,
+     "mean_predicted_prob": 0.5067366453652526,
+     "prevalence": 0.71882250745791,
+     "reliability_bins": [
+      {
+       "bin": 3,
+       "n": 136,
+       "mean_pred": 0.38546007385942765,
+       "frac_pos": 0.6691176470588235
+      },
+      {
+       "bin": 4,
+       "n": 66159,
+       "mean_pred": 0.48265903387296016,
+       "frac_pos": 0.7185719252104777
+      },
+      {
+       "bin": 5,
+       "n": 107714,
+       "mean_pred": 0.5206000811641568,
+       "frac_pos": 0.7191637113095791
+      },
+      {
+       "bin": 6,
+       "n": 954,
+       "mean_pred": 0.6241249471974314,
+       "frac_pos": 0.7054507337526206
+      },
+      {
+       "bin": 7,
+       "n": 19,
+       "mean_pred": 0.7261971112762771,
+       "frac_pos": 0.6842105263157895
+      }
+     ]
+    },
+    "frozen_model_test": {
+     "algorithm": "LightGBM",
+     "n_calibration": 34997,
+     "n_test": 34997,
+     "uncalibrated": {
+      "roc_auc": 0.4979438677948015,
+      "average_precision": 0.7198384045082702,
+      "brier": 0.24618372796533422,
+      "log_loss": 0.6854226722701087,
+      "f1": 0.6549987083440971,
+      "sensitivity": 0.6047223436816791,
+      "specificity": 0.38191056910569104,
+      "ece": 0.20461117995655906,
+      "calibration_slope": 0.016106005680936973,
+      "calibration_intercept": 0.9375688852774144
+     },
+     "platt_fit_on_calibration": {
+      "roc_auc": 0.4979438677948015,
+      "average_precision": 0.7198384045082702,
+      "brier": 0.20211377154889923,
+      "log_loss": 0.5940560972033083,
+      "f1": 0.8364198557036938,
+      "sensitivity": 1.0,
+      "specificity": 0.0,
+      "ece": 2.374953825934334e-06,
+      "calibration_slope": 0.4684578450159454,
+      "calibration_intercept": 0.4990521542796293
+     },
+     "isotonic_fit_on_calibration": {
+      "roc_auc": 0.5001938759549379,
+      "average_precision": 0.7194084955452773,
+      "brier": 0.20217070884895155,
+      "log_loss": 0.595619959933301,
+      "f1": 0.8364144168107461,
+      "sensitivity": 0.9999602496323091,
+      "specificity": 0.0001016260162601626,
+      "ece": 0.0002486796072353,
+      "calibration_slope": 0.06175583690167279,
+      "calibration_intercept": 0.8806079114613613
+     },
+     "note": "Hiệu chuẩn chỉ fit trên calibration split; test không tham gia. Không áp dụng vào mô hình triển khai."
+    }
+   }
+  },
+  "hypertension_nhanes": {
+   "source_artifact": "reports/experiments/calibration_extended/hypertension_nhanes_calibration_extended.json",
+   "source_sha256": "115bd705eb563149c851e3e0ba2ef551e6677e3ef2b3a41d83aef17e62290cf3",
+   "data": {
+    "disease": "hypertension_nhanes",
+    "timestamp_utc": "2026-11-20T11:57:24Z",
+    "nested_oof": {
+     "roc_auc": 0.72881574772571,
+     "average_precision": 0.5487094942050488,
+     "brier": 0.2113542248943225,
+     "log_loss": 0.6106224819234269,
+     "f1": 0.5947998831434415,
+     "sensitivity": 0.6859838274932615,
+     "specificity": 0.6580022279985147,
+     "ece": 0.12043805987745454,
+     "calibration_slope": 0.9444312664249488,
+     "calibration_intercept": -0.5915681853826911,
+     "mean_predicted_prob": 0.47571696818485215,
+     "prevalence": 0.35527890830739767,
+     "reliability_bins": [
+      {
+       "bin": 0,
+       "n": 44,
+       "mean_pred": 0.08613041222144573,
+       "frac_pos": 0.045454545454545456
+      },
+      {
+       "bin": 1,
+       "n": 404,
+       "mean_pred": 0.15774279848309142,
+       "frac_pos": 0.054455445544554455
+      },
+      {
+       "bin": 2,
+       "n": 580,
+       "mean_pred": 0.2508269468075274,
+       "frac_pos": 0.13620689655172413
+      },
+      {
+       "bin": 3,
+       "n": 593,
+       "mean_pred": 0.3500959000889681,
+       "frac_pos": 0.25126475548060706
+      },
+      {
+       "bin": 4,
+       "n": 617,
+       "mean_pred": 0.450480348473741,
+       "frac_pos": 0.34683954619124796
+      },
+      {
+       "bin": 5,
+       "n": 601,
+       "mean_pred": 0.5493966810286715,
+       "frac_pos": 0.43760399334442596
+      },
+      {
+       "bin": 6,
+       "n": 617,
+       "mean_pred": 0.6486468173308698,
+       "frac_pos": 0.5364667747163695
+      },
+      {
+       "bin": 7,
+       "n": 498,
+       "mean_pred": 0.7454017520632794,
+       "frac_pos": 0.5763052208835341
+      },
+      {
+       "bin": 8,
+       "n": 218,
+       "mean_pred": 0.8363213797247547,
+       "frac_pos": 0.6100917431192661
+      },
+      {
+       "bin": 9,
+       "n": 5,
+       "mean_pred": 0.9176899149809742,
+       "frac_pos": 0.8
+      }
+     ]
+    },
+    "frozen_model_test": {
+     "algorithm": "LogisticRegression",
+     "n_calibration": 836,
+     "n_test": 836,
+     "uncalibrated": {
+      "roc_auc": 0.7145105976274808,
+      "average_precision": 0.5293594291567512,
+      "brier": 0.21793985525698953,
+      "log_loss": 0.6262625996456376,
+      "f1": 0.575107296137339,
+      "sensitivity": 0.6767676767676768,
+      "specificity": 0.62708719851577,
+      "ece": 0.1264898792124883,
+      "calibration_slope": 0.8394901517923722,
+      "calibration_intercept": -0.6104730132871982
+     },
+     "platt_fit_on_calibration": {
+      "roc_auc": 0.7145105976274808,
+      "average_precision": 0.5293594291567512,
+      "brier": 0.2016014061577771,
+      "log_loss": 0.5851769548791022,
+      "f1": 0.47035573122529645,
+      "sensitivity": 0.4006734006734007,
+      "specificity": 0.8330241187384044,
+      "ece": 0.04327640688908897,
+      "calibration_slope": 0.9250975657488953,
+      "calibration_intercept": -0.03664875590502776
+     },
+     "isotonic_fit_on_calibration": {
+      "roc_auc": 0.7081389029440978,
+      "average_precision": 0.511255232777487,
+      "brier": 0.20155373181463535,
+      "log_loss": 0.6722745795722495,
+      "f1": 0.4763779527559055,
+      "sensitivity": 0.4074074074074074,
+      "specificity": 0.8330241187384044,
+      "ece": 0.042130516050832366,
+      "calibration_slope": 0.4896142863661914,
+      "calibration_intercept": -0.22669954826143734
+     },
+     "note": "Hiệu chuẩn chỉ fit trên calibration split; test không tham gia. Không áp dụng vào mô hình triển khai."
+    }
+   }
+  }
+ }
+}

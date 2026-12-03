@@ -1,0 +1,428 @@
+{
+ "method": "Holm step-down; chỉ gồm task đã hoàn tất đúng 5 mô hình x 5 outer x 3 inner x 5 repeats",
+ "family_1_models_vs_LogisticRegression": [
+  {
+   "task": "hypertension_nhanes_cdc",
+   "complete": true,
+   "model_a": "RandomForest",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.0017347582056477196,
+   "p_value": 0.5591328888119039,
+   "n_resamples": 25,
+   "p_holm": 1.0
+  },
+  {
+   "task": "hypertension_nhanes_cdc",
+   "complete": true,
+   "model_a": "XGBoost",
+   "model_b": "LogisticRegression",
+   "mean_diff": -0.013345696250708743,
+   "p_value": 0.0019024763720379677,
+   "n_resamples": 25,
+   "p_holm": 0.015219810976303741
+  },
+  {
+   "task": "hypertension_nhanes_cdc",
+   "complete": true,
+   "model_a": "LightGBM",
+   "model_b": "LogisticRegression",
+   "mean_diff": -0.014341831813680823,
+   "p_value": 0.00016046192221317693,
+   "n_resamples": 25,
+   "p_holm": 0.001765081144344946
+  },
+  {
+   "task": "hypertension_nhanes_cdc",
+   "complete": true,
+   "model_a": "CatBoost",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.0019064876626340643,
+   "p_value": 0.5400730644709983,
+   "n_resamples": 25,
+   "p_holm": 1.0
+  },
+  {
+   "task": "cardio_screening",
+   "complete": true,
+   "model_a": "RandomForest",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.006645341939133531,
+   "p_value": 2.596147739941753e-10,
+   "n_resamples": 25,
+   "p_holm": 4.41345115790098e-09
+  },
+  {
+   "task": "cardio_screening",
+   "complete": true,
+   "model_a": "XGBoost",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.004866394709047542,
+   "p_value": 3.272633774150532e-06,
+   "n_resamples": 25,
+   "p_holm": 3.927160528980638e-05
+  },
+  {
+   "task": "cardio_screening",
+   "complete": true,
+   "model_a": "LightGBM",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.0053190556103372665,
+   "p_value": 9.58558487121142e-07,
+   "n_resamples": 25,
+   "p_holm": 1.2461260332574845e-05
+  },
+  {
+   "task": "cardio_screening",
+   "complete": true,
+   "model_a": "CatBoost",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.008080473707708001,
+   "p_value": 7.60640898231727e-14,
+   "n_resamples": 25,
+   "p_holm": 1.3691536168171087e-12
+  },
+  {
+   "task": "cardio",
+   "complete": true,
+   "model_a": "RandomForest",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.008535241922762742,
+   "p_value": 1.1577188167705307e-14,
+   "n_resamples": 25,
+   "p_holm": 2.1996657518640083e-13
+  },
+  {
+   "task": "cardio",
+   "complete": true,
+   "model_a": "XGBoost",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.006657948875266495,
+   "p_value": 7.424680474680007e-09,
+   "n_resamples": 25,
+   "p_holm": 1.113702071202001e-07
+  },
+  {
+   "task": "cardio",
+   "complete": true,
+   "model_a": "LightGBM",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.007440506000436647,
+   "p_value": 1.0669862601504006e-09,
+   "n_resamples": 25,
+   "p_holm": 1.707178016240641e-08
+  },
+  {
+   "task": "cardio",
+   "complete": true,
+   "model_a": "CatBoost",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.009850584841234298,
+   "p_value": 3.898116524244787e-15,
+   "n_resamples": 25,
+   "p_holm": 7.796233048489575e-14
+  },
+  {
+   "task": "diabetes_screening",
+   "complete": true,
+   "model_a": "RandomForest",
+   "model_b": "LogisticRegression",
+   "mean_diff": -0.010209825067829095,
+   "p_value": 9.343660268663328e-09,
+   "n_resamples": 25,
+   "p_holm": 1.3081124376128658e-07
+  },
+  {
+   "task": "diabetes_screening",
+   "complete": true,
+   "model_a": "XGBoost",
+   "model_b": "LogisticRegression",
+   "mean_diff": -0.0032334284772155765,
+   "p_value": 0.0006823662417352967,
+   "n_resamples": 25,
+   "p_holm": 0.006141296175617671
+  },
+  {
+   "task": "diabetes_screening",
+   "complete": true,
+   "model_a": "LightGBM",
+   "model_b": "LogisticRegression",
+   "mean_diff": -0.0039027868019426036,
+   "p_value": 0.00034364001980772787,
+   "n_resamples": 25,
+   "p_holm": 0.0034364001980772786
+  },
+  {
+   "task": "diabetes_screening",
+   "complete": true,
+   "model_a": "CatBoost",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.0015201155717701554,
+   "p_value": 0.0482711302384356,
+   "n_resamples": 25,
+   "p_holm": 0.241355651192178
+  },
+  {
+   "task": "diabetes",
+   "complete": true,
+   "model_a": "RandomForest",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.014543938022266336,
+   "p_value": 7.659269118397626e-21,
+   "n_resamples": 25,
+   "p_holm": 1.8382245884154303e-19
+  },
+  {
+   "task": "diabetes",
+   "complete": true,
+   "model_a": "XGBoost",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.016153222937145537,
+   "p_value": 1.3626482462378633e-19,
+   "n_resamples": 25,
+   "p_holm": 2.9978261417232993e-18
+  },
+  {
+   "task": "diabetes",
+   "complete": true,
+   "model_a": "LightGBM",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.014727275619925094,
+   "p_value": 6.96203462817118e-17,
+   "n_resamples": 25,
+   "p_holm": 1.4620272719159478e-15
+  },
+  {
+   "task": "diabetes",
+   "complete": true,
+   "model_a": "CatBoost",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.016919634419426694,
+   "p_value": 4.8297435593640346e-20,
+   "n_resamples": 25,
+   "p_holm": 1.110841018653728e-18
+  },
+  {
+   "task": "hypertension",
+   "complete": true,
+   "model_a": "RandomForest",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.0035018787950488097,
+   "p_value": 0.05619526004101769,
+   "n_resamples": 25,
+   "p_holm": 0.241355651192178
+  },
+  {
+   "task": "hypertension",
+   "complete": true,
+   "model_a": "XGBoost",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.0037071741111440602,
+   "p_value": 0.02677822833809798,
+   "n_resamples": 25,
+   "p_holm": 0.1606693700285879
+  },
+  {
+   "task": "hypertension",
+   "complete": true,
+   "model_a": "LightGBM",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.003225559893900425,
+   "p_value": 0.07096276148318337,
+   "n_resamples": 25,
+   "p_holm": 0.241355651192178
+  },
+  {
+   "task": "hypertension",
+   "complete": true,
+   "model_a": "CatBoost",
+   "model_b": "LogisticRegression",
+   "mean_diff": 0.003776706047699763,
+   "p_value": 0.006832823014709818,
+   "n_resamples": 25,
+   "p_holm": 0.04782976110296872
+  }
+ ],
+ "family_2_selected_vs_baselines": [
+  {
+   "task": "hypertension_nhanes_cdc",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "AgeOnly_LR",
+   "mean_diff": 0.027758051589149985,
+   "p_value": 3.8240134364623524e-08,
+   "n_resamples": 25,
+   "p_holm": 1.9120067182311762e-07
+  },
+  {
+   "task": "hypertension_nhanes_cdc",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "AgeBMI_LR",
+   "mean_diff": 0.017082469441427946,
+   "p_value": 1.906881591968305e-06,
+   "n_resamples": 25,
+   "p_holm": 7.62752636787322e-06
+  },
+  {
+   "task": "hypertension_nhanes_cdc",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "Majority",
+   "mean_diff": 0.23779814108653274,
+   "p_value": 4.889825443199587e-26,
+   "n_resamples": 25,
+   "p_holm": 3.9118603545596696e-25
+  },
+  {
+   "task": "cardio_screening",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "AgeOnly_LR",
+   "mean_diff": 0.1544432176585596,
+   "p_value": 8.132485326811854e-28,
+   "n_resamples": 25,
+   "p_holm": 8.945733859493039e-27
+  },
+  {
+   "task": "cardio_screening",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "AgeBMI_LR",
+   "mean_diff": 0.12216524997633485,
+   "p_value": 7.577196937708078e-27,
+   "n_resamples": 25,
+   "p_holm": 6.81947724393727e-26
+  },
+  {
+   "task": "cardio_screening",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "Majority",
+   "mean_diff": 0.2907510901130726,
+   "p_value": 1.310195227513127e-35,
+   "n_resamples": 25,
+   "p_holm": 1.9652928412696905e-34
+  },
+  {
+   "task": "cardio",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "AgeOnly_LR",
+   "mean_diff": 0.16529378748626403,
+   "p_value": 3.7439102494701345e-28,
+   "n_resamples": 25,
+   "p_holm": 4.4926922993641616e-27
+  },
+  {
+   "task": "cardio",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "AgeBMI_LR",
+   "mean_diff": 0.13301581980403931,
+   "p_value": 1.944473132753418e-27,
+   "n_resamples": 25,
+   "p_holm": 1.944473132753418e-26
+  },
+  {
+   "task": "cardio",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "Majority",
+   "mean_diff": 0.30160165994077703,
+   "p_value": 1.88875231968745e-37,
+   "n_resamples": 25,
+   "p_holm": 3.210878943468665e-36
+  },
+  {
+   "task": "diabetes_screening",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "AgeOnly_LR",
+   "mean_diff": 0.056671511867884716,
+   "p_value": 4.3126669520707874e-23,
+   "n_resamples": 25,
+   "p_holm": 3.018866866449551e-22
+  },
+  {
+   "task": "diabetes_screening",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "AgeBMI_LR",
+   "mean_diff": 0.01795028568841699,
+   "p_value": 9.496429890859645e-16,
+   "n_resamples": 25,
+   "p_holm": 5.697857934515786e-15
+  },
+  {
+   "task": "diabetes_screening",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "Majority",
+   "mean_diff": 0.33043357874766394,
+   "p_value": 2.6891821792207204e-36,
+   "n_resamples": 25,
+   "p_holm": 4.3026914867531526e-35
+  },
+  {
+   "task": "diabetes",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "AgeOnly_LR",
+   "mean_diff": 0.2049724927244715,
+   "p_value": 4.722733575005296e-32,
+   "n_resamples": 25,
+   "p_holm": 6.611827005007415e-31
+  },
+  {
+   "task": "diabetes",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "AgeBMI_LR",
+   "mean_diff": 0.16625126654500377,
+   "p_value": 1.3984752790031443e-30,
+   "n_resamples": 25,
+   "p_holm": 1.8180178627040876e-29
+  },
+  {
+   "task": "diabetes",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "Majority",
+   "mean_diff": 0.4787345596042507,
+   "p_value": 4.18552377926254e-54,
+   "n_resamples": 25,
+   "p_holm": 7.533942802672572e-53
+  },
+  {
+   "task": "hypertension",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "AgeOnly_LR",
+   "mean_diff": -0.0033706526541738757,
+   "p_value": 0.16993347727740346,
+   "n_resamples": 25,
+   "p_holm": 0.5098004318322104
+  },
+  {
+   "task": "hypertension",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "AgeBMI_LR",
+   "mean_diff": -0.002353214883726513,
+   "p_value": 0.27798557190373246,
+   "n_resamples": 25,
+   "p_holm": 0.5559711438074649
+  },
+  {
+   "task": "hypertension",
+   "complete": true,
+   "model_a": "nested_selected",
+   "model_b": "Majority",
+   "mean_diff": -0.001247684843380099,
+   "p_value": 0.5068111253331605,
+   "n_resamples": 25,
+   "p_holm": 0.5559711438074649
+  }
+ ],
+ "caveat": "Nadeau-Bengio t-test xấp xỉ; 25 ước lượng fold/task; vẫn là phân tích thăm dò."
+}

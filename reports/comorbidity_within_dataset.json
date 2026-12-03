@@ -1,0 +1,38 @@
+[
+  {
+    "dataset": "hypertension",
+    "so_sanh": "Tỉ lệ tăng huyết áp giữa nhóm CÓ và KHÔNG tiểu đường",
+    "rate_group_positive": 0.7196,
+    "rate_group_negative": 0.7181,
+    "chi2": 0.501,
+    "p_value": 0.47910393885294045,
+    "significant_0.05": false
+  },
+  {
+    "dataset": "diabetes",
+    "so_sanh": "Tỉ lệ đái tháo đường giữa nhóm CÓ và KHÔNG tăng huyết áp (tự khai)",
+    "rate_group_positive": 0.2796,
+    "rate_group_negative": 0.0721,
+    "chi2": 3678.833,
+    "p_value": 0.0,
+    "significant_0.05": true
+  },
+  {
+    "dataset": "diabetes",
+    "so_sanh": "Tỉ lệ đái tháo đường giữa nhóm CÓ và KHÔNG bệnh tim (tự khai)",
+    "rate_group_positive": 0.323,
+    "rate_group_negative": 0.0782,
+    "chi2": 2798.02,
+    "p_value": 0.0,
+    "significant_0.05": true
+  },
+  {
+    "dataset": "hypertension_nhanes",
+    "so_sanh": "Tỉ lệ tăng huyết áp (đo được, ACC/AHA 2017) giữa nhóm CÓ và KHÔNG tiểu đường (tự khai)",
+    "rate_group_positive": 0.5158,
+    "rate_group_negative": 0.3347,
+    "chi2": 59.494,
+    "p_value": 1.2267214106770873e-14,
+    "significant_0.05": true
+  }
+]

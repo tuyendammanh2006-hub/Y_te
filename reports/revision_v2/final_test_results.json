@@ -1,0 +1,20 @@
+{
+ "status": "RUN",
+ "passed": 226,
+ "failed": 0,
+ "skipped": 0,
+ "warnings": 0,
+ "seconds": 217.97,
+ "summary_line": "226 passed, 1 warning in 217.97s (0:03:37)",
+ "compileall": "OK",
+ "python": "3.12.7",
+ "platform": "Windows-11-10.0.26200-SP0",
+ "packages": {
+  "scikit-learn": "1.8.0",
+  "pandas": "2.3.3",
+  "numpy": "2.4.1"
+ },
+ "timestamp_utc": "2026-11-28T16:21:38Z",
+ "command": "python -m compileall -q src app run_app.py; pytest -q",
+ "baseline_before_revision": "128 passed, 90 warnings in 28.76s"
+}

@@ -1,0 +1,517 @@
+{
+  "audit_version": "deep_research_audit_v4",
+  "generated_utc": "2026-11-29T06:47:12.285220+00:00",
+  "project_root": "Y_te_v2",
+  "scope": "Descriptive data/provenance/experiment audit only; no model was retrained.",
+  "feature_profile_audit_strict_v3": [
+    {
+      "dataset": "cardio",
+      "track": "full",
+      "n_rows": 68699,
+      "n_features": 12,
+      "features": [
+        "age_years",
+        "height",
+        "weight",
+        "ap_hi",
+        "ap_lo",
+        "bmi",
+        "gender",
+        "cholesterol",
+        "gluc",
+        "smoke",
+        "alco",
+        "active"
+      ],
+      "positive_rate": 0.49497081471346016,
+      "n_repeated_profile_groups": 858,
+      "n_rows_in_repeated_profiles": 1882,
+      "n_extra_rows_beyond_one_per_profile": 1024,
+      "share_rows_in_repeated_profiles": 0.027394867465319727,
+      "n_mixed_label_profile_groups": 374,
+      "n_rows_in_mixed_label_profile_groups": 861,
+      "share_rows_in_mixed_label_profiles": 0.012532933521594201,
+      "max_repeated_profile_size": 6,
+      "interpretation": "Repeated predictor profiles are not proven duplicate people. Groups with mixed labels show that the available feature schema does not uniquely determine the label; do not delete them blindly."
+    },
+    {
+      "dataset": "cardio",
+      "track": "screening",
+      "n_rows": 68699,
+      "n_features": 10,
+      "features": [
+        "age_years",
+        "height",
+        "weight",
+        "ap_hi",
+        "ap_lo",
+        "bmi",
+        "gender",
+        "smoke",
+        "alco",
+        "active"
+      ],
+      "positive_rate": 0.49497081471346016,
+      "n_repeated_profile_groups": 1220,
+      "n_rows_in_repeated_profiles": 2682,
+      "n_extra_rows_beyond_one_per_profile": 1462,
+      "share_rows_in_repeated_profiles": 0.03903986957597636,
+      "n_mixed_label_profile_groups": 550,
+      "n_rows_in_mixed_label_profile_groups": 1276,
+      "share_rows_in_mixed_label_profiles": 0.018573778366497328,
+      "max_repeated_profile_size": 6,
+      "interpretation": "Repeated predictor profiles are not proven duplicate people. Groups with mixed labels show that the available feature schema does not uniquely determine the label; do not delete them blindly."
+    },
+    {
+      "dataset": "diabetes",
+      "track": "full",
+      "n_rows": 96128,
+      "n_features": 8,
+      "features": [
+        "age",
+        "bmi",
+        "HbA1c_level",
+        "blood_glucose_level",
+        "gender",
+        "smoking_history",
+        "hypertension",
+        "heart_disease"
+      ],
+      "positive_rate": 0.08823651797603196,
+      "n_repeated_profile_groups": 91,
+      "n_rows_in_repeated_profiles": 182,
+      "n_extra_rows_beyond_one_per_profile": 91,
+      "share_rows_in_repeated_profiles": 0.0018933089214380825,
+      "n_mixed_label_profile_groups": 91,
+      "n_rows_in_mixed_label_profile_groups": 182,
+      "share_rows_in_mixed_label_profiles": 0.0018933089214380825,
+      "max_repeated_profile_size": 2,
+      "interpretation": "Repeated predictor profiles are not proven duplicate people. Groups with mixed labels show that the available feature schema does not uniquely determine the label; do not delete them blindly."
+    },
+    {
+      "dataset": "diabetes",
+      "track": "screening",
+      "n_rows": 96128,
+      "n_features": 6,
+      "features": [
+        "age",
+        "bmi",
+        "gender",
+        "smoking_history",
+        "hypertension",
+        "heart_disease"
+      ],
+      "positive_rate": 0.08823651797603196,
+      "n_repeated_profile_groups": 5079,
+      "n_rows_in_repeated_profiles": 29415,
+      "n_extra_rows_beyond_one_per_profile": 24336,
+      "share_rows_in_repeated_profiles": 0.3059982523302264,
+      "n_mixed_label_profile_groups": 864,
+      "n_rows_in_mixed_label_profile_groups": 13756,
+      "share_rows_in_mixed_label_profiles": 0.1431008655126498,
+      "max_repeated_profile_size": 176,
+      "interpretation": "Repeated predictor profiles are not proven duplicate people. Groups with mixed labels show that the available feature schema does not uniquely determine the label; do not delete them blindly."
+    },
+    {
+      "dataset": "hypertension",
+      "track": "full",
+      "n_rows": 174982,
+      "n_features": 22,
+      "features": [
+        "Age",
+        "BMI",
+        "Cholesterol",
+        "Systolic_BP",
+        "Diastolic_BP",
+        "Alcohol_Intake",
+        "Stress_Level",
+        "Salt_Intake",
+        "Sleep_Duration",
+        "Heart_Rate",
+        "LDL",
+        "HDL",
+        "Triglycerides",
+        "Glucose",
+        "Country",
+        "Smoking_Status",
+        "Physical_Activity_Level",
+        "Family_History",
+        "Diabetes",
+        "Gender",
+        "Education_Level",
+        "Employment_Status"
+      ],
+      "positive_rate": 0.71882250745791,
+      "n_repeated_profile_groups": 0,
+      "n_rows_in_repeated_profiles": 0,
+      "n_extra_rows_beyond_one_per_profile": 0,
+      "share_rows_in_repeated_profiles": 0.0,
+      "n_mixed_label_profile_groups": 0,
+      "n_rows_in_mixed_label_profile_groups": 0,
+      "share_rows_in_mixed_label_profiles": 0.0,
+      "max_repeated_profile_size": 1,
+      "interpretation": "Repeated predictor profiles are not proven duplicate people. Groups with mixed labels show that the available feature schema does not uniquely determine the label; do not delete them blindly."
+    },
+    {
+      "dataset": "hypertension_nhanes",
+      "track": "full",
+      "n_rows": 4158,
+      "n_features": 12,
+      "features": [
+        "Age",
+        "BMI",
+        "TotChol",
+        "DirectChol",
+        "Pulse",
+        "SleepHrsNight",
+        "Gender",
+        "Diabetes",
+        "Smoke100n",
+        "PhysActive",
+        "SleepTrouble",
+        "Race1"
+      ],
+      "positive_rate": 0.354978354978355,
+      "n_repeated_profile_groups": 0,
+      "n_rows_in_repeated_profiles": 0,
+      "n_extra_rows_beyond_one_per_profile": 0,
+      "share_rows_in_repeated_profiles": 0.0,
+      "n_mixed_label_profile_groups": 0,
+      "n_rows_in_mixed_label_profile_groups": 0,
+      "share_rows_in_mixed_label_profiles": 0.0,
+      "max_repeated_profile_size": 1,
+      "interpretation": "Repeated predictor profiles are not proven duplicate people. Groups with mixed labels show that the available feature schema does not uniquely determine the label; do not delete them blindly."
+    }
+  ],
+  "nhanes_resampling_and_id_audit": {
+    "file": "data/raw/nhanes_raw.csv",
+    "rows": 10000,
+    "columns": 76,
+    "unique_ids": 6779,
+    "repeated_id_groups": 2133,
+    "extra_rows_from_repeated_ids": 3221,
+    "maximum_id_multiplicity": 8,
+    "adult_rows_age_ge_18": 7481,
+    "unique_adult_ids": 4835,
+    "adult_rows_removed_by_keep_first_id": 2646,
+    "adult_fraction_removed_by_keep_first_id": 0.35369602994252103,
+    "warning": "The source file is a 10,000-row teaching-package resample, not original CDC NHANES raw files. Deduplicating IDs changes multiplicities in this resampled file; neither keeping nor dropping copies reconstructs original survey weights/design."
+  },
+  "diabetes_age_cohort_audit": {
+    "source_rows": 100000,
+    "age_groups": [
+      {
+        "group": "age<1",
+        "n": 911,
+        "positive_n": 0,
+        "positive_rate": 0.0,
+        "mean_age": 0.5276838638858398
+      },
+      {
+        "group": "age<18",
+        "n": 17219,
+        "positive_n": 82,
+        "positive_rate": 0.004762181311342122,
+        "mean_age": 8.373343399732851
+      },
+      {
+        "group": "age>=18",
+        "n": 82781,
+        "positive_n": 8418,
+        "positive_rate": 0.10169000132880733,
+        "mean_age": 48.85668208888513
+      },
+      {
+        "group": "age>=65",
+        "n": 18568,
+        "positive_n": 3798,
+        "positive_rate": 0.20454545454545456,
+        "mean_age": 73.87386902197329
+      }
+    ],
+    "warning": "These are descriptive strata of the supplied Kaggle file; they do not prove source age units, participant eligibility, or the original endpoint construction."
+  },
+  "cardio_raw_cleaned_lineage_audit": {
+    "raw_shape": [
+      70000,
+      13
+    ],
+    "cleaned_shape": [
+      68723,
+      13
+    ],
+    "raw_id_unique": 70000,
+    "cleaned_id_unique": 68723,
+    "raw_ids_absent_from_cleaned": 1277,
+    "bp_pairs_swapped_in_cleaned": 101,
+    "negative_raw_sbp_made_positive": 7
+  },
+  "repeated_nested_cv_model_results_legacy_v2": [
+    {
+      "dataset_track": "cardio",
+      "n": 68699,
+      "roc_auc": 0.801601659940777,
+      "ci95": [
+        0.7975549933350468,
+        0.8056483265465073
+      ],
+      "average_precision": 0.7828813028212417,
+      "brier": 0.18039053419201878,
+      "ece": 0.009423542745616973,
+      "delta_auc_vs_age_bmi": 0.13301581980403931,
+      "delta_ci95": [
+        0.12833849334202632,
+        0.1376931462660523
+      ],
+      "p_holm": 1.944473132753418e-27,
+      "cleaning_policy": "legacy_v2"
+    },
+    {
+      "dataset_track": "cardio_screening",
+      "n": 68699,
+      "roc_auc": 0.7907970089035132,
+      "ci95": [
+        0.7862566540091591,
+        0.7953373637978673
+      ],
+      "average_precision": 0.7735242910626439,
+      "brier": 0.18548529945471784,
+      "ece": 0.009669447237923338,
+      "delta_auc_vs_age_bmi": 0.12221116876677528,
+      "delta_ci95": [
+        0.11778221618446075,
+        0.1266401213490898
+      ],
+      "p_holm": 3.9897446603589885e-27,
+      "cleaning_policy": "legacy_v2"
+    },
+    {
+      "dataset_track": "diabetes",
+      "n": 96128,
+      "roc_auc": 0.9787315598355575,
+      "ci95": [
+        0.9774237190876955,
+        0.9800394005834194
+      ],
+      "average_precision": 0.8866761499091425,
+      "brier": 0.05596075278837596,
+      "ece": 0.0860530240068389,
+      "delta_auc_vs_age_bmi": 0.16624875774679204,
+      "delta_ci95": [
+        0.1619171285530451,
+        0.17058038694053898
+      ],
+      "p_holm": 1.512253638483117e-30,
+      "cleaning_policy": "legacy_v2"
+    },
+    {
+      "dataset_track": "diabetes_screening",
+      "n": 96128,
+      "roc_auc": 0.8302190580862846,
+      "ci95": [
+        0.8251003940947277,
+        0.8353377220778415
+      ],
+      "average_precision": 0.3148821255048755,
+      "brier": 0.175349822197639,
+      "ece": 0.27323763909503973,
+      "delta_auc_vs_age_bmi": 0.017736255997519206,
+      "delta_ci95": [
+        0.016082719928139942,
+        0.01938979206689847
+      ],
+      "p_holm": 1.765931099104189e-17,
+      "cleaning_policy": "legacy_v2"
+    },
+    {
+      "dataset_track": "hypertension",
+      "n": 174982,
+      "roc_auc": 0.4989573936790735,
+      "ci95": [
+        0.49438573946770875,
+        0.5035290478904383
+      ],
+      "average_precision": 0.718507174560298,
+      "brier": 0.23943430483242836,
+      "ece": 0.17545377156789835,
+      "delta_auc_vs_age_bmi": -0.002031497574230934,
+      "delta_ci95": [
+        -0.008234395540310451,
+        0.004171400391848583
+      ],
+      "p_holm": 1.0,
+      "cleaning_policy": "legacy_v2"
+    },
+    {
+      "dataset_track": "hypertension_nhanes",
+      "n": 4177,
+      "roc_auc": 0.7270252388426964,
+      "ci95": [
+        0.7117524839927643,
+        0.7422979936926286
+      ],
+      "average_precision": 0.5490985047549543,
+      "brier": 0.21199554494778933,
+      "ece": 0.12086806009032293,
+      "delta_auc_vs_age_bmi": 0.026702444958129793,
+      "delta_ci95": [
+        0.01234601191252542,
+        0.041058878003734166
+      ],
+      "p_holm": 0.0007911009525622426,
+      "cleaning_policy": "legacy_v2"
+    }
+  ],
+  "repeated_nested_cv_environments": [
+    {
+      "dataset_id": "cardio",
+      "track": "full",
+      "status": "COMPLETE",
+      "repeats_completed": 5,
+      "repeats_planned": 5,
+      "environment": {
+        "python": "3.12.3",
+        "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+        "numpy": "2.5.4",
+        "pandas": "3.0.6",
+        "scikit_learn": "1.9.1",
+        "scipy": "1.18.1",
+        "xgboost": "3.4.1",
+        "lightgbm": "4.7.0",
+        "catboost": "1.2.10"
+      }
+    },
+    {
+      "dataset_id": "cardio",
+      "track": "screening",
+      "status": "COMPLETE",
+      "repeats_completed": 5,
+      "repeats_planned": 5,
+      "environment": {
+        "python": "3.12.7",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "numpy": "2.4.1",
+        "pandas": "2.3.3",
+        "scikit_learn": "1.8.0",
+        "scipy": "1.17.1",
+        "xgboost": "3.2.0",
+        "lightgbm": "4.7.0",
+        "catboost": "1.2.10"
+      }
+    },
+    {
+      "dataset_id": "diabetes",
+      "track": "full",
+      "status": "COMPLETE",
+      "repeats_completed": 5,
+      "repeats_planned": 5,
+      "environment": {
+        "python": "3.12.3",
+        "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+        "numpy": "2.5.4",
+        "pandas": "3.0.6",
+        "scikit_learn": "1.9.1",
+        "scipy": "1.18.1",
+        "xgboost": "3.4.1",
+        "lightgbm": "4.7.0",
+        "catboost": "1.2.10"
+      }
+    },
+    {
+      "dataset_id": "diabetes",
+      "track": "screening",
+      "status": "COMPLETE",
+      "repeats_completed": 5,
+      "repeats_planned": 5,
+      "environment": {
+        "python": "3.12.3",
+        "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+        "numpy": "2.5.4",
+        "pandas": "3.0.6",
+        "scikit_learn": "1.9.1",
+        "scipy": "1.18.1",
+        "xgboost": "3.4.1",
+        "lightgbm": "4.7.0",
+        "catboost": "1.2.10"
+      }
+    },
+    {
+      "dataset_id": "hypertension",
+      "track": "full",
+      "status": "COMPLETE",
+      "repeats_completed": 3,
+      "repeats_planned": 3,
+      "environment": {
+        "python": "3.12.3",
+        "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+        "numpy": "2.5.4",
+        "pandas": "3.0.6",
+        "scikit_learn": "1.9.1",
+        "scipy": "1.18.1",
+        "xgboost": "3.4.1",
+        "lightgbm": "4.7.0",
+        "catboost": "1.2.10"
+      }
+    },
+    {
+      "dataset_id": "hypertension_nhanes",
+      "track": "full",
+      "status": "COMPLETE",
+      "repeats_completed": 5,
+      "repeats_planned": 5,
+      "environment": {
+        "python": "3.12.3",
+        "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+        "numpy": "2.5.4",
+        "pandas": "3.0.6",
+        "scikit_learn": "1.9.1",
+        "scipy": "1.18.1",
+        "xgboost": "3.4.1",
+        "lightgbm": "4.7.0",
+        "catboost": "1.2.10"
+      }
+    }
+  ],
+  "n_distinct_repeated_cv_environments": 2,
+  "analysis_stream_timestamps": {
+    "calibration_extended": {
+      "files": 4,
+      "timestamps_utc": [
+        "2026-11-20T11:57:24Z",
+        "2026-11-20T11:57:25Z"
+      ]
+    },
+    "fairness_extended": {
+      "files": 4,
+      "timestamps_utc": [
+        "2026-11-20T11:56:07Z",
+        "2026-11-20T11:56:09Z",
+        "2026-11-20T11:56:10Z",
+        "2026-11-20T11:56:11Z"
+      ]
+    },
+    "robustness_extended": {
+      "files": 4,
+      "timestamps_utc": [
+        "2026-11-20T11:56:48Z",
+        "2026-11-20T11:56:49Z",
+        "2026-11-20T11:56:50Z"
+      ]
+    },
+    "split_conformal": {
+      "files": 6,
+      "timestamps_utc": [
+        "2026-11-28T15:00:20Z",
+        "2026-11-28T15:05:45Z",
+        "2026-11-28T15:11:23Z",
+        "2026-11-28T15:21:42Z",
+        "2026-11-28T15:23:02Z",
+        "2026-11-28T15:27:51Z"
+      ]
+    },
+    "repeated_nested_cv": {
+      "files": 6,
+      "timestamps_utc": []
+    }
+  }
+}

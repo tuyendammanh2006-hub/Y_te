@@ -1,0 +1,55 @@
+  [diabetes] repeat 1/5 (seed=42)
+    outer 1/5: chọn CatBoost (inner AUC 0.9784) -> outer AUC 0.9793
+    outer 2/5: chọn CatBoost (inner AUC 0.9788) -> outer AUC 0.9770
+    outer 3/5: chọn CatBoost (inner AUC 0.9781) -> outer AUC 0.9788
+    outer 4/5: chọn CatBoost (inner AUC 0.9780) -> outer AUC 0.9793
+    outer 5/5: chọn CatBoost (inner AUC 0.9778) -> outer AUC 0.9794
+    xong repeat 1 trong 241.4s | pooled nested AUC=0.9787
+  [diabetes] repeat 2/5 (seed=1042)
+  [diabetes] repeat 0: đã có checkpoint, bỏ qua
+  [diabetes] repeat 2/5 (seed=1042)
+    outer 1/5: chọn CatBoost (inner AUC 0.9783) -> outer AUC 0.9787
+    outer 2/5: chọn CatBoost (inner AUC 0.9782) -> outer AUC 0.9794
+    outer 3/5: chọn CatBoost (inner AUC 0.9780) -> outer AUC 0.9798
+    outer 4/5: chọn CatBoost (inner AUC 0.9779) -> outer AUC 0.9784
+    outer 5/5: chọn CatBoost (inner AUC 0.9784) -> outer AUC 0.9773
+    xong repeat 2 trong 270.7s | pooled nested AUC=0.9787
+  [diabetes] repeat 3/5 (seed=2042)
+    outer 1/5: chọn CatBoost (inner AUC 0.9780) -> outer AUC 0.9799
+    outer 2/5: chọn CatBoost (inner AUC 0.9784) -> outer AUC 0.9780
+    outer 3/5: chọn CatBoost (inner AUC 0.9785) -> outer AUC 0.9792
+    outer 4/5: chọn CatBoost (inner AUC 0.9779) -> outer AUC 0.9796
+    outer 5/5: chọn CatBoost (inner AUC 0.9786) -> outer AUC 0.9771
+    xong repeat 3 trong 267.8s | pooled nested AUC=0.9787
+  [diabetes] repeat 4/5 (seed=3042)
+    outer 1/5: chọn CatBoost (inner AUC 0.9783) -> outer AUC 0.9790
+    outer 2/5: chọn CatBoost (inner AUC 0.9782) -> outer AUC 0.9781
+    outer 3/5: chọn CatBoost (inner AUC 0.9776) -> outer AUC 0.9808
+    outer 4/5: chọn CatBoost (inner AUC 0.9791) -> outer AUC 0.9755
+    outer 5/5: chọn CatBoost (inner AUC 0.9777) -> outer AUC 0.9796
+    xong repeat 4 trong 268.1s | pooled nested AUC=0.9786
+  [diabetes] repeat 5/5 (seed=4042)
+    outer 1/5: chọn CatBoost (inner AUC 0.9784) -> outer AUC 0.9786
+    outer 2/5: chọn CatBoost (inner AUC 0.9780) -> outer AUC 0.9803
+    outer 3/5: chọn CatBoost (inner AUC 0.9780) -> outer AUC 0.9793
+    outer 4/5: chọn CatBoost (inner AUC 0.9785) -> outer AUC 0.9780
+    outer 5/5: chọn CatBoost (inner AUC 0.9786) -> outer AUC 0.9778
+    xong repeat 5 trong 269.0s | pooled nested AUC=0.9788
+[diabetes/full/research/strict_v3] status=COMPLETE repeats=5/5
+  ROC-AUC fold-level mean=0.9787 corrected 95% CI=(0.9774, 0.9800)
+Traceback (most recent call last):
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 604, in <module>
+    s = run_repeated_nested_cv(a.disease, a.mode, a.track, a.repeats, resume=not a.no_resume,
+                               cleaning_policy=a.cleaning_policy, grouping_strategy=a.grouping_strategy,
+                               ignore_overrides=a.ignore_overrides,
+                               log=lambda m: print(m, flush=True))
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 434, in run_repeated_nested_cv
+    log(f"  [{tag}] repeat {r}: \u0111� c� checkpoint, b\u1ecf qua")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 607, in <lambda>
+    log=lambda m: print(m, flush=True))
+                  ~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\damma\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u0111' in position 23: character maps to <undefined>

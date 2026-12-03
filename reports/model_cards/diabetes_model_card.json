@@ -1,0 +1,61 @@
+{
+  "model_name": "diabetes_best_model",
+  "disease_label_vi": "Đái tháo đường",
+  "algorithm": "CatBoost",
+  "version": "v2 (Nested Stratified 5-Fold CV, Outer OOF)",
+  "evaluation_method": "Nested Stratified 5-Fold CV (outer=5, inner=3) for model selection; final model refit on 100% cleaned training data",
+  "training_data": {
+    "n_total": 96128,
+    "positive_rate": 0.08823651797603196,
+    "numeric_features": [
+      "age",
+      "bmi",
+      "HbA1c_level",
+      "blood_glucose_level"
+    ],
+    "categorical_features": [
+      "gender",
+      "smoking_history",
+      "hypertension",
+      "heart_disease"
+    ],
+    "dataset_health_score": 77.5,
+    "dataset_health_status": "❌ Fail"
+  },
+  "performance": {
+    "source": "nested_cv_outer_oof",
+    "is_official_performance": true,
+    "outer_splits": 5,
+    "inner_splits": 3,
+    "roc_auc_oof": 0.9787104798001938,
+    "roc_auc_ci_95": "0.9787 (95% CI: 0.9775–0.9797)",
+    "brier_score": 0.05595238445914292,
+    "f1_score": 0.6376465747788521,
+    "precision": 0.4897301396701005,
+    "recall": 0.9135817024286725,
+    "mcc": 0.6283281156779649,
+    "average_precision": 0.8866136426139068
+  },
+  "deployment_model_selection_non_official": {
+    "roc_auc_full_data_cv": 0.9787104798001938,
+    "note": "Full-data CV is used for final deployment model selection and is NOT an unbiased performance estimate."
+  },
+  "fairness": {
+    "equal_opportunity_diff_gender": 0.03152820956946045,
+    "demographic_parity_diff_gender": 0.04733598021202198,
+    "mitigation_available": true
+  },
+  "robustness": {
+    "max_auc_drop_30pct_noise": 0.03622322050456728
+  },
+  "overfitting_check": {
+    "auc_in_sample": 0.9849,
+    "auc_oof": 0.9787,
+    "gap": 0.0062,
+    "verdict": "✅ Không có dấu hiệu overfitting/underfitting đáng kể"
+  },
+  "intended_use": "Hỗ trợ sàng lọc sơ bộ nguy cơ đái tháo đường type 2 dựa trên tuổi, BMI, HbA1c, glucose máu, tăng huyết áp, bệnh tim mạch, tiền sử hút thuốc.",
+  "out_of_scope_use": "KHÔNG dùng để tự chẩn đoán, tự điều trị, hoặc thay thế tư vấn/xét nghiệm y khoa. KHÔNG dùng cho dân số/độ tuổi ngoài phạm vi dữ liệu huấn luyện.",
+  "caution": "HbA1c/glucose máu gần như định nghĩa ra chẩn đoán — Track A (sàng lọc, không xét nghiệm) có AUC thấp hơn đáng kể (~0,15), chỉ nên dùng làm bước sàng lọc sơ bộ, không thay thế xét nghiệm.",
+  "ethical_considerations": "Recommendation Engine là rule-based, không phải hệ chẩn đoán được kiểm chứng lâm sàng. Xem Fairness Analysis để biết chênh lệch hiệu năng giữa các nhóm nhân khẩu học trước khi triển khai cho một quần thể cụ thể."
+}

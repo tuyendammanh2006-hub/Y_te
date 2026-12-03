@@ -1,0 +1,155 @@
+{
+  "source_file": "nhanes_cdc_2009_2012.csv",
+  "sha256": "57ba3b9c02e70de72329d4099087d8957110c5151cfaebe7b4eed0df8a7373a3",
+  "shape": [
+    20293,
+    112
+  ],
+  "rows_by_cycle": {
+    "2009-2010": 10537,
+    "2011-2012": 9756
+  },
+  "sddsrvyr_by_cycle": {
+    "6": 10537,
+    "7": 9756
+  },
+  "seqn": {
+    "missing": 0,
+    "unique": 20293,
+    "duplicates": 0
+  },
+  "weight_validation": {
+    "max_abs_wtmec4yr_minus_half_wtmec2yr": 0.0,
+    "zero_wtmec4yr_rows": 702
+  },
+  "design": {
+    "strata": 29,
+    "psu": 62,
+    "psus_per_stratum_distribution": {
+      "2": 25,
+      "3": 4
+    },
+    "strata_psu_df": 33
+  },
+  "bp_pair_validation": {
+    "paired_measurements": 44126,
+    "invalid_paired_readings": 0,
+    "unpaired_single_values": 0,
+    "valid_readings_per_person_in_adult_mec_domain": {
+      "0": 547,
+      "1": 93,
+      "2": 116,
+      "3": 11219
+    },
+    "dbp_zero_readings_in_adult_mec_domain": 239,
+    "participants_with_any_dbp_zero": 144,
+    "dbp_zero_valid_per_cdc_codebook": true
+  },
+  "endpoint": {
+    "name": "survey_measured_elevated_bp_single_exam",
+    "definition": "Mean of valid paired readings: mean SBP >=130 OR mean DBP >=80; not confirmed clinical hypertension.",
+    "primary_minimum_valid_readings": 2,
+    "results": {
+      "at_least_1_valid_reading": {
+        "n": 11428,
+        "events": 4247,
+        "unweighted_prevalence": 0.3716310815540777,
+        "estimate": 0.34201428810595436,
+        "se_taylor": 0.008743706822879399,
+        "df": 33,
+        "ci95_lower": 0.3242250828183941,
+        "ci95_upper": 0.35980349339351464,
+        "weighted_denominator": 219735269.88442248,
+        "n_psu": 62,
+        "n_strata": 29,
+        "variance_method": "Taylor linearization of weighted ratio; PSU totals centered within masked stratum; t(df=PSU-strata)"
+      },
+      "primary_at_least_2_valid_readings": {
+        "n": 11335,
+        "events": 4204,
+        "unweighted_prevalence": 0.37088663431848257,
+        "estimate": 0.34112820045282966,
+        "se_taylor": 0.008741801023089815,
+        "df": 33,
+        "ci95_lower": 0.32334287254409516,
+        "ci95_upper": 0.35891352836156415,
+        "weighted_denominator": 218198344.92591,
+        "n_psu": 62,
+        "n_strata": 29,
+        "variance_method": "Taylor linearization of weighted ratio; PSU totals centered within masked stratum; t(df=PSU-strata)"
+      },
+      "sensitivity_3_valid_readings": {
+        "n": 11219,
+        "events": 4145,
+        "unweighted_prevalence": 0.3694625189410821,
+        "estimate": 0.3399664841524282,
+        "se_taylor": 0.008836155194842769,
+        "df": 33,
+        "ci95_lower": 0.32198919123788416,
+        "ci95_upper": 0.3579437770669722,
+        "weighted_denominator": 216326983.864379,
+        "n_psu": 62,
+        "n_strata": 29,
+        "variance_method": "Taylor linearization of weighted ratio; PSU totals centered within masked stratum; t(df=PSU-strata)"
+      },
+      "sensitivity_threshold_140_90": {
+        "n": 11335,
+        "events": 1965,
+        "unweighted_prevalence": 0.1733568592853992,
+        "estimate": 0.14296616384384064,
+        "se_taylor": 0.005117702638600315,
+        "df": 33,
+        "ci95_lower": 0.13255411953781146,
+        "ci95_upper": 0.15337820814986983,
+        "weighted_denominator": 218198344.92591,
+        "n_psu": 62,
+        "n_strata": 29,
+        "variance_method": "Taylor linearization of weighted ratio; PSU totals centered within masked stratum; t(df=PSU-strata)"
+      }
+    }
+  },
+  "predictor_missingness_primary_sample": {
+    "RIDAGEYR": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "BMXBMI": {
+      "n_missing": 124,
+      "pct_missing": 0.01093956771063079
+    },
+    "BMXWAIST": {
+      "n_missing": 514,
+      "pct_missing": 0.045346272606969565
+    },
+    "BPXPLS": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "INDFMPIR": {
+      "n_missing": 1008,
+      "pct_missing": 0.08892809880899867
+    },
+    "RIAGENDR": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "RIDRETH1": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    }
+  },
+  "questionnaire_fields_available": {
+    "BPQ020": false,
+    "BPQ030": false,
+    "BPQ040A": false,
+    "BPQ050A": false
+  },
+  "interpretation": [
+    "User-supplied merged extract corroborates official cycle, variable and weight structure; full lineage from individual CDC XPT files still requires original component files and checksums.",
+    "Primary outcome is single-visit measured elevated BP, not a clinical diagnosis or longitudinal incident hypertension.",
+    "DBP=0 is retained because CDC BPX codebook permits zero diastolic values; invalid pair checks are applied at reading level.",
+    "WTMEC4YR is used for combined 2009-2012 MEC exam analyses; use survey design strata/PSU for population variance.",
+    "BPQ diagnosis/treatment variables are absent; merge cycle-specific BPQ_F/BPQ_G by SEQN if a self-reported diagnosis endpoint is required.",
+    "Model performance on a random holdout is internal validation, not population inference and not independent external validation."
+  ]
+}

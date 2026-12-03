@@ -1,0 +1,65 @@
+{
+  "model_name": "cardio_best_model",
+  "disease_label_vi": "Bệnh tim mạch",
+  "algorithm": "CatBoost",
+  "version": "v2 (Nested Stratified 5-Fold CV, Outer OOF)",
+  "evaluation_method": "Nested Stratified 5-Fold CV (outer=5, inner=3) for model selection; final model refit on 100% cleaned training data",
+  "training_data": {
+    "n_total": 68699,
+    "positive_rate": 0.49497081471346016,
+    "numeric_features": [
+      "age_years",
+      "height",
+      "weight",
+      "ap_hi",
+      "ap_lo",
+      "bmi"
+    ],
+    "categorical_features": [
+      "gender",
+      "cholesterol",
+      "gluc",
+      "smoke",
+      "alco",
+      "active"
+    ],
+    "dataset_health_score": 100.0,
+    "dataset_health_status": "✅ Pass"
+  },
+  "performance": {
+    "source": "nested_cv_outer_oof",
+    "is_official_performance": true,
+    "outer_splits": 5,
+    "inner_splits": 3,
+    "roc_auc_oof": 0.8014286604532798,
+    "roc_auc_ci_95": "0.8014 (95% CI: 0.7981–0.8051)",
+    "brier_score": 0.18040191431973382,
+    "f1_score": 0.7228923001949318,
+    "precision": 0.7496525584333544,
+    "recall": 0.697976708622515,
+    "mcc": 0.47095087621920323,
+    "average_precision": 0.782950444485516
+  },
+  "deployment_model_selection_non_official": {
+    "roc_auc_full_data_cv": 0.8014286604532798,
+    "note": "Full-data CV is used for final deployment model selection and is NOT an unbiased performance estimate."
+  },
+  "fairness": {
+    "equal_opportunity_diff_gender": 0.006155312735173668,
+    "demographic_parity_diff_gender": 0.00042978300150858795,
+    "mitigation_available": true
+  },
+  "robustness": {
+    "max_auc_drop_30pct_noise": 0.02163926943379535
+  },
+  "overfitting_check": {
+    "auc_in_sample": 0.8164,
+    "auc_oof": 0.8014,
+    "gap": 0.0149,
+    "verdict": "✅ Không có dấu hiệu overfitting/underfitting đáng kể"
+  },
+  "intended_use": "Hỗ trợ sàng lọc sơ bộ nguy cơ bệnh tim mạch dựa trên các chỉ số lâm sàng cơ bản (tuổi, huyết áp, cholesterol, glucose, BMI, lối sống).",
+  "out_of_scope_use": "KHÔNG dùng để tự chẩn đoán, tự điều trị, hoặc thay thế tư vấn/xét nghiệm y khoa. KHÔNG dùng cho dân số/độ tuổi ngoài phạm vi dữ liệu huấn luyện.",
+  "caution": "Mô hình bỏ sót (FN) nhiều hơn ở nhóm BMI bình thường và nhóm tuổi 40-60 — xem Error Analysis. KHÔNG loại trừ nguy cơ tim mạch chỉ vì bệnh nhân có BMI bình thường hoặc còn trẻ.",
+  "ethical_considerations": "Recommendation Engine là rule-based, không phải hệ chẩn đoán được kiểm chứng lâm sàng. Xem Fairness Analysis để biết chênh lệch hiệu năng giữa các nhóm nhân khẩu học trước khi triển khai cho một quần thể cụ thể."
+}

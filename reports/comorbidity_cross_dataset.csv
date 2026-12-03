@@ -1,0 +1,10 @@
+disease,feature,mean_positive,mean_negative,point_biserial_r,p_value
+hypertension,shared_age,53.45,53.6,-0.003,0.16425345957379114
+hypertension,shared_bmi,27.49,27.51,-0.001,0.6712312385626888
+hypertension,shared_glucose,134.49,134.5,-0.0,0.9573193923491116
+cardio,shared_age,54.93,51.69,0.24,0.0
+cardio,shared_bmi,28.47,26.47,0.19,0.0
+cardio,shared_glucose,1.28,1.18,0.09,5.261680167694456e-124
+diabetes,shared_age,60.93,39.95,0.265,0.0
+diabetes,shared_bmi,32.0,26.87,0.215,0.0
+diabetes,shared_glucose,194.03,132.82,0.424,0.0

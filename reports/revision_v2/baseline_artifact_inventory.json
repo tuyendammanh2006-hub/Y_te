@@ -1,0 +1,1116 @@
+{
+ "generated_at_utc": "2026-11-19T13:59:51Z",
+ "python": "3.12.3",
+ "purpose": "baseline snapshot before revision V2",
+ "groups": {
+  "data/raw": {
+   "n_files": 7,
+   "total_bytes": 31811395,
+   "files": [
+    {
+     "path": "data/raw/DATA_PROVENANCE.md",
+     "bytes": 3047,
+     "sha256": "63a9809a9918add82394580c13cf4962fb405d3da0e881587201ef3cc37ccd2d"
+    },
+    {
+     "path": "data/raw/NHANES_SOURCE.md",
+     "bytes": 2242,
+     "sha256": "c68e35ced0b46e8e677d595c68abd9b4b077642c5d7a2062ef7e31e3ba1b098e"
+    },
+    {
+     "path": "data/raw/cardio_train.csv",
+     "bytes": 2941524,
+     "sha256": "21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c"
+    },
+    {
+     "path": "data/raw/cardio_train_cleaned.csv",
+     "bytes": 2886198,
+     "sha256": "ff446f471bea69526ade98f2267467fa704ff8f5a7f06fcb53393d15c9f378ce"
+    },
+    {
+     "path": "data/raw/diabetes_prediction_dataset.csv",
+     "bytes": 3810356,
+     "sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b"
+    },
+    {
+     "path": "data/raw/hypertension_dataset.csv",
+     "bytes": 18962020,
+     "sha256": "51b64d8b95f2ad8bc1f15e54978dbcf0281e59640383ed993e12b41aee8f1084"
+    },
+    {
+     "path": "data/raw/nhanes_raw.csv",
+     "bytes": 3206008,
+     "sha256": "83a8de3f0a96dfc0abbe1abd38a9b2d377e89dc209c1c1057c3cccaa20d3b295"
+    }
+   ]
+  },
+  "data/processed": {
+   "n_files": 40,
+   "total_bytes": 178256276,
+   "files": [
+    {
+     "path": "data/processed/cardio_X_test_raw.csv",
+     "bytes": 710168,
+     "sha256": "4b57e4324a6258718181519363e9c8bbea32980aba443935f1a66305e28a5df5"
+    },
+    {
+     "path": "data/processed/cardio_demo_sample_X.csv",
+     "bytes": 710168,
+     "sha256": "4b57e4324a6258718181519363e9c8bbea32980aba443935f1a66305e28a5df5"
+    },
+    {
+     "path": "data/processed/cardio_demo_sample_y.csv",
+     "bytes": 27487,
+     "sha256": "2e4d460209e050fe08d0c32b96d4ef3f9a1770d39727dc77c706c64470ee0d6d"
+    },
+    {
+     "path": "data/processed/cardio_full_cleaned.csv",
+     "bytes": 7233454,
+     "sha256": "533ec2f3b60e63bdc72b8859c888f8755683434812be5028332697ba572078d1"
+    },
+    {
+     "path": "data/processed/cardio_oof_predictions.csv",
+     "bytes": 15367137,
+     "sha256": "0d894256be435c897c126b64ba2cef965edff04c290e6f1c23cd243fa3a8be46"
+    },
+    {
+     "path": "data/processed/cardio_screening_X_test_raw.csv",
+     "bytes": 655191,
+     "sha256": "aed680875963624b2d04b99a4c354d4fd4e5fd220d1be6eb84a470afb199ace0"
+    },
+    {
+     "path": "data/processed/cardio_screening_demo_sample_X.csv",
+     "bytes": 655191,
+     "sha256": "aed680875963624b2d04b99a4c354d4fd4e5fd220d1be6eb84a470afb199ace0"
+    },
+    {
+     "path": "data/processed/cardio_screening_demo_sample_y.csv",
+     "bytes": 27487,
+     "sha256": "2e4d460209e050fe08d0c32b96d4ef3f9a1770d39727dc77c706c64470ee0d6d"
+    },
+    {
+     "path": "data/processed/cardio_screening_oof_predictions.csv",
+     "bytes": 12091826,
+     "sha256": "7920ce6c839ff3ece035adff1768a5e309afa8b1341ed374bcbacee53a3febf2"
+    },
+    {
+     "path": "data/processed/cardio_screening_y_test.csv",
+     "bytes": 27487,
+     "sha256": "2e4d460209e050fe08d0c32b96d4ef3f9a1770d39727dc77c706c64470ee0d6d"
+    },
+    {
+     "path": "data/processed/cardio_y_test.csv",
+     "bytes": 27487,
+     "sha256": "2e4d460209e050fe08d0c32b96d4ef3f9a1770d39727dc77c706c64470ee0d6d"
+    },
+    {
+     "path": "data/processed/diabetes_X_test_raw.csv",
+     "bytes": 693667,
+     "sha256": "f01acd948b1e3a748f46aed3e14705d190a529e5deb5a59d65a21956824d0e4c"
+    },
+    {
+     "path": "data/processed/diabetes_demo_sample_X.csv",
+     "bytes": 693667,
+     "sha256": "f01acd948b1e3a748f46aed3e14705d190a529e5deb5a59d65a21956824d0e4c"
+    },
+    {
+     "path": "data/processed/diabetes_demo_sample_y.csv",
+     "bytes": 38459,
+     "sha256": "2d67d82271de1f5d47a194e65c2428254734a565aca3ad51410d08556cb858e6"
+    },
+    {
+     "path": "data/processed/diabetes_full_cleaned.csv",
+     "bytes": 6503167,
+     "sha256": "19b082b1a9ca532dff13e1b31646f97ebdb295c8a6140cad6134912b2cbbc250"
+    },
+    {
+     "path": "data/processed/diabetes_oof_predictions.csv",
+     "bytes": 19399704,
+     "sha256": "2b6eded87f3d36c234ed976adf642ef434f338a8d82c62df9d1414dc4beb758c"
+    },
+    {
+     "path": "data/processed/diabetes_screening_X_test_raw.csv",
+     "bytes": 543912,
+     "sha256": "f58d3ad7217ae3ae2d63622ff1deb41e1c7dbd768ca10cf3536b8c5252aea9b2"
+    },
+    {
+     "path": "data/processed/diabetes_screening_demo_sample_X.csv",
+     "bytes": 543912,
+     "sha256": "f58d3ad7217ae3ae2d63622ff1deb41e1c7dbd768ca10cf3536b8c5252aea9b2"
+    },
+    {
+     "path": "data/processed/diabetes_screening_demo_sample_y.csv",
+     "bytes": 38459,
+     "sha256": "2d67d82271de1f5d47a194e65c2428254734a565aca3ad51410d08556cb858e6"
+    },
+    {
+     "path": "data/processed/diabetes_screening_oof_predictions.csv",
+     "bytes": 16105894,
+     "sha256": "0a52b329ae43c5bebf24341ded03eebb3046b5b2fee1305c315919988d46d6c3"
+    },
+    {
+     "path": "data/processed/diabetes_screening_y_test.csv",
+     "bytes": 38459,
+     "sha256": "2d67d82271de1f5d47a194e65c2428254734a565aca3ad51410d08556cb858e6"
+    },
+    {
+     "path": "data/processed/diabetes_y_test.csv",
+     "bytes": 38459,
+     "sha256": "2d67d82271de1f5d47a194e65c2428254734a565aca3ad51410d08556cb858e6"
+    },
+    {
+     "path": "data/processed/hypertension_X_test_raw.csv",
+     "bytes": 3629232,
+     "sha256": "d90fc5b0173b69d8930aca24dfc23476e7f82d9ef0e20063c23c29ab71d901ba"
+    },
+    {
+     "path": "data/processed/hypertension_demo_sample_X.csv",
+     "bytes": 3629232,
+     "sha256": "d90fc5b0173b69d8930aca24dfc23476e7f82d9ef0e20063c23c29ab71d901ba"
+    },
+    {
+     "path": "data/processed/hypertension_demo_sample_y.csv",
+     "bytes": 70001,
+     "sha256": "410b15a5abd6e658e742f3419989f7382aabbba63b41481168d19501a1f4cf86"
+    },
+    {
+     "path": "data/processed/hypertension_full_cleaned.csv",
+     "bytes": 25609624,
+     "sha256": "12ac0567068196414785ddb60d65d93321fb816493d4ae95b2dcfb5854972d90"
+    },
+    {
+     "path": "data/processed/hypertension_nhanes_X_test_raw.csv",
+     "bytes": 49293,
+     "sha256": "4ad2dd72cdea02d80ac175b4be2ebace6b031d6110716835256ac9a7add1bb6b"
+    },
+    {
+     "path": "data/processed/hypertension_nhanes_demo_sample_X.csv",
+     "bytes": 49293,
+     "sha256": "4ad2dd72cdea02d80ac175b4be2ebace6b031d6110716835256ac9a7add1bb6b"
+    },
+    {
+     "path": "data/processed/hypertension_nhanes_demo_sample_y.csv",
+     "bytes": 1679,
+     "sha256": "7fee358afb245e1c677ffd891bc80cd20bc64825984cc09d99198b31f097eb17"
+    },
+    {
+     "path": "data/processed/hypertension_nhanes_full_cleaned.csv",
+     "bytes": 1554877,
+     "sha256": "9aabd483afa09475bc11b1b61ff4b649b8028fc4a53bf613cc29d36771093dd6"
+    },
+    {
+     "path": "data/processed/hypertension_nhanes_oof_predictions.csv",
+     "bytes": 1008514,
+     "sha256": "3e2e387ee88ecc60e3079f58ac1c28687eef026c2f68b490f3df86464183871d"
+    },
+    {
+     "path": "data/processed/hypertension_nhanes_screening_X_test_raw.csv",
+     "bytes": 41090,
+     "sha256": "4a795fc7b2aabdc197740940d76fe24871e4e83c5d580af8a8ba1a063c25ffaf"
+    },
+    {
+     "path": "data/processed/hypertension_nhanes_screening_demo_sample_X.csv",
+     "bytes": 41090,
+     "sha256": "4a795fc7b2aabdc197740940d76fe24871e4e83c5d580af8a8ba1a063c25ffaf"
+    },
+    {
+     "path": "data/processed/hypertension_nhanes_screening_demo_sample_y.csv",
+     "bytes": 1679,
+     "sha256": "7fee358afb245e1c677ffd891bc80cd20bc64825984cc09d99198b31f097eb17"
+    },
+    {
+     "path": "data/processed/hypertension_nhanes_screening_oof_predictions.csv",
+     "bytes": 785839,
+     "sha256": "115058269ab4531faef9f9c1beae192c2b5475764c15eaf8c846fbf360b54202"
+    },
+    {
+     "path": "data/processed/hypertension_nhanes_screening_y_test.csv",
+     "bytes": 1679,
+     "sha256": "7fee358afb245e1c677ffd891bc80cd20bc64825984cc09d99198b31f097eb17"
+    },
+    {
+     "path": "data/processed/hypertension_nhanes_y_test.csv",
+     "bytes": 1679,
+     "sha256": "7fee358afb245e1c677ffd891bc80cd20bc64825984cc09d99198b31f097eb17"
+    },
+    {
+     "path": "data/processed/hypertension_oof_predictions.csv",
+     "bytes": 46831388,
+     "sha256": "560eb361c70ef205f3277c91cd7fc6e84290db42dcdbdd4b28086e409d82fbb8"
+    },
+    {
+     "path": "data/processed/hypertension_y_test.csv",
+     "bytes": 70001,
+     "sha256": "410b15a5abd6e658e742f3419989f7382aabbba63b41481168d19501a1f4cf86"
+    },
+    {
+     "path": "data/processed/unified_population_shared_features.csv",
+     "bytes": 12709244,
+     "sha256": "96f6f5784f84d439d8f761bfaaae4a9de59747d75c18c6260fcdbd59a8b91190"
+    }
+   ]
+  },
+  "models": {
+   "n_files": 52,
+   "total_bytes": 14682830,
+   "files": [
+    {
+     "path": "models/cardio_best_model.pkl",
+     "bytes": 343877,
+     "sha256": "b72cec172f69680c78980a8835b61b2e581515602c1eb9648aa08896c7a1b278"
+    },
+    {
+     "path": "models/cardio_best_model_metadata.json",
+     "bytes": 3068,
+     "sha256": "b07fbb19f0718b870363a665811695ad2feef92d63b8925e395458f7729a458e"
+    },
+    {
+     "path": "models/cardio_metrics_comparison.csv",
+     "bytes": 2424,
+     "sha256": "18d51f47ace758eb8c05e0d91a03e2facad77da79c8d64e4212d2cd88adfa73d"
+    },
+    {
+     "path": "models/cardio_preprocessor.pkl",
+     "bytes": 3866,
+     "sha256": "75e4f83bb9fdbc689922c1a356b075fdab3b8746714b87bf32d92536b27b9a05"
+    },
+    {
+     "path": "models/cardio_screening_best_model.pkl",
+     "bytes": 342275,
+     "sha256": "31858afb324ab6b988913854ed04829ccf36ac1172380b8a747463d23dff34fe"
+    },
+    {
+     "path": "models/cardio_screening_best_model_metadata.json",
+     "bytes": 3241,
+     "sha256": "9bb263753556584ba75172e68405daa543fe3d770681aa5fe9776a62604da43e"
+    },
+    {
+     "path": "models/cardio_screening_metrics_comparison.csv",
+     "bytes": 2421,
+     "sha256": "7c2e7270db18195070eb60029d4a3f547261242ce4c7a80d2dcde775948a137c"
+    },
+    {
+     "path": "models/cardio_screening_preprocessor.pkl",
+     "bytes": 3622,
+     "sha256": "957d5ace1559fc8798c4a1485d976350d1668d1bbc784320470ec512f441082f"
+    },
+    {
+     "path": "models/diabetes_best_model.pkl",
+     "bytes": 340177,
+     "sha256": "69855225e5c48a4b1eaa7ed181e966e6ce2d16bd26062391c56f8a6904540150"
+    },
+    {
+     "path": "models/diabetes_best_model_metadata.json",
+     "bytes": 3073,
+     "sha256": "a042daf84004ac94745b608518eaeefff86d6c94936e258db4fd53e7764f926f"
+    },
+    {
+     "path": "models/diabetes_metrics_comparison.csv",
+     "bytes": 2418,
+     "sha256": "2e4e55170b07ee5fd021d3ffd2cc75c5f67950cf8141a3af4efc5d1c6855da77"
+    },
+    {
+     "path": "models/diabetes_preprocessor.pkl",
+     "bytes": 4298,
+     "sha256": "8c05bf2c13f572e585837bec502eac5aade63c8a2b434706ba84c4c5535aa8a9"
+    },
+    {
+     "path": "models/diabetes_screening_best_model.pkl",
+     "bytes": 329235,
+     "sha256": "ae07023e6f27430470d5911abfa55a4688a3619c60d914235464f909e205125e"
+    },
+    {
+     "path": "models/diabetes_screening_best_model_metadata.json",
+     "bytes": 3252,
+     "sha256": "93e6c5509188578e0640e6957936bcc16c4d7f666ceb875446a5048734b6383a"
+    },
+    {
+     "path": "models/diabetes_screening_metrics_comparison.csv",
+     "bytes": 2423,
+     "sha256": "84881f09f00d16b2a239a9bb7e17e1222aa8cd8ff22cb9aa3855ca80d1010552"
+    },
+    {
+     "path": "models/diabetes_screening_preprocessor.pkl",
+     "bytes": 4122,
+     "sha256": "f9e14c33f900eb7b5de847e9bafcf815f8ade46f9982af92cfcbad809c4312b4"
+    },
+    {
+     "path": "models/hypertension_best_model.pkl",
+     "bytes": 1039956,
+     "sha256": "42076a59d61cef46317bf6ed1844b229856ecbc8847171dab22b86cf7ca54b7b"
+    },
+    {
+     "path": "models/hypertension_best_model_metadata.json",
+     "bytes": 3094,
+     "sha256": "d54815587c12cb97770808cf5414c42ba005694125aa30d3eb29c12e246263ff"
+    },
+    {
+     "path": "models/hypertension_metrics_comparison.csv",
+     "bytes": 2462,
+     "sha256": "9581873a568e95697142c5ad7b722e67a78e71bd83d3f9b88cd4159d1bd07b12"
+    },
+    {
+     "path": "models/hypertension_nhanes_best_model.pkl",
+     "bytes": 1599,
+     "sha256": "4e8187b52a13c5d6c5b1c9f16e6a8cbf0549b883248530c9db2661ed28765589"
+    },
+    {
+     "path": "models/hypertension_nhanes_best_model_metadata.json",
+     "bytes": 3099,
+     "sha256": "40dab79735529dcc757c1dde4ca1ae84973cdfaa04652b89a2b2bc1626b06e37"
+    },
+    {
+     "path": "models/hypertension_nhanes_metrics_comparison.csv",
+     "bytes": 2381,
+     "sha256": "13bb48ab236dee17b5c40317ea93cc3f24cf8f3913f0cd7acf4ebf4e8127f5dc"
+    },
+    {
+     "path": "models/hypertension_nhanes_preprocessor.pkl",
+     "bytes": 4885,
+     "sha256": "c4df7f0bff4b3168459c21db37ea64198a98a8eea8db63cf6a56a3cecc7395d8"
+    },
+    {
+     "path": "models/hypertension_nhanes_screening_best_model.pkl",
+     "bytes": 1551,
+     "sha256": "3ea7deb09f954d6a39aa25c223c8bd4ae1279a560762fad26c68c8b665a419ab"
+    },
+    {
+     "path": "models/hypertension_nhanes_screening_best_model_metadata.json",
+     "bytes": 3276,
+     "sha256": "2fbaff46ccc7bcd20aa0e8fa447790b0415962c206dce52cd981eb506ff7f64b"
+    },
+    {
+     "path": "models/hypertension_nhanes_screening_metrics_comparison.csv",
+     "bytes": 2386,
+     "sha256": "acc583c3e85a81bd9db3c18500ac15125025237e355cb37c36f892865f04bfc7"
+    },
+    {
+     "path": "models/hypertension_nhanes_screening_preprocessor.pkl",
+     "bytes": 4741,
+     "sha256": "f5def397bf1bf02cd3ec62e5b93436166184100d3c0d75bcef7036e738d171d2"
+    },
+    {
+     "path": "models/hypertension_preprocessor.pkl",
+     "bytes": 6317,
+     "sha256": "8cdd055155f27d1f5da9ea804a664bfeb53108183a5090ef50195545f441b822"
+    },
+    {
+     "path": "models/embeddings/cardio_autoencoder.pkl",
+     "bytes": 31927,
+     "sha256": "a8c09fd215f773ee4c6fb4638ea77ad4eeecff6a2cbeeeb0d5223603b5df9299"
+    },
+    {
+     "path": "models/embeddings/cardio_embed_preprocessor.pkl",
+     "bytes": 3866,
+     "sha256": "9c52c66677b89f31427a815fe696a6aba88d7f1b721eb5b3b97db7fc1844c7c4"
+    },
+    {
+     "path": "models/embeddings/cardio_embedding_metadata.json",
+     "bytes": 1785,
+     "sha256": "35c419e24c46d235265642b7432807434dec41acd8d857182334b5a62e485946"
+    },
+    {
+     "path": "models/embeddings/cardio_embedding_source.csv",
+     "bytes": 2084421,
+     "sha256": "ecdf9a5c1821aa9435731212a6560c5eb196a2104e94795703c6de19ca238ee8"
+    },
+    {
+     "path": "models/embeddings/cardio_embeddings.npy",
+     "bytes": 640128,
+     "sha256": "997755b92f0fa2f1590ba38ecd5f18eb070e1bab8a66e01aa47ed7776fcaf6a1"
+    },
+    {
+     "path": "models/embeddings/cardio_nn_index.pkl",
+     "bytes": 640580,
+     "sha256": "7c448594a997687a04530373e069fc717eafc168f5fe8783ebf99cd776ab4839"
+    },
+    {
+     "path": "models/embeddings/diabetes_autoencoder.pkl",
+     "bytes": 28743,
+     "sha256": "ede266d1ea1db41ae211e41c6843b9fbe46b875cd4667cb3a2558233118beccb"
+    },
+    {
+     "path": "models/embeddings/diabetes_embed_preprocessor.pkl",
+     "bytes": 4298,
+     "sha256": "0cc235bae9e8ae8731535524759ca60ffe1277b2a98a7596fef35fd3b7db8978"
+    },
+    {
+     "path": "models/embeddings/diabetes_embedding_metadata.json",
+     "bytes": 1735,
+     "sha256": "d4e3605bb65d91c4aff5628c9e91df8241b28e74885c9724e61c73fa88d8e1b0"
+    },
+    {
+     "path": "models/embeddings/diabetes_embedding_source.csv",
+     "bytes": 1353601,
+     "sha256": "4871ec9084139f8d7ed286147f6b5950f9180734834a2678d75a761e2f46d32e"
+    },
+    {
+     "path": "models/embeddings/diabetes_embeddings.npy",
+     "bytes": 640128,
+     "sha256": "b77936f7e1194259d940c9ba1439862fbee0fc58c174a19d3ad2eb40f0709c5d"
+    },
+    {
+     "path": "models/embeddings/diabetes_nn_index.pkl",
+     "bytes": 640580,
+     "sha256": "d89fc7a6b4c3bc44db5c36a73245b5c97a09a3946480a6bf22f45d4fc7069a66"
+    },
+    {
+     "path": "models/embeddings/hypertension_autoencoder.pkl",
+     "bytes": 56148,
+     "sha256": "861b0c8a537e76c4687bb7d7377ce96ed8076f834cb2aea96c15afa76c4903cf"
+    },
+    {
+     "path": "models/embeddings/hypertension_embed_preprocessor.pkl",
+     "bytes": 6317,
+     "sha256": "1ae6bf3805570af928d366677644887db7e1733b84d42d48ca70e0182452060c"
+    },
+    {
+     "path": "models/embeddings/hypertension_embedding_metadata.json",
+     "bytes": 984,
+     "sha256": "669dd3448f05889d78b1296978bb6ba1aa3378e63baae9dad3ac3f95dfd619e3"
+    },
+    {
+     "path": "models/embeddings/hypertension_embedding_source.csv",
+     "bytes": 2928223,
+     "sha256": "217d77a56593aa98cb18f7dd2ddd2a010a0b6d8b20ce1817cd0f15655b296a80"
+    },
+    {
+     "path": "models/embeddings/hypertension_embeddings.npy",
+     "bytes": 640128,
+     "sha256": "d81a8b02e20d3c6b31dfe32eb1194e7bef1ba049654471030c8623f29c456ed1"
+    },
+    {
+     "path": "models/embeddings/hypertension_nhanes_autoencoder.pkl",
+     "bytes": 36043,
+     "sha256": "2a70a4830af8a90f7de4cbca2eacd043903d24ca69feb99c4c3808d45f283905"
+    },
+    {
+     "path": "models/embeddings/hypertension_nhanes_embed_preprocessor.pkl",
+     "bytes": 4885,
+     "sha256": "c4df7f0bff4b3168459c21db37ea64198a98a8eea8db63cf6a56a3cecc7395d8"
+    },
+    {
+     "path": "models/embeddings/hypertension_nhanes_embedding_metadata.json",
+     "bytes": 5278,
+     "sha256": "2899457154bb01110ed62208e5bd3a429a7788b6e20cb82925544f371cb33a83"
+    },
+    {
+     "path": "models/embeddings/hypertension_nhanes_embedding_source.csv",
+     "bytes": 1554877,
+     "sha256": "9aabd483afa09475bc11b1b61ff4b649b8028fc4a53bf613cc29d36771093dd6"
+    },
+    {
+     "path": "models/embeddings/hypertension_nhanes_embeddings.npy",
+     "bytes": 133792,
+     "sha256": "2def5bdf934e723346dfbdedf7644feebc2571a3ce10f958ab7dd742736009cc"
+    },
+    {
+     "path": "models/embeddings/hypertension_nhanes_nn_index.pkl",
+     "bytes": 134244,
+     "sha256": "ea99a3c3637f34459631f4bbc242a641c09c37f3a67d2f31869021f1460fdb64"
+    },
+    {
+     "path": "models/embeddings/hypertension_nn_index.pkl",
+     "bytes": 640580,
+     "sha256": "f5d52175912f0360a734170c9eaca6bb9c195a81aa3eb8acc60ec3dcc55f481c"
+    }
+   ]
+  },
+  "reports": {
+   "n_files": 29,
+   "total_bytes": 19393350,
+   "files": [
+    {
+     "path": "reports/DEFENSE_READINESS.md",
+     "bytes": 4129,
+     "sha256": "a701fcb61c1b6856a78f263347ea44fb702d9953d76e283ca13edd6bc3b69676"
+    },
+    {
+     "path": "reports/RELEASE_NOTES_2026-09-21.md",
+     "bytes": 2367,
+     "sha256": "b3f91e24f7fc42bb98eabd77446ccfc4886736f3fa3f42da6db49faf249e10ab"
+    },
+    {
+     "path": "reports/RESEARCH_FIXES.md",
+     "bytes": 2704,
+     "sha256": "ebd14b49578ddd8067bbc3de12f66a9d8bbfaf3779cca381d7997d7d51f3d23e"
+    },
+    {
+     "path": "reports/VERIFICATION_STATUS.md",
+     "bytes": 2284,
+     "sha256": "55df8893dd1fdfee84519f72cacb035c7dc1d155237a42f0291c149df47efa27"
+    },
+    {
+     "path": "reports/Y_te_v2_final_executive_report.pdf",
+     "bytes": 515698,
+     "sha256": "434e88116f6cb25b189ee1fec42192dc0a92eec56f0ae61aff2cd2e3ee5f270b"
+    },
+    {
+     "path": "reports/ablation_multiseed.json",
+     "bytes": 4999,
+     "sha256": "2ec02cf36fcb369de5803b12a9e731d0169556bf61c82e0ff87247a948378a94"
+    },
+    {
+     "path": "reports/advanced_evaluation.json",
+     "bytes": 18644021,
+     "sha256": "e1a45eafe7804c86cdb64e5c1a2e3d289c849c7894d68785530f687e6c7da05d"
+    },
+    {
+     "path": "reports/cardio_cv_fold_details.json",
+     "bytes": 3170,
+     "sha256": "f06b3fb7f5251bdcb9354b4e99b04d5680b3369caddbbb1b12dc463d39918b81"
+    },
+    {
+     "path": "reports/cardio_screening_cv_fold_details.json",
+     "bytes": 3169,
+     "sha256": "3d595f53093941cc0130d7788e51ec21c7237959e66763e48a511b2caf70b02f"
+    },
+    {
+     "path": "reports/comorbidity_cross_dataset.csv",
+     "bytes": 527,
+     "sha256": "a22c9e5d5810ae7c4a55ad6ff9cb5a13616cb0f0ebcf934ceda4f7348381b0d5"
+    },
+    {
+     "path": "reports/comorbidity_within_dataset.json",
+     "bytes": 1186,
+     "sha256": "cb6747e429329e2121aef9ed42a5e2d327eec5f03ff14dccf9af30e3b06f84c5"
+    },
+    {
+     "path": "reports/data_quality_report.json",
+     "bytes": 22957,
+     "sha256": "039a663c6f794cb195ac206f031aaa1c4e2772192184af86bd586756fa940888"
+    },
+    {
+     "path": "reports/diabetes_cv_fold_details.json",
+     "bytes": 3176,
+     "sha256": "a70a04cd6696c133a7aba56a64033198a972fd8d6df5466810c0e14cc1790752"
+    },
+    {
+     "path": "reports/diabetes_screening_cv_fold_details.json",
+     "bytes": 3218,
+     "sha256": "b8db3cfd681327834ad2359a44a4f8c35f772234529870cce420ccd1d6e06c11"
+    },
+    {
+     "path": "reports/final_report.md",
+     "bytes": 119660,
+     "sha256": "a2841717cb1e8fdcd93a4a7c5a30c778720cd971d1055eb25607439707eb619b"
+    },
+    {
+     "path": "reports/hypertension_cv_fold_details.json",
+     "bytes": 3194,
+     "sha256": "4e5d08aa60ac0cb3378eb6b1b9dde9df13fbec16c8d73cd91f37d834c4b09d20"
+    },
+    {
+     "path": "reports/hypertension_nhanes_cv_fold_details.json",
+     "bytes": 3222,
+     "sha256": "a144f48442a4c05b696f6dbcee83fac1b18894be75ac21236b3c277dd7b7149e"
+    },
+    {
+     "path": "reports/hypertension_nhanes_screening_cv_fold_details.json",
+     "bytes": 3226,
+     "sha256": "44c7217a7737922b8bbdeeec76efff17a607ea14f4037f76ea31c555946db74b"
+    },
+    {
+     "path": "reports/model_diagnostics.json",
+     "bytes": 8528,
+     "sha256": "6a2c77de884fd3ebf55f3864134f53e0c338f72f23a42082e7c2461345be76c3"
+    },
+    {
+     "path": "reports/project_evaluation.md",
+     "bytes": 19413,
+     "sha256": "1b7703c280fee3d4aa1e36ec3d8a618bed67f1adf7a768274689597d7c49f99a"
+    },
+    {
+     "path": "reports/reproducibility_manifest.json",
+     "bytes": 1806,
+     "sha256": "72b62ab0a65f0609082f9a16e7395221af951d16f3bc2d0e54b50c7c1f4bd632"
+    },
+    {
+     "path": "reports/model_cards/cardio_model_card.json",
+     "bytes": 2792,
+     "sha256": "fd99baadbd7be139ab7fe7fe9c46e95997d2b760d8ea5f09787ba9ddacd260ea"
+    },
+    {
+     "path": "reports/model_cards/cardio_model_card.md",
+     "bytes": 2073,
+     "sha256": "0c79f425ac29cc7c814fda21e9b0aeac1941337ab9eb1e8228bab7e522a4c7da"
+    },
+    {
+     "path": "reports/model_cards/diabetes_model_card.json",
+     "bytes": 2789,
+     "sha256": "0d5b06c52b71003661fbb043bbd8b28e14f451503f1df6cef19ffed8c40b4665"
+    },
+    {
+     "path": "reports/model_cards/diabetes_model_card.md",
+     "bytes": 2105,
+     "sha256": "098087b590424de6dc8c9fb18a5308c723ecf3c0d9f1a477fe66297ff21cf9d0"
+    },
+    {
+     "path": "reports/model_cards/hypertension_model_card.json",
+     "bytes": 3204,
+     "sha256": "b97a0b7b1274d586c878b48c6657db65862c4028040a9dd439c6ed04a1c4ffcb"
+    },
+    {
+     "path": "reports/model_cards/hypertension_model_card.md",
+     "bytes": 2379,
+     "sha256": "8c07f3011f920ca96369b75ad6ca692ac4a5aa02a4e017a029349408173152b2"
+    },
+    {
+     "path": "reports/model_cards/hypertension_nhanes_model_card.json",
+     "bytes": 3034,
+     "sha256": "244528e665415e06e7bf0851fcd89872eb864e3f19ba4e7b2858484e40dcdfe6"
+    },
+    {
+     "path": "reports/model_cards/hypertension_nhanes_model_card.md",
+     "bytes": 2320,
+     "sha256": "15cbce5f275c160b147ead91b400c7f906fe30cb54094b2e7d29e2e08e711020"
+    }
+   ]
+  },
+  "src": {
+   "n_files": 19,
+   "total_bytes": 249151,
+   "files": [
+    {
+     "path": "src/advanced_evaluation.py",
+     "bytes": 84542,
+     "sha256": "60c9ce88e2e9e75dae673be65758ac1f1c047544abb1f04dae6fcd0946cd706d"
+    },
+    {
+     "path": "src/comorbidity.py",
+     "bytes": 9274,
+     "sha256": "632c042ea5310d70022970d62a02f679b9835f54a246abb0bcc320c37b8a45cc"
+    },
+    {
+     "path": "src/composite_risk.py",
+     "bytes": 5682,
+     "sha256": "bc2e0790281be8518ff554304fd3ebb9bf6472ee33586134e32388528455af8e"
+    },
+    {
+     "path": "src/config.py",
+     "bytes": 9369,
+     "sha256": "787b92fc7e560b57613a7127dd09ccd9bf13c23708efe4a66a1454a05102d24b"
+    },
+    {
+     "path": "src/cv_utils.py",
+     "bytes": 17889,
+     "sha256": "fed953dda13eab152be277a02e52fcb93c578f143c642c65b6cdd0a49407011a"
+    },
+    {
+     "path": "src/data_pipeline.py",
+     "bytes": 9443,
+     "sha256": "7e7f0ed87932092b9bf00ff740874756e1ab43d889fa79e89373bffe15a7908f"
+    },
+    {
+     "path": "src/data_quality.py",
+     "bytes": 22310,
+     "sha256": "b838ab898a412581d6341e5b07fefb7db3b6e67397763e08746ae12029da8bea"
+    },
+    {
+     "path": "src/embedding.py",
+     "bytes": 7274,
+     "sha256": "8c99363594911e2fb61b4011f9126fd623d58569b111722a112b59536cfebcef"
+    },
+    {
+     "path": "src/explain.py",
+     "bytes": 3569,
+     "sha256": "6c2b877eb14f9fda3f70d451a981c53f330d6215d89926e2641346033fbc9641"
+    },
+    {
+     "path": "src/model_card.py",
+     "bytes": 12185,
+     "sha256": "6d943d2f11a5ab2b4406d806009d3823b4257c644cfc91a0b4db7d00ba3d7900"
+    },
+    {
+     "path": "src/model_diagnostics.py",
+     "bytes": 10200,
+     "sha256": "7f2cbcf2eddcbb9b3a86ee1dae9e411f0e4f4b28489a8540859e4923d61c67cc"
+    },
+    {
+     "path": "src/patient_report.py",
+     "bytes": 10490,
+     "sha256": "2a4668c3888245223e9fce395178efdcc89a76b89c6fdb141a2932d81fd5ee2a"
+    },
+    {
+     "path": "src/recommend.py",
+     "bytes": 9156,
+     "sha256": "43a2f582f4107179db1184a22fd93d04ee56ab4387e3c30209a64642111a906e"
+    },
+    {
+     "path": "src/recourse.py",
+     "bytes": 8489,
+     "sha256": "998941cb526c3deb5774352b26041b043cddd6025714fdd1cfabbb1936ae39b6"
+    },
+    {
+     "path": "src/run_ablation_multiseed.py",
+     "bytes": 1328,
+     "sha256": "6ae350590a579c0423629ac4155a9cade52008962f7b73bde16e6804f69cbf0a"
+    },
+    {
+     "path": "src/run_incremental.py",
+     "bytes": 2782,
+     "sha256": "d38042133720d191434659cad8ef5db157a12a6866a65986620c15c4da143f29"
+    },
+    {
+     "path": "src/train_models.py",
+     "bytes": 13099,
+     "sha256": "f3f792645d3e2050343e82cbf4af918b11b545695d9252419a0d8f8cfa11dadd"
+    },
+    {
+     "path": "src/train_screening_models.py",
+     "bytes": 9820,
+     "sha256": "1fd2cffed3af97584ba9fd6dbc44e30a82e78993291ecb5172a096d46899d8e2"
+    },
+    {
+     "path": "src/revision_tools/make_inventory.py",
+     "bytes": 2250,
+     "sha256": "77030774e4ceb4ac705ca0fe9b2949cc4b4e570094c0dbcfbeff9ff369e21f3c"
+    }
+   ]
+  },
+  "app": {
+   "n_files": 1,
+   "total_bytes": 102251,
+   "files": [
+    {
+     "path": "app/main.py",
+     "bytes": 102251,
+     "sha256": "b1baca4d94439371c1e33139406e74ddbed5a919aeefafc222c3ee43fc6714df"
+    }
+   ]
+  },
+  "tests": {
+   "n_files": 11,
+   "total_bytes": 52140,
+   "files": [
+    {
+     "path": "tests/conftest.py",
+     "bytes": 238,
+     "sha256": "149fac3e83ce1580c1d67ea59d70c3e44ec4565b1bd59a106183b1593f4b297c"
+    },
+    {
+     "path": "tests/test_advanced_evaluation.py",
+     "bytes": 2151,
+     "sha256": "b970434d21eedc7379de5f965ccc25efed4f9054c97c7b765ff52f2cdf442791"
+    },
+    {
+     "path": "tests/test_comorbidity.py",
+     "bytes": 1238,
+     "sha256": "8f1810c7028173c6da042e020c2613de17344684605ab9693d5f37a551284a24"
+    },
+    {
+     "path": "tests/test_config.py",
+     "bytes": 3964,
+     "sha256": "0d98a5f24ca747c84c6167f5aebddb54eed99f4207c1ae31f8be03247da27b64"
+    },
+    {
+     "path": "tests/test_cv_utils.py",
+     "bytes": 20403,
+     "sha256": "f25c61085c985115b0a39dc512d845fedc1f17c8f312ba7717f8fb06c7130f8d"
+    },
+    {
+     "path": "tests/test_data_pipeline.py",
+     "bytes": 3842,
+     "sha256": "6ace9be7d8870d9963ce7809e5dee8df44eba27cd18ad69376a8a281b945bddf"
+    },
+    {
+     "path": "tests/test_data_quality.py",
+     "bytes": 3878,
+     "sha256": "69cda3beaa54b8df535b3887a0d03f4ea6c0b52fc440ceb573739c399a8473c4"
+    },
+    {
+     "path": "tests/test_new_ideas.py",
+     "bytes": 8939,
+     "sha256": "0b697de3853df8d797f46617c27687bc90a702771d33b99a661eaa2bc1b77558"
+    },
+    {
+     "path": "tests/test_patient_report_and_model_card.py",
+     "bytes": 2919,
+     "sha256": "15508f379ae103dfd70eaad31d951f31e5acde3a3d0ba3de616a87894a7dd0a9"
+    },
+    {
+     "path": "tests/test_recommend.py",
+     "bytes": 3666,
+     "sha256": "1a3a037bd2daec39ad8606a2222cc350c33792e6a853a94d42ecdf9ce59aac55"
+    },
+    {
+     "path": "tests/test_reproducibility_manifest.py",
+     "bytes": 902,
+     "sha256": "5d36bfef042b63eefa0d0295e3b1ac13e6a1634d656bcb60e910882c9c3e2172"
+    }
+   ]
+  },
+  "images": {
+   "n_files": 28,
+   "total_bytes": 2090950,
+   "files": [
+    {
+     "path": "images/ablation_study_v2.png",
+     "bytes": 33131,
+     "sha256": "9b78f92f67cf7630b9222a957b76c83ee4fd9591330bf0878542738b1f339332"
+    },
+    {
+     "path": "images/autoencoder_loss_curves_v2.png",
+     "bytes": 82601,
+     "sha256": "033b2b6072c3c3e4c0699a15b80b446de49bb747bde822b62d555d892eed2513"
+    },
+    {
+     "path": "images/calibration_curves_v2.png",
+     "bytes": 85073,
+     "sha256": "a1a299e35cd48080abb8d39da4a17874655831b10402a40d837e13f3408c5c35"
+    },
+    {
+     "path": "images/cardio_confusion_matrix_v2.png",
+     "bytes": 29338,
+     "sha256": "0f5eb317f9a5e9a78ec417f5c9e5c116036888a695346b44f315ec39b28b417c"
+    },
+    {
+     "path": "images/cardio_distribution_v2.png",
+     "bytes": 90728,
+     "sha256": "f8ac941954186d4afffcbbf3c668cc513fbba3662fe005e4cdea9d1ec3e134c7"
+    },
+    {
+     "path": "images/cardio_shap_summary_v2.png",
+     "bytes": 75850,
+     "sha256": "4f350a44845a4b2ca3bfb86d436ddfa415440f3eef6e67d471396b9abba6b2bf"
+    },
+    {
+     "path": "images/cross_disease_comparison_v2.png",
+     "bytes": 65961,
+     "sha256": "9e34b46f479b9e884a4d823fabff970ab15c12208315175254578c2d7203fc7f"
+    },
+    {
+     "path": "images/cv_5fold_detail_v2.png",
+     "bytes": 38438,
+     "sha256": "00c633a61a6fed1524dd934831e73e21fa12bf16e9083a5afc8137d6e30e4d69"
+    },
+    {
+     "path": "images/dataset_health_score_v2.png",
+     "bytes": 39261,
+     "sha256": "0ad83eca776cc798b513a0b32fca061129817806a9c338d3ae6cd1d6bd8ed450"
+    },
+    {
+     "path": "images/dca_curves_v2.png",
+     "bytes": 101932,
+     "sha256": "9a52451bf38916586688074eb3bcfc1aa3be01f058428ee0a6787cd0f6dec3ab"
+    },
+    {
+     "path": "images/diabetes_confusion_matrix_v2.png",
+     "bytes": 28675,
+     "sha256": "e1c03c7557bc463536471f0134cadf665109af447746598f4d34ae2848f3593b"
+    },
+    {
+     "path": "images/diabetes_distribution_v2.png",
+     "bytes": 89663,
+     "sha256": "b5584e22ec1e706c951196731645525e5220ebecee18edc180b06049166ad42f"
+    },
+    {
+     "path": "images/diabetes_shap_summary_v2.png",
+     "bytes": 82714,
+     "sha256": "637ef857e72449f2c68ee661607beab9759f6576dffc36edba4964a4634cc3a1"
+    },
+    {
+     "path": "images/embedding_space_v2.png",
+     "bytes": 357870,
+     "sha256": "3aa1f291e04f484d0df1ed98f5493559f45b87a52f04f81735590f4ae0f93f0c"
+    },
+    {
+     "path": "images/external_validation_v2.png",
+     "bytes": 28628,
+     "sha256": "728bbab6bb0c50b7c7bae7ee86e48546141ce5f5d1ce52fbd517ff37606a4dd5"
+    },
+    {
+     "path": "images/hypertension_confusion_matrix_v2.png",
+     "bytes": 27517,
+     "sha256": "bbd97902e3a094920dcba00397774a049c7e8068cbba18b5e6f603c015857024"
+    },
+    {
+     "path": "images/hypertension_corr_v2.png",
+     "bytes": 90734,
+     "sha256": "9cd995565899ab67dea3f07f6de22a1db56244a03642d80035d1713c1ec6eaa0"
+    },
+    {
+     "path": "images/hypertension_distribution_v2.png",
+     "bytes": 93957,
+     "sha256": "4bae809299873933980fdcf560cea7423417744b87fe0251cc918ca2d89d6216"
+    },
+    {
+     "path": "images/hypertension_nhanes_confusion_matrix_v2.png",
+     "bytes": 25912,
+     "sha256": "35bd05e36d2910a554379f6bc61ba82d2a2ab67e3366a3de80972771c796fd2d"
+    },
+    {
+     "path": "images/hypertension_nhanes_shap_summary_v2.png",
+     "bytes": 85725,
+     "sha256": "c1b0c7d624e8577b81f181ae68f5bc446a7bd664d3224e860ab4a3c4f574b560"
+    },
+    {
+     "path": "images/hypertension_shap_summary_v2.png",
+     "bytes": 118670,
+     "sha256": "27ffbaa3e9280f5523ac4b33ab83e45ab196d740742d20907b7b4a502f475590"
+    },
+    {
+     "path": "images/label_validity_check_v2.png",
+     "bytes": 57522,
+     "sha256": "6c2a23f263be70f4bed9321d521acea9c0634cbfef53968af3a3538ecdbe37e9"
+    },
+    {
+     "path": "images/model_comparison_auc_v2.png",
+     "bytes": 52653,
+     "sha256": "3af36d262a0cc2a52eed0ba95df66fcb3242686116bd96ab5a3ab20b1a65741b"
+    },
+    {
+     "path": "images/mutual_info_comparison_v2.png",
+     "bytes": 77131,
+     "sha256": "54634e688c7527aad80e00fb337d6e0f9cd44e10dc4997bbc18b9e6c0e945810"
+    },
+    {
+     "path": "images/overfitting_check_v2.png",
+     "bytes": 50289,
+     "sha256": "7c779ac45fc2ac18ebe50655534d8bd897295fc62722a93fe05126a02b0a02f9"
+    },
+    {
+     "path": "images/patient_A_shap_explanation_v2.png",
+     "bytes": 68153,
+     "sha256": "7aaedea13db9e84b28f11b18dd2ee0a89dcbc730a93529d749ea2daffff87b0d"
+    },
+    {
+     "path": "images/pr_curves_v2.png",
+     "bytes": 69366,
+     "sha256": "646dcd3b51515b3d11afa292310f6f8135d0473bdccc45d55b5db9e1d41346c4"
+    },
+    {
+     "path": "images/track_a_vs_b_v2.png",
+     "bytes": 43458,
+     "sha256": "8411d6ea7ad72f06eaffbb2bb9bd5bd16613189e59f4681bf0e082241d8f989e"
+    }
+   ]
+  },
+  "slides": {
+   "n_files": 2,
+   "total_bytes": 473332,
+   "files": [
+    {
+     "path": "slides/Y_te_v2_final_defense.pptx",
+     "bytes": 466775,
+     "sha256": "dc0b6d437b160448ef6b96bc7b2c220070e09e2cded907d2ffce2b06731168ef"
+    },
+    {
+     "path": "slides/presentation_slides.md",
+     "bytes": 6557,
+     "sha256": "e6d2383bc523f92a2f9b82312d60e16806d42832da55cda3ae134d59a4a16c98"
+    }
+   ]
+  },
+  "submission": {
+   "n_files": 5,
+   "total_bytes": 1133306,
+   "files": [
+    {
+     "path": "submission/patient_reports/patient_report_cardio_track_a_demo.pdf",
+     "bytes": 50297,
+     "sha256": "7fd5d25eb6da9dfb398d4ddee80062655dc1a6efa620caab890322a3f79b1c23"
+    },
+    {
+     "path": "submission/patient_reports/patient_report_diabetes_track_a_demo.pdf",
+     "bytes": 50257,
+     "sha256": "4b0ef8385bcb44233afdae30857bd40e4352010622e57d9e3831962a33379b0e"
+    },
+    {
+     "path": "submission/patient_reports/patient_report_hypertension_nhanes_track_a_demo.pdf",
+     "bytes": 50279,
+     "sha256": "724d988365a996dfbc5692866ee6405857622a25ce3da32774bc5e1896e50672"
+    },
+    {
+     "path": "submission/pptx/Y_te_v2_final_defense.pptx",
+     "bytes": 466775,
+     "sha256": "dc0b6d437b160448ef6b96bc7b2c220070e09e2cded907d2ffce2b06731168ef"
+    },
+    {
+     "path": "submission/pdf/Y_te_v2_final_executive_report.pdf",
+     "bytes": 515698,
+     "sha256": "434e88116f6cb25b189ee1fec42192dc0a92eec56f0ae61aff2cd2e3ee5f270b"
+    }
+   ]
+  },
+  "notebooks": {
+   "n_files": 8,
+   "total_bytes": 2656976,
+   "files": [
+    {
+     "path": "notebooks/01_data_understanding_and_cleaning.ipynb",
+     "bytes": 47727,
+     "sha256": "78166dfc44742a7aeeb0d50b243fd7277363b6b44cfb5043bd9a31341c40c9c2"
+    },
+    {
+     "path": "notebooks/02_exploratory_data_analysis.ipynb",
+     "bytes": 537301,
+     "sha256": "a6202884139e76246eb6c1562e2635cd2ce55d16fa606ceaabc1be11cec79c7f"
+    },
+    {
+     "path": "notebooks/03_feature_engineering_and_selection.ipynb",
+     "bytes": 106476,
+     "sha256": "d3b4a490452b13dfa7809e7733b2a4491a0d8f3dc2302dd031cd3224ab8772f0"
+    },
+    {
+     "path": "notebooks/04_model_training_and_comparison.ipynb",
+     "bytes": 218163,
+     "sha256": "617a08e999bfc7b5a0ec371054524416f6828a4762469b858a54391c22c10b6f"
+    },
+    {
+     "path": "notebooks/05_model_interpretability_shap.ipynb",
+     "bytes": 990212,
+     "sha256": "2895c0b964cf4552968fbdd4ea01242c9eb3a6271e93a266f114697c968591cd"
+    },
+    {
+     "path": "notebooks/06_advanced_evaluation.ipynb",
+     "bytes": 437400,
+     "sha256": "314611a7a80b74ea021a5029e044993afa7dff94b7a7450b8bd1d35fb5db7250"
+    },
+    {
+     "path": "notebooks/07_dataset_quality_assessment.ipynb",
+     "bytes": 143340,
+     "sha256": "15528e257153685c407b4ae656782267f5f970f67d13b16b1530d483a405f33f"
+    },
+    {
+     "path": "notebooks/08_nhanes_screening_diagnostics.ipynb",
+     "bytes": 176357,
+     "sha256": "ec3faddeb6d1fafe185740a3f2cfdd0bb1e4582fa253bb9029ffddd9a8bb6c43"
+    }
+   ]
+  },
+  "assets": {
+   "n_files": 2,
+   "total_bytes": 1460200,
+   "files": [
+    {
+     "path": "assets/fonts/DejaVuSans-Bold.ttf",
+     "bytes": 704128,
+     "sha256": "b184b89e3c1075f22f6b71575b6fc20d4972b3cfd3b23322ca6fd596dcaef167"
+    },
+    {
+     "path": "assets/fonts/DejaVuSans.ttf",
+     "bytes": 756072,
+     "sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+    }
+   ]
+  }
+ },
+ "top_level": [
+  {
+   "path": "README.md",
+   "bytes": 42529,
+   "sha256": "9c90086c2bf9aa17e150563a8dc739646eee698113d7731d8d8d96d120b84a0d"
+  },
+  {
+   "path": "requirements.txt",
+   "bytes": 795,
+   "sha256": "272813db5a531bdafd09a0add7109d819394fe99250a3320751b1bb63bd5caab"
+  },
+  {
+   "path": "run_app.py",
+   "bytes": 2804,
+   "sha256": "efb55d1b25419ee4908565503205169680ea83b11538d774e6c6ef5c18931e8c"
+  }
+ ]
+}

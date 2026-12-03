@@ -1,0 +1,173 @@
+{
+  "cardio": {
+    "disease": "cardio",
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      1,
+      7,
+      123,
+      2024
+    ],
+    "n_splits": 5,
+    "stages": [
+      {
+        "stage": "Baseline (3 đặc trưng số + LogReg)",
+        "mean_auc": 0.6706628676002089,
+        "std_auc": 1.663610108802347e-05,
+        "min_auc": 0.67064502800286,
+        "max_auc": 0.670687750781132,
+        "all_aucs": [
+          0.6706484748647104,
+          0.67064502800286,
+          0.6706768431353133,
+          0.6706562412170289,
+          0.670687750781132
+        ]
+      },
+      {
+        "stage": "+ Toàn bộ đặc trưng (one-hot) + LogReg",
+        "mean_auc": 0.7917668247671379,
+        "std_auc": 5.7076485867006865e-05,
+        "min_auc": 0.7916842824065915,
+        "max_auc": 0.7918307081324868,
+        "all_aucs": [
+          0.7916842824065915,
+          0.7918078922210503,
+          0.7917140471372703,
+          0.7917971939382902,
+          0.7918307081324868
+        ]
+      },
+      {
+        "stage": "+ Thuật toán CatBoost",
+        "mean_auc": 0.8015309687208371,
+        "std_auc": 0.00018064892102031554,
+        "min_auc": 0.8013452428364819,
+        "max_auc": 0.8018587400659983,
+        "all_aucs": [
+          0.8014286604532798,
+          0.8015817595207088,
+          0.8014404407277161,
+          0.8018587400659983,
+          0.8013452428364819
+        ]
+      }
+    ],
+    "note": "Mỗi seed = 1 lần chạy lại toàn bộ Stratified 5-Fold CV với cách chia fold khác nhau (Repeated K-Fold Cross-Validation), nghiêm ngặt hơn việc lặp lại nhiều seed của 1 lần chia 80/20 duy nhất."
+  },
+  "diabetes": {
+    "disease": "diabetes",
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      1,
+      7,
+      123,
+      2024
+    ],
+    "n_splits": 5,
+    "stages": [
+      {
+        "stage": "Baseline (3 đặc trưng số + LogReg)",
+        "mean_auc": 0.9254947160137978,
+        "std_auc": 1.5457139458953088e-05,
+        "min_auc": 0.9254711583261648,
+        "max_auc": 0.9255133515408437,
+        "all_aucs": [
+          0.9255013582133951,
+          0.9254711583261648,
+          0.9255049638789656,
+          0.9255133515408437,
+          0.925482748109621
+        ]
+      },
+      {
+        "stage": "+ Toàn bộ đặc trưng (one-hot) + LogReg",
+        "mean_auc": 0.9617964178884852,
+        "std_auc": 3.34428400185698e-05,
+        "min_auc": 0.9617358382679184,
+        "max_auc": 0.9618301391005917,
+        "all_aucs": [
+          0.9618032879559234,
+          0.9617900086682865,
+          0.9618301391005917,
+          0.9617358382679184,
+          0.9618228154497065
+        ]
+      },
+      {
+        "stage": "+ Thuật toán CatBoost",
+        "mean_auc": 0.978647729516493,
+        "std_auc": 0.00010525315078470635,
+        "min_auc": 0.978498847879212,
+        "max_auc": 0.9787517825277967,
+        "all_aucs": [
+          0.9787104798001938,
+          0.978498847879212,
+          0.9787344247555451,
+          0.9785431126197177,
+          0.9787517825277967
+        ]
+      }
+    ],
+    "note": "Mỗi seed = 1 lần chạy lại toàn bộ Stratified 5-Fold CV với cách chia fold khác nhau (Repeated K-Fold Cross-Validation), nghiêm ngặt hơn việc lặp lại nhiều seed của 1 lần chia 80/20 duy nhất."
+  },
+  "hypertension_nhanes": {
+    "disease": "hypertension_nhanes",
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      1,
+      7,
+      123,
+      2024
+    ],
+    "n_splits": 5,
+    "stages": [
+      {
+        "stage": "Baseline (3 đặc trưng số + LogReg)",
+        "mean_auc": 0.7060784523717774,
+        "std_auc": 0.000384623547250947,
+        "min_auc": 0.705339439477211,
+        "max_auc": 0.7063779960624681,
+        "all_aucs": [
+          0.7062896668311475,
+          0.7063213202242411,
+          0.7060638392638197,
+          0.7063779960624681,
+          0.705339439477211
+        ]
+      },
+      {
+        "stage": "+ Toàn bộ đặc trưng (one-hot) + LogReg",
+        "mean_auc": 0.7274923106026105,
+        "std_auc": 0.0008433752083987883,
+        "min_auc": 0.7263835660587548,
+        "max_auc": 0.72881574772571,
+        "all_aucs": [
+          0.72881574772571,
+          0.7263835660587548,
+          0.7268267135620652,
+          0.7278421243855738,
+          0.727593401280949
+        ]
+      },
+      {
+        "stage": "+ Thuật toán LogisticRegression",
+        "mean_auc": 0.7274923106026105,
+        "std_auc": 0.0008433752083987883,
+        "min_auc": 0.7263835660587548,
+        "max_auc": 0.72881574772571,
+        "all_aucs": [
+          0.72881574772571,
+          0.7263835660587548,
+          0.7268267135620652,
+          0.7278421243855738,
+          0.727593401280949
+        ]
+      }
+    ],
+    "note": "Mỗi seed = 1 lần chạy lại toàn bộ Stratified 5-Fold CV với cách chia fold khác nhau (Repeated K-Fold Cross-Validation), nghiêm ngặt hơn việc lặp lại nhiều seed của 1 lần chia 80/20 duy nhất."
+  }
+}

@@ -1,0 +1,23 @@
+feature,type,univariate_auc
+Cholesterol,numeric,0.5026
+Age,numeric,0.5021
+LDL,numeric,0.502
+Gender,categorical (CV target-encoding),0.5018
+Systolic_BP,numeric,0.5017
+Triglycerides,numeric,0.5017
+Physical_Activity_Level,categorical (CV target-encoding),0.5014
+Diastolic_BP,numeric,0.5013
+Alcohol_Intake,numeric,0.5013
+BMI,numeric,0.5007
+Salt_Intake,numeric,0.5004
+HDL,numeric,0.5004
+Stress_Level,numeric,0.5003
+Sleep_Duration,numeric,0.5001
+Glucose,numeric,0.5001
+Heart_Rate,numeric,0.5
+Education_Level,categorical (CV target-encoding),0.4998
+Employment_Status,categorical (CV target-encoding),0.4994
+Diabetes,categorical (CV target-encoding),0.4981
+Smoking_Status,categorical (CV target-encoding),0.4978
+Family_History,categorical (CV target-encoding),0.4972
+Country,categorical (CV target-encoding),0.4937

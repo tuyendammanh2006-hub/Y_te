@@ -1,0 +1,21 @@
+dataset,variant,features,model,auc_cv5_mean,auc_cv5_sd
+Diabetes,all features,"age,bmi,HbA1c_level,blood_glucose_level,gender,smoking_history,hypertension,heart_disease",LogReg,0.9614,0.0022
+Diabetes,all features,"age,bmi,HbA1c_level,blood_glucose_level,gender,smoking_history,hypertension,heart_disease",LightGBM,0.9785,0.0013
+Diabetes,without HbA1c,"age,bmi,blood_glucose_level,gender,smoking_history,hypertension,heart_disease",LogReg,0.9055,0.0052
+Diabetes,without HbA1c,"age,bmi,blood_glucose_level,gender,smoking_history,hypertension,heart_disease",LightGBM,0.934,0.0018
+Diabetes,without glucose,"age,bmi,HbA1c_level,gender,smoking_history,hypertension,heart_disease",LogReg,0.9303,0.0031
+Diabetes,without glucose,"age,bmi,HbA1c_level,gender,smoking_history,hypertension,heart_disease",LightGBM,0.9454,0.0022
+Diabetes,without both labs (screening-type),"age,bmi,gender,smoking_history,hypertension,heart_disease",LogReg,0.83,0.0053
+Diabetes,without both labs (screening-type),"age,bmi,gender,smoking_history,hypertension,heart_disease",LightGBM,0.8311,0.0039
+Diabetes,HbA1c + glucose only,"HbA1c_level,blood_glucose_level",LogReg,0.9237,0.0028
+Diabetes,HbA1c + glucose only,"HbA1c_level,blood_glucose_level",LightGBM,0.9415,0.0019
+Cardio,all features,"age_years,height,weight,ap_hi,ap_lo,bmi,gender,cholesterol,gluc,smoke,alco,active",LogReg,0.7917,0.0059
+Cardio,all features,"age_years,height,weight,ap_hi,ap_lo,bmi,gender,cholesterol,gluc,smoke,alco,active",LightGBM,0.8011,0.0051
+Cardio,without cholesterol/glucose labs,"age_years,height,weight,ap_hi,ap_lo,bmi,gender,smoke,alco,active",LogReg,0.7826,0.0061
+Cardio,without cholesterol/glucose labs,"age_years,height,weight,ap_hi,ap_lo,bmi,gender,smoke,alco,active",LightGBM,0.79,0.0058
+Cardio,"without BP (ap_hi, ap_lo)","age_years,height,weight,bmi,gender,cholesterol,gluc,smoke,alco,active",LogReg,0.698,0.0057
+Cardio,"without BP (ap_hi, ap_lo)","age_years,height,weight,bmi,gender,cholesterol,gluc,smoke,alco,active",LightGBM,0.7013,0.0055
+Cardio,"BP only (ap_hi, ap_lo)","ap_hi,ap_lo",LogReg,0.7541,0.0049
+Cardio,"BP only (ap_hi, ap_lo)","ap_hi,ap_lo",LightGBM,0.7542,0.0047
+Cardio,without BP and labs,"age_years,height,weight,bmi,gender,smoke,alco,active",LogReg,0.6719,0.0054
+Cardio,without BP and labs,"age_years,height,weight,bmi,gender,smoke,alco,active",LightGBM,0.6728,0.0051

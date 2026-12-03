@@ -1,0 +1,65 @@
+{
+  "model_name": "hypertension_nhanes_best_model",
+  "disease_label_vi": "Tăng huyết áp (NHANES-derived)",
+  "algorithm": "LogisticRegression",
+  "version": "v2 (Nested Stratified 5-Fold CV, Outer OOF)",
+  "evaluation_method": "Nested Stratified 5-Fold CV (outer=5, inner=3) for model selection; final model refit on 100% cleaned training data",
+  "training_data": {
+    "n_total": 4177,
+    "positive_rate": 0.35527890830739767,
+    "numeric_features": [
+      "Age",
+      "BMI",
+      "TotChol",
+      "DirectChol",
+      "Pulse",
+      "SleepHrsNight"
+    ],
+    "categorical_features": [
+      "Gender",
+      "Diabetes",
+      "Smoke100n",
+      "PhysActive",
+      "SleepTrouble",
+      "Race1"
+    ],
+    "dataset_health_score": 66.7,
+    "dataset_health_status": "❌ Fail"
+  },
+  "performance": {
+    "source": "nested_cv_outer_oof",
+    "is_official_performance": true,
+    "outer_splits": 5,
+    "inner_splits": 3,
+    "roc_auc_oof": 0.72881574772571,
+    "roc_auc_ci_95": "0.7288 (95% CI: 0.7131–0.7439)",
+    "brier_score": 0.21135422489432248,
+    "f1_score": 0.5947998831434415,
+    "precision": 0.5250128932439402,
+    "recall": 0.6859838274932615,
+    "mcc": 0.3301087370518042,
+    "average_precision": 0.5487094942050488
+  },
+  "deployment_model_selection_non_official": {
+    "roc_auc_full_data_cv": 0.72881574772571,
+    "note": "Full-data CV is used for final deployment model selection and is NOT an unbiased performance estimate."
+  },
+  "fairness": {
+    "equal_opportunity_diff_gender": 0.09837103805820668,
+    "demographic_parity_diff_gender": 0.19622651981344286,
+    "mitigation_available": true
+  },
+  "robustness": {
+    "max_auc_drop_30pct_noise": 0.0076125784828990906
+  },
+  "overfitting_check": {
+    "auc_in_sample": 0.7325,
+    "auc_oof": 0.7288,
+    "gap": 0.0037,
+    "verdict": "✅ Không có dấu hiệu overfitting/underfitting đáng kể"
+  },
+  "intended_use": "Hỗ trợ sàng lọc sơ bộ nguy cơ tăng huyết áp từ yếu tố lối sống (KHÔNG dùng huyết áp đo được làm đầu vào, tránh dự đoán vòng tròn). Nguồn dữ liệu: NHANES (CDC, khảo sát dân số Hoa Kỳ) — cần đánh giá lại mức độ phù hợp trước khi áp dụng cho dân số Việt Nam.",
+  "out_of_scope_use": "KHÔNG dùng để tự chẩn đoán, tự điều trị, hoặc thay thế tư vấn/xét nghiệm y khoa. KHÔNG dùng cho dân số/độ tuổi ngoài phạm vi dữ liệu huấn luyện.",
+  "caution": "Mô hình bỏ sót (FN) nhiều hơn ở người <40 tuổi — nhóm hưởng lợi nhiều nhất từ phát hiện sớm. Có chênh lệch Demographic Parity ~19,6% theo giới tính (xem Fairness Analysis + Fairness Mitigation).",
+  "ethical_considerations": "Recommendation Engine là rule-based, không phải hệ chẩn đoán được kiểm chứng lâm sàng. Xem Fairness Analysis để biết chênh lệch hiệu năng giữa các nhóm nhân khẩu học trước khi triển khai cho một quần thể cụ thể."
+}

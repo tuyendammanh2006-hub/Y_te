@@ -1,0 +1,26 @@
+{
+ "prevalence_label": 0.7188,
+ "prevalence_measured_BP_ge_140_90": 0.7219,
+ "label_rate_when_BP_ge_140_90": 0.7182,
+ "label_rate_when_BP_lt_140_90": 0.7203,
+ "auc_systolic_bp_alone": 0.4983,
+ "auc_diastolic_bp_alone": 0.5013,
+ "cv5_auc_all_features_incl_BP": {
+  "LogReg": [
+   0.4935,
+   0.0025
+  ],
+  "LightGBM": [
+   0.4968,
+   0.0036
+  ]
+ },
+ "permutation_null_logreg_cv3_auc": {
+  "n_perm": 20,
+  "mean": 0.4993,
+  "sd": 0.0023,
+  "max": 0.5021,
+  "observed_cv5_auc": 0.4935,
+  "p_value_add1": 1.0
+ }
+}

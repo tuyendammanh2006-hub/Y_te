@@ -1,0 +1,471 @@
+{
+  "audit_version": "research_integrity_v3",
+  "generated_from": "current project files; no model retraining performed by this audit",
+  "dataset_cleaning": {
+    "hypertension": {
+      "source_file": "data/raw/hypertension_dataset.csv",
+      "source_sha256": "51b64d8b95f2ad8bc1f15e54978dbcf0281e59640383ed993e12b41aee8f1084",
+      "legacy_v2": {
+        "policy": "legacy_v2",
+        "n_rows": 174982,
+        "n_features": 22,
+        "positive_count": 125781,
+        "positive_rate": 0.71882250745791,
+        "full_row_duplicates_after_clean": 0,
+        "age_lt_1_count": null,
+        "nhanes_dbp_nonpositive_count": null
+      },
+      "strict_v3": {
+        "policy": "strict_v3",
+        "n_rows": 174982,
+        "n_features": 22,
+        "positive_count": 125781,
+        "positive_rate": 0.71882250745791,
+        "full_row_duplicates_after_clean": 0,
+        "age_lt_1_count": null,
+        "nhanes_dbp_nonpositive_count": null
+      }
+    },
+    "cardio": {
+      "source_file": "data/raw/cardio_train_cleaned.csv",
+      "source_sha256": "ff446f471bea69526ade98f2267467fa704ff8f5a7f06fcb53393d15c9f378ce",
+      "legacy_v2": {
+        "policy": "legacy_v2",
+        "n_rows": 68699,
+        "n_features": 12,
+        "positive_count": 34004,
+        "positive_rate": 0.49497081471346016,
+        "full_row_duplicates_after_clean": 0,
+        "age_lt_1_count": null,
+        "nhanes_dbp_nonpositive_count": null
+      },
+      "strict_v3": {
+        "policy": "strict_v3",
+        "n_rows": 68699,
+        "n_features": 12,
+        "positive_count": 34004,
+        "positive_rate": 0.49497081471346016,
+        "full_row_duplicates_after_clean": 0,
+        "age_lt_1_count": null,
+        "nhanes_dbp_nonpositive_count": null
+      }
+    },
+    "diabetes": {
+      "source_file": "data/raw/diabetes_prediction_dataset.csv",
+      "source_sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+      "legacy_v2": {
+        "policy": "legacy_v2",
+        "n_rows": 96128,
+        "n_features": 8,
+        "positive_count": 8482,
+        "positive_rate": 0.08823651797603196,
+        "full_row_duplicates_after_clean": 11,
+        "age_lt_1_count": 0,
+        "nhanes_dbp_nonpositive_count": null
+      },
+      "strict_v3": {
+        "policy": "strict_v3",
+        "n_rows": 96128,
+        "n_features": 8,
+        "positive_count": 8482,
+        "positive_rate": 0.08823651797603196,
+        "full_row_duplicates_after_clean": 0,
+        "age_lt_1_count": 910,
+        "nhanes_dbp_nonpositive_count": null
+      }
+    },
+    "hypertension_nhanes": {
+      "source_file": "data/raw/nhanes_raw.csv",
+      "source_sha256": "83a8de3f0a96dfc0abbe1abd38a9b2d377e89dc209c1c1057c3cccaa20d3b295",
+      "legacy_v2": {
+        "policy": "legacy_v2",
+        "n_rows": 4177,
+        "n_features": 12,
+        "positive_count": 1484,
+        "positive_rate": 0.35527890830739767,
+        "full_row_duplicates_after_clean": 0,
+        "age_lt_1_count": null,
+        "nhanes_dbp_nonpositive_count": 19
+      },
+      "strict_v3": {
+        "policy": "strict_v3",
+        "n_rows": 4158,
+        "n_features": 12,
+        "positive_count": 1476,
+        "positive_rate": 0.354978354978355,
+        "full_row_duplicates_after_clean": 0,
+        "age_lt_1_count": null,
+        "nhanes_dbp_nonpositive_count": 0
+      }
+    }
+  },
+  "cardio_raw_to_cleaned_comparison": {
+    "raw_file": "data/raw/cardio_train.csv",
+    "raw_separator": ";",
+    "cleaned_file": "data/raw/cardio_train_cleaned.csv",
+    "raw_rows": 70000,
+    "cleaned_rows": 68723,
+    "ids_removed_before_current_pipeline": 1277,
+    "common_ids": 68723,
+    "rows_with_sbp_or_dbp_changed": 108,
+    "exact_sbp_dbp_swaps": 101,
+    "negative_systolic_values_changed_to_absolute_value": 7,
+    "current_pipeline_rows_after_additional_cleaning": 68699,
+    "interpretation": "Các thay đổi được đo trực tiếp khi đối chiếu hai tệp. Chúng không chứng minh quy tắc xử lý gốc, người thực hiện hoặc lý do loại từng ID. Cần notebook/script nguồn để đóng provenance gap."
+  },
+  "nhanes_bp_validity": {
+    "raw_rows": 10000,
+    "adult_unique_id_rows": 4835,
+    "nonpositive_dbp_after_adult_id_dedup": 25,
+    "complete_case_before_bp_validity_filter": 4177,
+    "nonpositive_dbp_in_legacy_model_eligible_rows": 19,
+    "complete_case_after_bp_validity_filter": 4158,
+    "interpretation": "Số hàng không hợp lệ phụ thuộc tầng lọc. Trong 4.177 hàng complete-case đang dùng ở legacy_v2, có 19 hàng BPDiaAve=0; strict_v3 loại các hàng SBP/DBP không dương trước khi suy nhãn."
+  },
+  "baseline_comparisons": [
+    {
+      "dataset_track": "cardio",
+      "baseline": "AgeOnly_LR",
+      "delta_auc_nested_selected_minus_baseline": 0.16529378748626403,
+      "ci95_lower": 0.1598693722858695,
+      "ci95_upper": 0.17071820268665855,
+      "p_value": 3.7439102494701345e-28,
+      "p_value_holm_within_dataset": 7.487820498940269e-28,
+      "nested_selected_auc_fold_mean": 0.801601659940777,
+      "n_resamples": 25,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "cardio",
+      "baseline": "AgeBMI_LR",
+      "delta_auc_nested_selected_minus_baseline": 0.13301581980403931,
+      "ci95_lower": 0.12833849334202632,
+      "ci95_upper": 0.1376931462660523,
+      "p_value": 1.944473132753418e-27,
+      "p_value_holm_within_dataset": 1.944473132753418e-27,
+      "nested_selected_auc_fold_mean": 0.801601659940777,
+      "n_resamples": 25,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "cardio",
+      "baseline": "Majority",
+      "delta_auc_nested_selected_minus_baseline": 0.30160165994077703,
+      "ci95_lower": 0.29755499333504676,
+      "ci95_upper": 0.3056483265465073,
+      "p_value": 1.88875231968745e-37,
+      "p_value_holm_within_dataset": 5.666256959062349e-37,
+      "nested_selected_auc_fold_mean": 0.801601659940777,
+      "n_resamples": 25,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "cardio_screening",
+      "baseline": "AgeOnly_LR",
+      "delta_auc_nested_selected_minus_baseline": 0.15448913644900003,
+      "ci95_lower": 0.14936324195090733,
+      "ci95_upper": 0.15961503094709273,
+      "p_value": 4.866998980208375e-28,
+      "p_value_holm_within_dataset": 9.73399796041675e-28,
+      "nested_selected_auc_fold_mean": 0.7907970089035132,
+      "n_resamples": 25,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "cardio_screening",
+      "baseline": "AgeBMI_LR",
+      "delta_auc_nested_selected_minus_baseline": 0.12221116876677528,
+      "ci95_lower": 0.11778221618446075,
+      "ci95_upper": 0.1266401213490898,
+      "p_value": 3.9897446603589885e-27,
+      "p_value_holm_within_dataset": 3.9897446603589885e-27,
+      "nested_selected_auc_fold_mean": 0.7907970089035132,
+      "n_resamples": 25,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "cardio_screening",
+      "baseline": "Majority",
+      "delta_auc_nested_selected_minus_baseline": 0.290797008903513,
+      "ci95_lower": 0.28625665400915895,
+      "ci95_upper": 0.29533736379786707,
+      "p_value": 7.152288838290691e-36,
+      "p_value_holm_within_dataset": 2.1456866514872074e-35,
+      "nested_selected_auc_fold_mean": 0.7907970089035132,
+      "n_resamples": 25,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "diabetes",
+      "baseline": "AgeOnly_LR",
+      "delta_auc_nested_selected_minus_baseline": 0.2049694929557781,
+      "ci95_lower": 0.2003361380012226,
+      "ci95_upper": 0.2096028479103336,
+      "p_value": 5.056758719718682e-32,
+      "p_value_holm_within_dataset": 1.0113517439437364e-31,
+      "nested_selected_auc_fold_mean": 0.9787315598355575,
+      "n_resamples": 25,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "diabetes",
+      "baseline": "AgeBMI_LR",
+      "delta_auc_nested_selected_minus_baseline": 0.16624875774679204,
+      "ci95_lower": 0.1619171285530451,
+      "ci95_upper": 0.17058038694053898,
+      "p_value": 1.512253638483117e-30,
+      "p_value_holm_within_dataset": 1.512253638483117e-30,
+      "nested_selected_auc_fold_mean": 0.9787315598355575,
+      "n_resamples": 25,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "diabetes",
+      "baseline": "Majority",
+      "delta_auc_nested_selected_minus_baseline": 0.4787315598355573,
+      "ci95_lower": 0.47742371908769543,
+      "ci95_upper": 0.4800394005834192,
+      "p_value": 4.922922629459029e-54,
+      "p_value_holm_within_dataset": 1.4768767888377087e-53,
+      "nested_selected_auc_fold_mean": 0.9787315598355575,
+      "n_resamples": 25,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "diabetes_screening",
+      "baseline": "AgeOnly_LR",
+      "delta_auc_nested_selected_minus_baseline": 0.056456991206505276,
+      "ci95_lower": 0.05360635166900045,
+      "ci95_upper": 0.059307630744010104,
+      "p_value": 1.0549847562232695e-23,
+      "p_value_holm_within_dataset": 2.109969512446539e-23,
+      "nested_selected_auc_fold_mean": 0.8302190580862846,
+      "n_resamples": 25,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "diabetes_screening",
+      "baseline": "AgeBMI_LR",
+      "delta_auc_nested_selected_minus_baseline": 0.017736255997519206,
+      "ci95_lower": 0.016082719928139942,
+      "ci95_upper": 0.01938979206689847,
+      "p_value": 1.765931099104189e-17,
+      "p_value_holm_within_dataset": 1.765931099104189e-17,
+      "nested_selected_auc_fold_mean": 0.8302190580862846,
+      "n_resamples": 25,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "diabetes_screening",
+      "baseline": "Majority",
+      "delta_auc_nested_selected_minus_baseline": 0.33021905808628454,
+      "ci95_lower": 0.3251003940947276,
+      "ci95_upper": 0.3353377220778415,
+      "p_value": 6.012496237672272e-36,
+      "p_value_holm_within_dataset": 1.8037488713016816e-35,
+      "nested_selected_auc_fold_mean": 0.8302190580862846,
+      "n_resamples": 25,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "hypertension",
+      "baseline": "AgeOnly_LR",
+      "delta_auc_nested_selected_minus_baseline": -0.003164306807211518,
+      "ci95_lower": -0.009985742102006779,
+      "ci95_upper": 0.003657128487583742,
+      "p_value": 0.3366624813504784,
+      "p_value_holm_within_dataset": 1.0,
+      "nested_selected_auc_fold_mean": 0.4989573936790735,
+      "n_resamples": 15,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "hypertension",
+      "baseline": "AgeBMI_LR",
+      "delta_auc_nested_selected_minus_baseline": -0.002031497574230934,
+      "ci95_lower": -0.008234395540310451,
+      "ci95_upper": 0.004171400391848583,
+      "p_value": 0.4939228637701466,
+      "p_value_holm_within_dataset": 1.0,
+      "nested_selected_auc_fold_mean": 0.4989573936790735,
+      "n_resamples": 15,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "hypertension",
+      "baseline": "Majority",
+      "delta_auc_nested_selected_minus_baseline": -0.0010426063209264314,
+      "ci95_lower": -0.005614260532291191,
+      "ci95_upper": 0.003529047890438328,
+      "p_value": 0.6323184038717556,
+      "p_value_holm_within_dataset": 1.0,
+      "nested_selected_auc_fold_mean": 0.4989573936790735,
+      "n_resamples": 15,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "hypertension_nhanes",
+      "baseline": "AgeOnly_LR",
+      "delta_auc_nested_selected_minus_baseline": 0.038179909110484106,
+      "ci95_lower": 0.023842890525642216,
+      "ci95_upper": 0.052516927695325996,
+      "p_value": 1.1900470063302498e-05,
+      "p_value_holm_within_dataset": 2.3800940126604995e-05,
+      "nested_selected_auc_fold_mean": 0.7270252388426964,
+      "n_resamples": 25,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "hypertension_nhanes",
+      "baseline": "AgeBMI_LR",
+      "delta_auc_nested_selected_minus_baseline": 0.026702444958129793,
+      "ci95_lower": 0.01234601191252542,
+      "ci95_upper": 0.041058878003734166,
+      "p_value": 0.0007911009525622426,
+      "p_value_holm_within_dataset": 0.0007911009525622426,
+      "nested_selected_auc_fold_mean": 0.7270252388426964,
+      "n_resamples": 25,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    },
+    {
+      "dataset_track": "hypertension_nhanes",
+      "baseline": "Majority",
+      "delta_auc_nested_selected_minus_baseline": 0.22702523884269646,
+      "ci95_lower": 0.21175248399276428,
+      "ci95_upper": 0.24229799369262864,
+      "p_value": 9.107192035781149e-21,
+      "p_value_holm_within_dataset": 2.732157610734344e-20,
+      "nested_selected_auc_fold_mean": 0.7270252388426964,
+      "n_resamples": 25,
+      "method": "Nadeau-Bengio corrected resampled t-test"
+    }
+  ],
+  "group_cv": {
+    "timestamp_utc": "2026-11-28T14:28:35Z",
+    "description": "StratifiedKFold vs StratifiedGroupKFold (grouped by exact/rounded feature vector hash)",
+    "results": [
+      {
+        "disease": "cardio",
+        "track": "full",
+        "model": "CatBoost",
+        "n_rows": 68699,
+        "n_unique_feature_groups": 67675,
+        "duplicate_feature_rows": 1024,
+        "duplicate_feature_frac": 0.01490560270164049,
+        "stratified_kfold": {
+          "fold_auc_mean": 0.8017550464928942,
+          "fold_auc_sd": 0.005379637390224539,
+          "oof_auc": 0.8016972109568792,
+          "oof_ap": 0.783488499622553,
+          "oof_brier": 0.18030063130966653,
+          "mean_test_feature_overlap_rows": 317.6,
+          "max_test_feature_overlap_rows": 335
+        },
+        "stratified_group_kfold": {
+          "fold_auc_mean": 0.8015062021640006,
+          "fold_auc_sd": 0.0012823409090231821,
+          "oof_auc": 0.8014673866857199,
+          "oof_ap": 0.7815216076293743,
+          "oof_brier": 0.1803846001137134,
+          "mean_test_feature_overlap_rows": 0.0,
+          "max_test_feature_overlap_rows": 0
+        },
+        "delta_oof_auc_group_minus_std": -0.0002298242711592513,
+        "delta_fold_auc_group_minus_std": -0.00024884432889360486
+      },
+      {
+        "disease": "cardio",
+        "track": "screening",
+        "model": "CatBoost",
+        "n_rows": 68699,
+        "n_unique_feature_groups": 67237,
+        "duplicate_feature_rows": 1462,
+        "duplicate_feature_frac": 0.021281241357224995,
+        "stratified_kfold": {
+          "fold_auc_mean": 0.7906435792650204,
+          "fold_auc_sd": 0.005977325943115323,
+          "oof_auc": 0.7905891284053135,
+          "oof_ap": 0.7728366435718114,
+          "oof_brier": 0.185547396793287,
+          "mean_test_feature_overlap_rows": 445.4,
+          "max_test_feature_overlap_rows": 471
+        },
+        "stratified_group_kfold": {
+          "fold_auc_mean": 0.7907334338734782,
+          "fold_auc_sd": 0.002736579858895224,
+          "oof_auc": 0.7906608772101937,
+          "oof_ap": 0.771738581241297,
+          "oof_brier": 0.18548801701470208,
+          "mean_test_feature_overlap_rows": 0.0,
+          "max_test_feature_overlap_rows": 0
+        },
+        "delta_oof_auc_group_minus_std": 7.174880488025615e-05,
+        "delta_fold_auc_group_minus_std": 8.985460845778448e-05
+      },
+      {
+        "disease": "diabetes",
+        "track": "full",
+        "model": "CatBoost",
+        "n_rows": 96128,
+        "n_unique_feature_groups": 96026,
+        "duplicate_feature_rows": 102,
+        "duplicate_feature_frac": 0.0010610852197070573,
+        "stratified_kfold": {
+          "fold_auc_mean": 0.9787584552397011,
+          "fold_auc_sd": 0.0012779289724779022,
+          "oof_auc": 0.978730628751725,
+          "oof_ap": 0.8865681352119287,
+          "oof_brier": 0.05603161770925341,
+          "mean_test_feature_overlap_rows": 32.0,
+          "max_test_feature_overlap_rows": 40
+        },
+        "stratified_group_kfold": {
+          "fold_auc_mean": 0.9786523654995261,
+          "fold_auc_sd": 0.0011883069317308894,
+          "oof_auc": 0.9786301456250911,
+          "oof_ap": 0.8861720478834734,
+          "oof_brier": 0.055948653290560924,
+          "mean_test_feature_overlap_rows": 0.0,
+          "max_test_feature_overlap_rows": 0
+        },
+        "delta_oof_auc_group_minus_std": -0.00010048312663391012,
+        "delta_fold_auc_group_minus_std": -0.00010608974017500827
+      },
+      {
+        "disease": "diabetes",
+        "track": "screening",
+        "model": "LogisticRegression",
+        "n_rows": 96128,
+        "n_unique_feature_groups": 71599,
+        "duplicate_feature_rows": 24529,
+        "duplicate_feature_frac": 0.255170189747004,
+        "stratified_kfold": {
+          "fold_auc_mean": 0.8301776124504349,
+          "fold_auc_sd": 0.00525391850946976,
+          "oof_auc": 0.830146525128687,
+          "oof_ap": 0.3125251027283458,
+          "oof_brier": 0.17599155300374258,
+          "mean_test_feature_overlap_rows": 5626.6,
+          "max_test_feature_overlap_rows": 5669
+        },
+        "stratified_group_kfold": {
+          "fold_auc_mean": 0.8301156056303454,
+          "fold_auc_sd": 0.0054717475021624625,
+          "oof_auc": 0.8300425789220267,
+          "oof_ap": 0.31202341261644373,
+          "oof_brier": 0.17599239601121963,
+          "mean_test_feature_overlap_rows": 0.0,
+          "max_test_feature_overlap_rows": 0
+        },
+        "delta_oof_auc_group_minus_std": -0.0001039462066603214,
+        "delta_fold_auc_group_minus_std": -6.200682008949965e-05
+      }
+    ]
+  },
+  "provenance_gap_table": "data/raw/PROVENANCE_GAP_TABLE.md",
+  "result_status": {
+    "model_metrics_and_conformal_artifacts": "LEGACY_V2_DATA_POLICY; unchanged",
+    "strict_v3": "DATA-CLEANING SENSITIVITY ONLY; model scores NOT recalculated",
+    "must_not_mix": "Không gộp số liệu strict_v3 với model_metrics/conformal V2 cho đến khi chạy lại đầy đủ CV, calibration, conformal và fairness."
+  }
+}

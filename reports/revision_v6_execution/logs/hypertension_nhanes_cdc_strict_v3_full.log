@@ -1,0 +1,53 @@
+  [hypertension_nhanes_cdc] repeat 1/5 (seed=42)
+    outer 1/5: chọn LogisticRegression (inner AUC 0.7382) -> outer AUC 0.7379
+    outer 2/5: chọn LogisticRegression (inner AUC 0.7361) -> outer AUC 0.7439
+    outer 3/5: chọn LogisticRegression (inner AUC 0.7383) -> outer AUC 0.7386
+    outer 4/5: chọn LogisticRegression (inner AUC 0.7391) -> outer AUC 0.7312
+    outer 5/5: chọn LogisticRegression (inner AUC 0.7366) -> outer AUC 0.7400
+    xong repeat 1 trong 152.0s | pooled nested AUC=0.7384
+  [hypertension_nhanes_cdc] repeat 2/5 (seed=1042)
+    outer 1/5: chọn LogisticRegression (inner AUC 0.7386) -> outer AUC 0.7363
+    outer 2/5: chọn LogisticRegression (inner AUC 0.7376) -> outer AUC 0.7413
+    outer 3/5: chọn LogisticRegression (inner AUC 0.7340) -> outer AUC 0.7503
+    outer 4/5: chọn RandomForest (inner AUC 0.7412) -> outer AUC 0.7260
+    outer 5/5: chọn LogisticRegression (inner AUC 0.7385) -> outer AUC 0.7343
+    xong repeat 2 trong 142.0s | pooled nested AUC=0.7366
+  [hypertension_nhanes_cdc] repeat 3/5 (seed=2042)
+    outer 1/5: chọn LogisticRegression (inner AUC 0.7382) -> outer AUC 0.7358
+    outer 2/5: chọn LogisticRegression (inner AUC 0.7399) -> outer AUC 0.7301
+    outer 3/5: chọn LogisticRegression (inner AUC 0.7377) -> outer AUC 0.7391
+    outer 4/5: chọn CatBoost (inner AUC 0.7347) -> outer AUC 0.7475
+    outer 5/5: chọn RandomForest (inner AUC 0.7399) -> outer AUC 0.7378
+    xong repeat 3 trong 119.5s | pooled nested AUC=0.7376
+  [hypertension_nhanes_cdc] repeat 4/5 (seed=3042)
+    outer 1/5: chọn LogisticRegression (inner AUC 0.7410) -> outer AUC 0.7262
+    outer 2/5: chọn LogisticRegression (inner AUC 0.7346) -> outer AUC 0.7494
+    outer 3/5: chọn LogisticRegression (inner AUC 0.7407) -> outer AUC 0.7306
+    outer 4/5: chọn LogisticRegression (inner AUC 0.7377) -> outer AUC 0.7422
+    outer 5/5: chọn RandomForest (inner AUC 0.7376) -> outer AUC 0.7388
+    xong repeat 4 trong 69.9s | pooled nested AUC=0.7377
+  [hypertension_nhanes_cdc] repeat 5/5 (seed=4042)
+    outer 1/5: chọn LogisticRegression (inner AUC 0.7404) -> outer AUC 0.7300
+    outer 2/5: chọn LogisticRegression (inner AUC 0.7408) -> outer AUC 0.7248
+    outer 3/5: chọn CatBoost (inner AUC 0.7379) -> outer AUC 0.7404
+    outer 4/5: chọn LogisticRegression (inner AUC 0.7400) -> outer AUC 0.7305
+    outer 5/5: chọn LogisticRegression (inner AUC 0.7310) -> outer AUC 0.7618
+    xong repeat 5 trong 68.9s | pooled nested AUC=0.7367
+[hypertension_nhanes_cdc/full/research/strict_v3] status=COMPLETE repeats=5/5
+  ROC-AUC fold-level mean=0.7378 corrected 95% CI=(0.7282, 0.7474)
+Traceback (most recent call last):
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 604, in <module>
+    s = run_repeated_nested_cv(a.disease, a.mode, a.track, a.repeats, resume=not a.no_resume,
+                               cleaning_policy=a.cleaning_policy, grouping_strategy=a.grouping_strategy,
+                               ignore_overrides=a.ignore_overrides,
+                               log=lambda m: print(m, flush=True))
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 434, in run_repeated_nested_cv
+    log(f"  [{tag}] repeat {r}: \u0111� c� checkpoint, b\u1ecf qua")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 607, in <lambda>
+    log=lambda m: print(m, flush=True))
+                  ~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\damma\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u0111' in position 38: character maps to <undefined>

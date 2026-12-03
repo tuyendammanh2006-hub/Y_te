@@ -1,0 +1,75 @@
+{
+  "model_name": "hypertension_best_model",
+  "disease_label_vi": "Tăng huyết áp",
+  "algorithm": "LightGBM",
+  "version": "v2 (Nested Stratified 5-Fold CV, Outer OOF)",
+  "evaluation_method": "Nested Stratified 5-Fold CV (outer=5, inner=3) for model selection; final model refit on 100% cleaned training data",
+  "training_data": {
+    "n_total": 174982,
+    "positive_rate": 0.71882250745791,
+    "numeric_features": [
+      "Age",
+      "BMI",
+      "Cholesterol",
+      "Systolic_BP",
+      "Diastolic_BP",
+      "Alcohol_Intake",
+      "Stress_Level",
+      "Salt_Intake",
+      "Sleep_Duration",
+      "Heart_Rate",
+      "LDL",
+      "HDL",
+      "Triglycerides",
+      "Glucose"
+    ],
+    "categorical_features": [
+      "Country",
+      "Smoking_Status",
+      "Physical_Activity_Level",
+      "Family_History",
+      "Diabetes",
+      "Gender",
+      "Education_Level",
+      "Employment_Status"
+    ],
+    "dataset_health_score": 65.0,
+    "dataset_health_status": "❌ Fail"
+  },
+  "performance": {
+    "source": "nested_cv_outer_oof",
+    "is_official_performance": true,
+    "outer_splits": 5,
+    "inner_splits": 3,
+    "roc_auc_oof": 0.49898991823462524,
+    "roc_auc_ci_95": "0.4990 (95% CI: 0.4960–0.5020)",
+    "brier_score": 0.2478317884880646,
+    "f1_score": 0.6666154869747684,
+    "precision": 0.7190372353639349,
+    "recall": 0.6213180051041095,
+    "mcc": 0.0006115553810128387,
+    "average_precision": 0.7183259002840482
+  },
+  "deployment_model_selection_non_official": {
+    "roc_auc_full_data_cv": 0.49928181604811117,
+    "note": "Full-data CV is used for final deployment model selection and is NOT an unbiased performance estimate."
+  },
+  "fairness": {
+    "equal_opportunity_diff_gender": 0.04084594638124306,
+    "demographic_parity_diff_gender": 0.043026595932979195,
+    "mitigation_available": true
+  },
+  "robustness": {
+    "max_auc_drop_30pct_noise": 0.2510665503556915
+  },
+  "overfitting_check": {
+    "auc_in_sample": 0.7814,
+    "auc_oof": 0.499,
+    "gap": 0.2824,
+    "verdict": "⚠️ Có dấu hiệu Overfitting (chênh lệch AUC in-sample − Nested Outer OOF > 0.05)"
+  },
+  "intended_use": "KHÔNG khuyến nghị sử dụng — xem cảnh báo dưới.",
+  "out_of_scope_use": "KHÔNG dùng để tự chẩn đoán, tự điều trị, hoặc thay thế tư vấn/xét nghiệm y khoa. KHÔNG dùng cho dân số/độ tuổi ngoài phạm vi dữ liệu huấn luyện.",
+  "caution": "⚠️ Model Diagnostics và 5 phương pháp độc lập khác (tương quan, Mutual Information, SHAP, Label Validity Check, Robustness Analysis) đều xác nhận bộ dữ liệu Kaggle này không mang tín hiệu dự đoán thật (AUC≈0,4993, ngang ngẫu nhiên). Model Card này được sinh ra đầy đủ như mọi bệnh khác để MINH BẠCH hoá phát hiện này, không phải để khuyến khích sử dụng mô hình.",
+  "ethical_considerations": "Recommendation Engine là rule-based, không phải hệ chẩn đoán được kiểm chứng lâm sàng. Xem Fairness Analysis để biết chênh lệch hiệu năng giữa các nhóm nhân khẩu học trước khi triển khai cho một quần thể cụ thể."
+}

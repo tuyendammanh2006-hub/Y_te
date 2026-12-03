@@ -1,0 +1,24 @@
+pandas==3.0.2
+numpy==2.4.4
+scikit-learn==1.8.0
+xgboost==3.3.0
+lightgbm==4.6.0
+catboost==1.2.10
+shap==0.52.0
+scipy==1.17.1
+joblib==1.5.3
+streamlit==1.59.2
+plotly==6.9.0
+pytest==9.1.1
+
+# Ghi chú tái lập kết quả:
+# Các con số cụ thể trong reports/final_report.md (AUC, Cohen's d, p-value...)
+# được tính với ĐÚNG các phiên bản trên. CatBoost/XGBoost/LightGBM đặc biệt
+# nhạy với thay đổi phiên bản (thuật toán/tham số mặc định có thể đổi giữa
+# các bản phát hành) — cài đặt phiên bản khác có thể cho kết quả sai lệch nhẹ
+# so với báo cáo. Nếu cần môi trường tái lập chính xác 100%, dùng:
+#   pip install -r requirements.txt
+# thay vì "pip install pandas numpy ..." không ghim phiên bản.
+
+# revision V2: matplotlib cần cho src/label_noise_experiment.py (biểu đồ); xem requirements-revision-v2.txt
+matplotlib

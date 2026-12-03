@@ -1,0 +1,148 @@
+{
+ "generated_at_utc": "2026-12-03T15:41:30Z",
+ "policy": "Trường 'UNVERIFIED SOURCE METADATA' = chưa truy xuất được bằng chứng từ hồ sơ tải gốc; KHÔNG suy đoán.",
+ "datasets": {
+  "cardio": {
+   "dataset_title": "UNVERIFIED SOURCE METADATA",
+   "original_url": "UNVERIFIED SOURCE METADATA",
+   "uploader_or_organization": "UNVERIFIED SOURCE METADATA",
+   "version_or_snapshot": "UNVERIFIED SOURCE METADATA",
+   "access_date": "UNVERIFIED SOURCE METADATA",
+   "license": "UNVERIFIED SOURCE METADATA",
+   "candidate_source_unverified": {
+    "note": "Một tài liệu bên thứ ba (RPubs) trích dẫn URL https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset cho tệp 'cardio_train.csv' (70000 bản ghi, 13 thuộc tính, dấu phân cách ';'), khớp cấu trúc với tệp cục bộ. Chưa đối chiếu được với trang Kaggle gốc, version, license hay hash ⇒ chỉ là ỨNG VIÊN, không phải provenance đã xác minh.",
+    "match_basis": "schema + số hàng + delimiter",
+    "verified": false
+   },
+   "original_file": {
+    "file": "data/raw/cardio_train.csv",
+    "sha256": "21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c",
+    "bytes": 2941524,
+    "rows": 70000,
+    "columns": 13,
+    "delimiter": ";"
+   },
+   "analysis_file": {
+    "file": "data/raw/cardio_train_cleaned.csv",
+    "sha256": "ff446f471bea69526ade98f2267467fa704ff8f5a7f06fcb53393d15c9f378ce",
+    "bytes": 2886198,
+    "rows": 68723,
+    "columns": 13,
+    "delimiter": ","
+   },
+   "target_definition": "cột 'cardio' (0/1); định nghĩa lâm sàng của nhãn KHÔNG được ghi trong repo",
+   "inclusion_criteria": "UNVERIFIED SOURCE METADATA",
+   "exclusion_criteria_original_to_cleaned": "Tệp cleaned bỏ 1277 hàng so với bản gốc; quy tắc lọc KHÔNG được ghi lại trong repo. Ngoài ra 101 hàng có ap_hi/ap_lo bị HOÁN ĐỔI lại và 7 giá trị huyết áp âm bị đổi dấu (sửa giá trị, không chỉ lọc hàng) — đo trực tiếp bằng đối chiếu id raw↔cleaned.",
+   "cleaning_steps_in_code": "data_pipeline.clean(): bỏ id, drop_duplicates, lọc sinh lý (ap, height, weight), ap_hi>=ap_lo",
+   "n_after_pipeline_clean": 68699,
+   "positive_rate_after_clean": 0.49497081471346016,
+   "provenance_status": "PARTIAL: đo được hash/kích thước/lineage raw→cleaned; nguồn gốc & license chưa xác minh"
+  },
+  "diabetes": {
+   "dataset_title": "UNVERIFIED SOURCE METADATA",
+   "original_url": "UNVERIFIED SOURCE METADATA",
+   "uploader_or_organization": "UNVERIFIED SOURCE METADATA",
+   "version_or_snapshot": "UNVERIFIED SOURCE METADATA",
+   "access_date": "UNVERIFIED SOURCE METADATA",
+   "license": "UNVERIFIED SOURCE METADATA",
+   "original_file": {
+    "file": "data/raw/diabetes_prediction_dataset.csv",
+    "sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+    "bytes": 3810356,
+    "rows": 100000,
+    "columns": 9,
+    "delimiter": ","
+   },
+   "target_definition": "cột 'diabetes' (0/1); quy tắc tạo nhãn không được ghi; HbA1c_level và blood_glucose_level là biến gần định nghĩa nhãn",
+   "inclusion_criteria": "UNVERIFIED SOURCE METADATA",
+   "exclusion_criteria": "code: bỏ gender=='Other'; clip age>=1; drop_duplicates",
+   "duplicate_rows_in_raw": 3854,
+   "n_after_pipeline_clean": 96128,
+   "positive_rate_after_clean": 0.08823651797603196,
+   "provenance_status": "UNVERIFIED SOURCE METADATA (chỉ có hash/kích thước đo được)"
+  },
+  "hypertension": {
+   "dataset_title": "UNVERIFIED SOURCE METADATA",
+   "original_url": "UNVERIFIED SOURCE METADATA",
+   "uploader_or_organization": "UNVERIFIED SOURCE METADATA",
+   "version_or_snapshot": "UNVERIFIED SOURCE METADATA",
+   "access_date": "UNVERIFIED SOURCE METADATA",
+   "license": "UNVERIFIED SOURCE METADATA",
+   "original_file": {
+    "file": "data/raw/hypertension_dataset.csv",
+    "sha256": "51b64d8b95f2ad8bc1f15e54978dbcf0281e59640383ed993e12b41aee8f1084",
+    "bytes": 18962020,
+    "rows": 174982,
+    "columns": 23,
+    "delimiter": ","
+   },
+   "target_definition": "cột 'Hypertension' (High/Low); quy tắc tạo nhãn không được ghi",
+   "inclusion_criteria": "UNVERIFIED SOURCE METADATA",
+   "exclusion_criteria": "code: drop_duplicates (0 hàng trùng)",
+   "n_after_pipeline_clean": 174982,
+   "positive_rate_after_clean": 0.71882250745791,
+   "provenance_status": "UNVERIFIED SOURCE METADATA; nguồn tạo dữ liệu (thực/tổng hợp) KHÔNG xác minh được từ repo"
+  },
+  "hypertension_nhanes": {
+   "dataset_title": "NHANES (R package 'NHANES', bản sao GTPB/PSLS20)",
+   "original_url": "https://raw.githubusercontent.com/GTPB/PSLS20/master/data/NHANES.csv (ghi trong NHANES_SOURCE.md, chưa kiểm tra lại trực tiếp)",
+   "uploader_or_organization": "CDC/NCHS (dữ liệu gốc); Pruim, Horton, Kaplan (R package); GTPB (bản sao)",
+   "version_or_snapshot": "Chu kỳ NHANES 2009-2010 và 2011-2012 (theo NHANES_SOURCE.md); phiên bản package: UNVERIFIED",
+   "access_date": "UNVERIFIED SOURCE METADATA",
+   "license": "UNVERIFIED SOURCE METADATA",
+   "original_file": {
+    "file": "data/raw/nhanes_raw.csv",
+    "sha256": "83a8de3f0a96dfc0abbe1abd38a9b2d377e89dc209c1c1057c3cccaa20d3b295",
+    "bytes": 3206008,
+    "rows": 10000,
+    "columns": 76,
+    "delimiter": ","
+   },
+   "target_definition": "Hypertension = (BPSysAve>=130) OR (BPDiaAve>=80) (ACC/AHA 2017) — nhãn do dự án tự dẫn xuất, không phải chẩn đoán lâm sàng",
+   "inclusion_criteria": "Age>=18; có BPSysAve và BPDiaAve; complete-case trên đặc trưng mô hình",
+   "exclusion_criteria": "ID trùng (giữ bản đầu); thiếu BP; thiếu đặc trưng mô hình",
+   "n_after_pipeline_clean": 4177,
+   "positive_rate_after_clean": 0.35527890830739767,
+   "provenance_status": "DEPRECATED: archived R-package educational resample; do not use as primary NHANES research source."
+  },
+  "hypertension_nhanes_cdc": {
+   "dataset_title": "User-supplied merged CDC/NCHS NHANES 2009-2012 extract (reconciled with CDC XPT)",
+   "original_component_files": [
+    "DEMO_F.xpt",
+    "BMX_F.xpt",
+    "BPX_F.xpt",
+    "BPQ_F.xpt",
+    "DEMO_G.xpt",
+    "BMX_G.xpt",
+    "BPX_G.xpt",
+    "BPQ_G.xpt"
+   ],
+   "xpt_manifest_file": "data/raw/XPT_MANIFEST.json",
+   "xpt_reconciliation_file": "reports/revision_v6_execution/XPT_RECONCILIATION.json",
+   "xpt_all_components_consistent": true,
+   "bpq_supplement_file": "data/raw/nhanes_cdc_2009_2012_bpq.csv",
+   "original_url": "https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2009",
+   "uploader_or_organization": "CDC/NCHS data; merged CSV and component XPTs reconciled by SEQN",
+   "cycles": [
+    "2009-2010",
+    "2011-2012"
+   ],
+   "original_file": {
+    "file": "data/raw/nhanes_cdc_2009_2012.csv",
+    "sha256": "57ba3b9c02e70de72329d4099087d8957110c5151cfaebe7b4eed0df8a7373a3",
+    "bytes": 7485797,
+    "rows": 20293,
+    "columns": 112,
+    "delimiter": ","
+   },
+   "target_definition": "mean(valid BPXSY1-4)>=130 OR mean(valid BPXDI1-4)>=80; >=1 reading (legacy_v2), >=2 readings (strict_v3); single-exam elevated BP, not confirmed diagnosis",
+   "weights": "WTMEC4YR = 0.5 * WTMEC2YR for 2009-2012; use SDMVSTRA and SDMVPSU for variance",
+   "participant_id": "SEQN (unique within supplied 2009-2012 extract)",
+   "n_after_pipeline_clean": 11428,
+   "positive_rate_after_clean": 0.3716310815540777,
+   "n_after_pipeline_clean_strict_v3": 11335,
+   "positive_rate_after_clean_strict_v3": 0.37088663431848257,
+   "provenance_status": "VERIFIED_XPT_RECONCILED: 8 CDC component XPTs (DEMO/BMX/BPX/BPQ) hashed in XPT_MANIFEST.json; DEMO/BMX/BPX reconciled 100% by SEQN (0 column mismatches); BPQ merged for endpoint sensitivity."
+  }
+ }
+}

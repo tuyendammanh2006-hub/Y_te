@@ -1,0 +1,68 @@
+{'dataset': 'Diabetes', 'variant': 'all features', 'features': 'age,bmi,HbA1c_level,blood_glucose_level,gender,smoking_history,hypertension,heart_disease', 'model': 'LogReg', 'auc_cv5_mean': 0.9614, 'auc_cv5_sd': 0.0022} 1s
+{'dataset': 'Diabetes', 'variant': 'all features', 'features': 'age,bmi,HbA1c_level,blood_glucose_level,gender,smoking_history,hypertension,heart_disease', 'model': 'LightGBM', 'auc_cv5_mean': 0.9785, 'auc_cv5_sd': 0.0013} 5s
+{'dataset': 'Diabetes', 'variant': 'without HbA1c', 'features': 'age,bmi,blood_glucose_level,gender,smoking_history,hypertension,heart_disease', 'model': 'LogReg', 'auc_cv5_mean': 0.9055, 'auc_cv5_sd': 0.0052} 1s
+{'dataset': 'Diabetes', 'variant': 'without HbA1c', 'features': 'age,bmi,blood_glucose_level,gender,smoking_history,hypertension,heart_disease', 'model': 'LightGBM', 'auc_cv5_mean': 0.934, 'auc_cv5_sd': 0.0018} 5s
+{'dataset': 'Diabetes', 'variant': 'without glucose', 'features': 'age,bmi,HbA1c_level,gender,smoking_history,hypertension,heart_disease', 'model': 'LogReg', 'auc_cv5_mean': 0.9303, 'auc_cv5_sd': 0.0031} 1s
+{'dataset': 'Diabetes', 'variant': 'without glucose', 'features': 'age,bmi,HbA1c_level,gender,smoking_history,hypertension,heart_disease', 'model': 'LightGBM', 'auc_cv5_mean': 0.9454, 'auc_cv5_sd': 0.0022} 5s
+{'dataset': 'Diabetes', 'variant': 'without both labs (screening-type)', 'features': 'age,bmi,gender,smoking_history,hypertension,heart_disease', 'model': 'LogReg', 'auc_cv5_mean': 0.83, 'auc_cv5_sd': 0.0053} 1s
+{'dataset': 'Diabetes', 'variant': 'without both labs (screening-type)', 'features': 'age,bmi,gender,smoking_history,hypertension,heart_disease', 'model': 'LightGBM', 'auc_cv5_mean': 0.8311, 'auc_cv5_sd': 0.0039} 4s
+{'dataset': 'Diabetes', 'variant': 'HbA1c + glucose only', 'features': 'HbA1c_level,blood_glucose_level', 'model': 'LogReg', 'auc_cv5_mean': 0.9237, 'auc_cv5_sd': 0.0028} 0s
+{'dataset': 'Diabetes', 'variant': 'HbA1c + glucose only', 'features': 'HbA1c_level,blood_glucose_level', 'model': 'LightGBM', 'auc_cv5_mean': 0.9415, 'auc_cv5_sd': 0.0019} 4s
+{'dataset': 'Cardio', 'variant': 'all features', 'features': 'age_years,height,weight,ap_hi,ap_lo,bmi,gender,cholesterol,gluc,smoke,alco,active', 'model': 'LogReg', 'auc_cv5_mean': 0.7917, 'auc_cv5_sd': 0.0059} 1s
+{'dataset': 'Cardio', 'variant': 'all features', 'features': 'age_years,height,weight,ap_hi,ap_lo,bmi,gender,cholesterol,gluc,smoke,alco,active', 'model': 'LightGBM', 'auc_cv5_mean': 0.8011, 'auc_cv5_sd': 0.0051} 4s
+{'dataset': 'Cardio', 'variant': 'without cholesterol/glucose labs', 'features': 'age_years,height,weight,ap_hi,ap_lo,bmi,gender,smoke,alco,active', 'model': 'LogReg', 'auc_cv5_mean': 0.7826, 'auc_cv5_sd': 0.0061} 1s
+{'dataset': 'Cardio', 'variant': 'without cholesterol/glucose labs', 'features': 'age_years,height,weight,ap_hi,ap_lo,bmi,gender,smoke,alco,active', 'model': 'LightGBM', 'auc_cv5_mean': 0.79, 'auc_cv5_sd': 0.0058} 4s
+{'dataset': 'Cardio', 'variant': 'without BP (ap_hi, ap_lo)', 'features': 'age_years,height,weight,bmi,gender,cholesterol,gluc,smoke,alco,active', 'model': 'LogReg', 'auc_cv5_mean': 0.698, 'auc_cv5_sd': 0.0057} 1s
+{'dataset': 'Cardio', 'variant': 'without BP (ap_hi, ap_lo)', 'features': 'age_years,height,weight,bmi,gender,cholesterol,gluc,smoke,alco,active', 'model': 'LightGBM', 'auc_cv5_mean': 0.7013, 'auc_cv5_sd': 0.0055} 4s
+{'dataset': 'Cardio', 'variant': 'BP only (ap_hi, ap_lo)', 'features': 'ap_hi,ap_lo', 'model': 'LogReg', 'auc_cv5_mean': 0.7541, 'auc_cv5_sd': 0.0049} 0s
+{'dataset': 'Cardio', 'variant': 'BP only (ap_hi, ap_lo)', 'features': 'ap_hi,ap_lo', 'model': 'LightGBM', 'auc_cv5_mean': 0.7542, 'auc_cv5_sd': 0.0047} 3s
+{'dataset': 'Cardio', 'variant': 'without BP and labs', 'features': 'age_years,height,weight,bmi,gender,smoke,alco,active', 'model': 'LogReg', 'auc_cv5_mean': 0.6719, 'auc_cv5_sd': 0.0054} 1s
+{'dataset': 'Cardio', 'variant': 'without BP and labs', 'features': 'age_years,height,weight,bmi,gender,smoke,alco,active', 'model': 'LightGBM', 'auc_cv5_mean': 0.6728, 'auc_cv5_sd': 0.0051} 3s
+{'variant': 'features used in benchmark (no BP)', 'defining_features_added': '', 'model': 'LogReg', 'auc_cv5_mean': 0.7384, 'auc_cv5_sd': 0.0043}
+{'variant': 'benchmark features + measured BP (label-defining)', 'defining_features_added': 'BPXSY_mean,BPXDI_mean', 'model': 'LogReg', 'auc_cv5_mean': 0.9703, 'auc_cv5_sd': 0.0022}
+perm 0 0.4965
+perm 1 0.5011
+perm 2 0.4948
+perm 3 0.4997
+perm 4 0.4993
+perm 5 0.4991
+perm 6 0.4999
+perm 7 0.4967
+perm 8 0.4998
+perm 9 0.4989
+perm 10 0.5008
+perm 11 0.4989
+perm 12 0.4987
+perm 13 0.4942
+perm 14 0.502
+perm 15 0.5003
+perm 16 0.5021
+perm 17 0.5011
+perm 18 0.5009
+perm 19 0.502
+{
+ "prevalence_label": 0.7188,
+ "prevalence_measured_BP_ge_140_90": 0.7219,
+ "label_rate_when_BP_ge_140_90": 0.7182,
+ "label_rate_when_BP_lt_140_90": 0.7203,
+ "auc_systolic_bp_alone": 0.4983,
+ "auc_diastolic_bp_alone": 0.5013,
+ "cv5_auc_all_features_incl_BP": {
+  "LogReg": [
+   0.4935,
+   0.0025
+  ],
+  "LightGBM": [
+   0.4968,
+   0.0036
+  ]
+ },
+ "permutation_null_logreg_cv3_auc": {
+  "n_perm": 20,
+  "mean": 0.4993,
+  "sd": 0.0023,
+  "max": 0.5021,
+  "observed_cv5_auc": 0.4935,
+  "p_value_add1": 1.0
+ }
+}

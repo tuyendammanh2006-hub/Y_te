@@ -1,0 +1,101 @@
+{
+  "disease": "cardio",
+  "outer_splits": 5,
+  "inner_splits": 3,
+  "nested_metrics": {
+    "Pooled Nested Outer ROC-AUC": 0.8014286604532798,
+    "Pooled Nested Outer Average Precision": 0.782950444485516,
+    "Pooled Nested Outer Brier Score": 0.18040191431973382,
+    "Outer ROC-AUC Mean": 0.801483544513881,
+    "Outer ROC-AUC Std": 0.005462574717111564
+  },
+  "selection_counts": {
+    "LogisticRegression": 0,
+    "RandomForest": 0,
+    "XGBoost": 0,
+    "LightGBM": 0,
+    "CatBoost": 5
+  },
+  "outer_fold_results": [
+    {
+      "outer_fold": 1,
+      "n_test": 13740,
+      "selected_model": "CatBoost",
+      "inner_mean_auc": {
+        "LogisticRegression": 0.7919626347421836,
+        "RandomForest": 0.7994581378202725,
+        "XGBoost": 0.7972222556067224,
+        "LightGBM": 0.7978040950878512,
+        "CatBoost": 0.8013189811304363
+      },
+      "selected_inner_auc": 0.8013189811304363,
+      "outer_auc": 0.7993634914492855,
+      "outer_average_precision": 0.7807253487530479,
+      "outer_brier_score": 0.181284612457083
+    },
+    {
+      "outer_fold": 2,
+      "n_test": 13740,
+      "selected_model": "CatBoost",
+      "inner_mean_auc": {
+        "LogisticRegression": 0.7908364326149956,
+        "RandomForest": 0.7986247726600405,
+        "XGBoost": 0.7951927433607174,
+        "LightGBM": 0.796673132290374,
+        "CatBoost": 0.8000983630071611
+      },
+      "selected_inner_auc": 0.8000983630071611,
+      "outer_auc": 0.8045354121371782,
+      "outer_average_precision": 0.7864335691424492,
+      "outer_brier_score": 0.17892091818604938
+    },
+    {
+      "outer_fold": 3,
+      "n_test": 13740,
+      "selected_model": "CatBoost",
+      "inner_mean_auc": {
+        "LogisticRegression": 0.7898426141449022,
+        "RandomForest": 0.7976224911769271,
+        "XGBoost": 0.7941624472937528,
+        "LightGBM": 0.794947896767558,
+        "CatBoost": 0.7983429328529374
+      },
+      "selected_inner_auc": 0.7983429328529374,
+      "outer_auc": 0.8095209882306881,
+      "outer_average_precision": 0.7919791147523525,
+      "outer_brier_score": 0.1769504208802011
+    },
+    {
+      "outer_fold": 4,
+      "n_test": 13740,
+      "selected_model": "CatBoost",
+      "inner_mean_auc": {
+        "LogisticRegression": 0.7929422142830465,
+        "RandomForest": 0.7998299327779833,
+        "XGBoost": 0.7974287027709644,
+        "LightGBM": 0.7979000529362196,
+        "CatBoost": 0.8016806429239992
+      },
+      "selected_inner_auc": 0.8016806429239992,
+      "outer_auc": 0.7976014395109321,
+      "outer_average_precision": 0.7807740550249028,
+      "outer_brier_score": 0.18222223105458543
+    },
+    {
+      "outer_fold": 5,
+      "n_test": 13739,
+      "selected_model": "CatBoost",
+      "inner_mean_auc": {
+        "LogisticRegression": 0.7933149748202769,
+        "RandomForest": 0.8005341008700623,
+        "XGBoost": 0.7969649901596959,
+        "LightGBM": 0.7971630342661519,
+        "CatBoost": 0.8015785644140859
+      },
+      "selected_inner_auc": 0.8015785644140859,
+      "outer_auc": 0.7963963912413214,
+      "outer_average_precision": 0.7759131354974707,
+      "outer_brier_score": 0.18263155129418368
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+{"disease": "hypertension_nhanes_cdc", "track": "full", "cleaning_policy": "strict_v3", "mode": "research", "full_spec": true, "started_utc": "2026-11-29T14:28:32Z", "finished_utc": "2026-11-29T14:37:48Z", "seconds": 556.6, "returncode": 0, "status": "COMPLETE"}
+{"disease": "cardio", "track": "screening", "cleaning_policy": "strict_v3", "mode": "research", "full_spec": true, "started_utc": "2026-11-29T14:37:48Z", "finished_utc": "2026-11-29T14:46:10Z", "seconds": 501.3, "returncode": -15, "status": "FAILED"}

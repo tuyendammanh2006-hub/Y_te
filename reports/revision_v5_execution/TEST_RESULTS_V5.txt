@@ -1,0 +1,16 @@
+V5 targeted tests
+==================
+Command:
+pytest -q tests/test_data_pipeline.py tests/test_nhanes_cdc_source.py tests/test_grouped_nested_cv.py tests/test_repeated_nested_cv.py tests/test_split_conformal.py tests/test_stat_tests.py tests/test_config.py tests/test_reproducibility_manifest.py
+
+Result: 96 passed in 6.61s (rerun in final QA).
+
+Full pytest: attempted earlier but timed out; not claimed as passed.
+Python compileall: passed for src and tests in the V5 execution sequence.
+
+Environment: Python 3.13.5, Linux x86_64. See EXECUTION_MANIFEST_V5.json.
+
+Environment note: pip check on the preloaded container-wide snapshot reports an unrelated moviepy/Pillow constraint conflict; moviepy is not a Y_te_v2 dependency and is excluded from the portable project lock.
+
+Final QA rerun: 96 passed in 6.61s.
+Final report QA: 16-page PDF rendered and visually reviewed; no orphan reference page.

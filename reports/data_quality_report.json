@@ -1,0 +1,576 @@
+{
+  "hypertension": {
+    "disease": "hypertension",
+    "label_vi": "Tăng huyết áp",
+    "overall_status": "❌ Fail",
+    "health_score": 65.0,
+    "health_score_breakdown": [
+      {
+        "check": "Missing Values",
+        "weight": 15,
+        "status": "✅ Pass",
+        "earned": 15.0
+      },
+      {
+        "check": "Duplicate Rows",
+        "weight": 15,
+        "status": "✅ Pass",
+        "earned": 15.0
+      },
+      {
+        "check": "Class Balance",
+        "weight": 15,
+        "status": "✅ Pass",
+        "earned": 15.0
+      },
+      {
+        "check": "Univariate Leakage Risk Screening",
+        "weight": 20,
+        "status": "✅ Pass",
+        "earned": 20.0
+      },
+      {
+        "check": "Label Validity",
+        "weight": 25,
+        "status": "❌ Fail",
+        "earned": 0.0
+      },
+      {
+        "check": "Feature Importance Consistency",
+        "weight": 10,
+        "status": "❌ Fail",
+        "earned": 0.0
+      }
+    ],
+    "checks": [
+      {
+        "check": "Missing Values",
+        "status": "✅ Pass",
+        "criterion": "Pass: <1.0% | Warning: 1.0-5.0% | Fail: >5.0% (cột thiếu nhiều nhất) (chỉ xét 22 cột thực sự dùng làm đầu vào/nhãn, không tính toàn bộ cột thô)",
+        "detail": "Cột thiếu nhiều nhất: không có (0.00%)",
+        "metric_value": 0.0
+      },
+      {
+        "check": "Duplicate Rows",
+        "status": "✅ Pass",
+        "criterion": "Pass: <0.5% | Warning: 0.5-1.0% | Fail: >1.0% dòng trùng lặp",
+        "detail": "0 dòng trùng lặp (0.00%).",
+        "metric_value": 0.0
+      },
+      {
+        "check": "Class Balance",
+        "status": "✅ Pass",
+        "criterion": "Pass: lớp thiểu số ≥20.0% | Warning: 5.0-20.0% | Fail: <5.0% (tỉ lệ lệch hơn 95:5)",
+        "detail": "Tỉ lệ lớp thiểu số: 28.1% (cân bằng tốt)",
+        "metric_value": 28.12
+      },
+      {
+        "check": "Univariate Leakage Risk Screening",
+        "status": "✅ Pass",
+        "criterion": "Pass: mọi đặc trưng đơn lẻ (số + hạng mục sau one-hot) có AUC≤0.9 với nhãn | Warning: 0.9-0.98 | Fail: >0.98 (gần như bản sao của nhãn)",
+        "detail": "Không có đặc trưng đơn lẻ nào (số hoặc hạng mục, kể cả sau one-hot) vượt ngưỡng 0.9 AUC với nhãn",
+        "metric_value": 0.5026
+      },
+      {
+        "check": "Label Validity",
+        "status": "❌ Fail",
+        "criterion": "Một biến định nghĩa được coi là 'có khác biệt có ý nghĩa' nếu Mann-Whitney p<0.05 VÀ (|Cohen's d|≥0.2 HOẶC AUC≥0.6). Pass: mọi biến định nghĩa đạt tiêu chí | Fail: không biến nào đạt | Warning: hỗn hợp.",
+        "detail": "Systolic_BP: Cohen's d=-0.0058, AUC=0.5017, Mann-Whitney p=0.2804 → Không có khác biệt có ý nghĩa | Diastolic_BP: Cohen's d=0.0046, AUC=0.5013, Mann-Whitney p=0.3836 → Không có khác biệt có ý nghĩa",
+        "raw_results": [
+          {
+            "feature": "Systolic_BP",
+            "cohens_d": -0.0058,
+            "auc": 0.5017,
+            "mannwhitney_p": 0.28035483719110477,
+            "pearson_r": -0.0026,
+            "mean_positive": 134.46,
+            "mean_negative": 134.61,
+            "significant": false,
+            "conclusion": "Không có khác biệt có ý nghĩa",
+            "significant_after_bonferroni": false
+          },
+          {
+            "feature": "Diastolic_BP",
+            "cohens_d": 0.0046,
+            "auc": 0.5013,
+            "mannwhitney_p": 0.3835601168545598,
+            "pearson_r": 0.0021,
+            "mean_positive": 89.47,
+            "mean_negative": 89.39,
+            "significant": false,
+            "conclusion": "Không có khác biệt có ý nghĩa",
+            "significant_after_bonferroni": false
+          }
+        ],
+        "bonferroni_alpha": 0.025,
+        "bonferroni_note": "Hiệu chỉnh đa kiểm định (Bonferroni) cho 2 phép Mann-Whitney U trong họ kiểm định này: ngưỡng ý nghĩa sau hiệu chỉnh = 0,05/2 = 0.02500 thay vì 0,05.",
+        "warning_message": "Nhãn có dấu hiệu KHÔNG nhất quán với các biến định nghĩa lâm sàng cốt lõi (Systolic_BP, Diastolic_BP): Cohen's d < 0.2 (negligible effect theo quy ước Cohen, 1988) và AUC đơn biến < 0.6 ở mọi biến, Mann-Whitney U test không bác bỏ giả thuyết H0 (hai nhóm có cùng phân phối). Kết quả dự đoán trên bộ dữ liệu này cần được diễn giải như một ca kiểm định Label Validity, không phải một kết quả dự đoán bệnh đáng tin cậy."
+      },
+      {
+        "check": "Feature Importance Consistency",
+        "status": "❌ Fail",
+        "criterion": "Pass: mọi biến định nghĩa nằm trong Top-8 theo Mutual Information | Warning: một phần | Fail: không biến nào",
+        "detail": "Biến định nghĩa nằm trong Top-8 (theo Mutual Information, đã xử lý đúng tên biến hạng mục sau one-hot): KHÔNG có biến nào (kỳ vọng: ['Systolic_BP', 'Diastolic_BP'])",
+        "top_features": [
+          {
+            "feature": "Country_China",
+            "mi": 0.005842496646108364
+          },
+          {
+            "feature": "Country_Spain",
+            "mi": 0.004808021331964785
+          },
+          {
+            "feature": "Physical_Activity_Level_Moderate",
+            "mi": 0.004516777227027591
+          },
+          {
+            "feature": "Country_Italy",
+            "mi": 0.004282157121761276
+          },
+          {
+            "feature": "Physical_Activity_Level_Low",
+            "mi": 0.004183956630809504
+          },
+          {
+            "feature": "Diabetes_No",
+            "mi": 0.004079723709811356
+          },
+          {
+            "feature": "LDL",
+            "mi": 0.003960628318044446
+          },
+          {
+            "feature": "Country_USA",
+            "mi": 0.0036622784556952226
+          }
+        ]
+      }
+    ]
+  },
+  "cardio": {
+    "disease": "cardio",
+    "label_vi": "Bệnh tim mạch",
+    "overall_status": "✅ Pass",
+    "health_score": 100.0,
+    "health_score_breakdown": [
+      {
+        "check": "Missing Values",
+        "weight": 15,
+        "status": "✅ Pass",
+        "earned": 15.0
+      },
+      {
+        "check": "Duplicate Rows",
+        "weight": 15,
+        "status": "✅ Pass",
+        "earned": 15.0
+      },
+      {
+        "check": "Class Balance",
+        "weight": 15,
+        "status": "✅ Pass",
+        "earned": 15.0
+      },
+      {
+        "check": "Univariate Leakage Risk Screening",
+        "weight": 20,
+        "status": "✅ Pass",
+        "earned": 20.0
+      },
+      {
+        "check": "Label Validity",
+        "weight": 25,
+        "status": "✅ Pass",
+        "earned": 25.0
+      },
+      {
+        "check": "Feature Importance Consistency",
+        "weight": 10,
+        "status": "✅ Pass",
+        "earned": 10.0
+      }
+    ],
+    "checks": [
+      {
+        "check": "Missing Values",
+        "status": "✅ Pass",
+        "criterion": "Pass: <1.0% | Warning: 1.0-5.0% | Fail: >5.0% (cột thiếu nhiều nhất) (chỉ xét 10 cột thực sự dùng làm đầu vào/nhãn, không tính toàn bộ cột thô)",
+        "detail": "Cột thiếu nhiều nhất: không có (0.00%)",
+        "metric_value": 0.0
+      },
+      {
+        "check": "Duplicate Rows",
+        "status": "✅ Pass",
+        "criterion": "Pass: <0.5% | Warning: 0.5-1.0% | Fail: >1.0% dòng trùng lặp",
+        "detail": "0 dòng trùng lặp (0.00%).",
+        "metric_value": 0.0
+      },
+      {
+        "check": "Class Balance",
+        "status": "✅ Pass",
+        "criterion": "Pass: lớp thiểu số ≥20.0% | Warning: 5.0-20.0% | Fail: <5.0% (tỉ lệ lệch hơn 95:5)",
+        "detail": "Tỉ lệ lớp thiểu số: 49.5% (cân bằng tốt)",
+        "metric_value": 49.5
+      },
+      {
+        "check": "Univariate Leakage Risk Screening",
+        "status": "✅ Pass",
+        "criterion": "Pass: mọi đặc trưng đơn lẻ (số + hạng mục sau one-hot) có AUC≤0.9 với nhãn | Warning: 0.9-0.98 | Fail: >0.98 (gần như bản sao của nhãn)",
+        "detail": "Không có đặc trưng đơn lẻ nào (số hoặc hạng mục, kể cả sau one-hot) vượt ngưỡng 0.9 AUC với nhãn",
+        "metric_value": 0.7514
+      },
+      {
+        "check": "Label Validity",
+        "status": "✅ Pass",
+        "criterion": "Một biến định nghĩa được coi là 'có khác biệt có ý nghĩa' nếu Mann-Whitney p<0.05 VÀ (|Cohen's d|≥0.2 HOẶC AUC≥0.6). Pass: mọi biến định nghĩa đạt tiêu chí | Fail: không biến nào đạt | Warning: hỗn hợp.",
+        "detail": "ap_hi: Cohen's d=0.9476, AUC=0.7514, Mann-Whitney p=0 → Có khác biệt có ý nghĩa | ap_lo: Cohen's d=0.7232, AUC=0.691, Mann-Whitney p=0 → Có khác biệt có ý nghĩa | cholesterol: Cohen's d=0.4543, AUC=0.5941, Mann-Whitney p=0 → Có khác biệt có ý nghĩa",
+        "raw_results": [
+          {
+            "feature": "ap_hi",
+            "cohens_d": 0.9476,
+            "auc": 0.7514,
+            "mannwhitney_p": 0.0,
+            "pearson_r": 0.4282,
+            "mean_positive": 133.91,
+            "mean_negative": 119.61,
+            "significant": true,
+            "conclusion": "Có khác biệt có ý nghĩa",
+            "significant_after_bonferroni": true
+          },
+          {
+            "feature": "ap_lo",
+            "cohens_d": 0.7232,
+            "auc": 0.691,
+            "mannwhitney_p": 0.0,
+            "pearson_r": 0.3401,
+            "mean_positive": 84.57,
+            "mean_negative": 78.13,
+            "significant": true,
+            "conclusion": "Có khác biệt có ý nghĩa",
+            "significant_after_bonferroni": true
+          },
+          {
+            "feature": "cholesterol",
+            "cohens_d": 0.4543,
+            "auc": 0.5941,
+            "mannwhitney_p": 0.0,
+            "pearson_r": 0.2215,
+            "mean_positive": 1.52,
+            "mean_negative": 1.22,
+            "significant": true,
+            "conclusion": "Có khác biệt có ý nghĩa",
+            "significant_after_bonferroni": true
+          }
+        ],
+        "bonferroni_alpha": 0.01667,
+        "bonferroni_note": "Hiệu chỉnh đa kiểm định (Bonferroni) cho 3 phép Mann-Whitney U trong họ kiểm định này: ngưỡng ý nghĩa sau hiệu chỉnh = 0,05/3 = 0.01667 thay vì 0,05.",
+        "warning_message": null
+      },
+      {
+        "check": "Feature Importance Consistency",
+        "status": "✅ Pass",
+        "criterion": "Pass: mọi biến định nghĩa nằm trong Top-8 theo Mutual Information | Warning: một phần | Fail: không biến nào",
+        "detail": "Biến định nghĩa nằm trong Top-8 (theo Mutual Information, đã xử lý đúng tên biến hạng mục sau one-hot): ['ap_lo', 'cholesterol', 'ap_hi'] (kỳ vọng: ['ap_lo', 'cholesterol', 'ap_hi'])",
+        "top_features": [
+          {
+            "feature": "ap_hi",
+            "mi": 0.11316433220480637
+          },
+          {
+            "feature": "ap_lo",
+            "mi": 0.0646653656623446
+          },
+          {
+            "feature": "age_years",
+            "mi": 0.030556648924679797
+          },
+          {
+            "feature": "cholesterol_3",
+            "mi": 0.02534429342174227
+          },
+          {
+            "feature": "cholesterol_1",
+            "mi": 0.02311930241284088
+          },
+          {
+            "feature": "bmi",
+            "mi": 0.022173656623292404
+          },
+          {
+            "feature": "weight",
+            "mi": 0.017821490849708077
+          },
+          {
+            "feature": "gluc_3",
+            "mi": 0.007165238960245901
+          }
+        ]
+      }
+    ]
+  },
+  "diabetes": {
+    "disease": "diabetes",
+    "label_vi": "Đái tháo đường",
+    "overall_status": "❌ Fail",
+    "health_score": 77.5,
+    "health_score_breakdown": [
+      {
+        "check": "Missing Values",
+        "weight": 15,
+        "status": "✅ Pass",
+        "earned": 15.0
+      },
+      {
+        "check": "Duplicate Rows",
+        "weight": 15,
+        "status": "❌ Fail",
+        "earned": 0.0
+      },
+      {
+        "check": "Class Balance",
+        "weight": 15,
+        "status": "⚠️ Warning",
+        "earned": 7.5
+      },
+      {
+        "check": "Univariate Leakage Risk Screening",
+        "weight": 20,
+        "status": "✅ Pass",
+        "earned": 20.0
+      },
+      {
+        "check": "Label Validity",
+        "weight": 25,
+        "status": "✅ Pass",
+        "earned": 25.0
+      },
+      {
+        "check": "Feature Importance Consistency",
+        "weight": 10,
+        "status": "✅ Pass",
+        "earned": 10.0
+      }
+    ],
+    "checks": [
+      {
+        "check": "Missing Values",
+        "status": "✅ Pass",
+        "criterion": "Pass: <1.0% | Warning: 1.0-5.0% | Fail: >5.0% (cột thiếu nhiều nhất) (chỉ xét 8 cột thực sự dùng làm đầu vào/nhãn, không tính toàn bộ cột thô)",
+        "detail": "Cột thiếu nhiều nhất: không có (0.00%)",
+        "metric_value": 0.0
+      },
+      {
+        "check": "Duplicate Rows",
+        "status": "❌ Fail",
+        "criterion": "Pass: <0.5% | Warning: 0.5-1.0% | Fail: >1.0% dòng trùng lặp",
+        "detail": "3,854 dòng trùng lặp (3.85%). Các bản ghi trùng lặp đã được loại bỏ tự động trong bước tiền xử lý (`clean()` → `drop_duplicates()`); hệ thống vẫn ghi nhận và báo cáo hiện tượng này ở đây để đảm bảo tính minh bạch và khả năng kiểm toán (audit) dữ liệu, không chỉ âm thầm sửa lỗi.",
+        "metric_value": 3.85
+      },
+      {
+        "check": "Class Balance",
+        "status": "⚠️ Warning",
+        "criterion": "Pass: lớp thiểu số ≥20.0% | Warning: 5.0-20.0% | Fail: <5.0% (tỉ lệ lệch hơn 95:5)",
+        "detail": "Tỉ lệ lớp thiểu số: 8.8% (mất cân bằng — khuyến nghị class_weight/SMOTE khi huấn luyện)",
+        "metric_value": 8.82
+      },
+      {
+        "check": "Univariate Leakage Risk Screening",
+        "status": "✅ Pass",
+        "criterion": "Pass: mọi đặc trưng đơn lẻ (số + hạng mục sau one-hot) có AUC≤0.9 với nhãn | Warning: 0.9-0.98 | Fail: >0.98 (gần như bản sao của nhãn)",
+        "detail": "Không có đặc trưng đơn lẻ nào (số hoặc hạng mục, kể cả sau one-hot) vượt ngưỡng 0.9 AUC với nhãn",
+        "metric_value": 0.8394
+      },
+      {
+        "check": "Label Validity",
+        "status": "✅ Pass",
+        "criterion": "Một biến định nghĩa được coi là 'có khác biệt có ý nghĩa' nếu Mann-Whitney p<0.05 VÀ (|Cohen's d|≥0.2 HOẶC AUC≥0.6). Pass: mọi biến định nghĩa đạt tiêu chí | Fail: không biến nào đạt | Warning: hỗn hợp.",
+        "detail": "HbA1c_level: Cohen's d=1.5683, AUC=0.8394, Mann-Whitney p=0 → Có khác biệt có ý nghĩa | blood_glucose_level: Cohen's d=1.6523, AUC=0.783, Mann-Whitney p=0 → Có khác biệt có ý nghĩa",
+        "raw_results": [
+          {
+            "feature": "HbA1c_level",
+            "cohens_d": 1.5683,
+            "auc": 0.8394,
+            "mannwhitney_p": 0.0,
+            "pearson_r": 0.4064,
+            "mean_positive": 6.93,
+            "mean_negative": 5.4,
+            "significant": true,
+            "conclusion": "Có khác biệt có ý nghĩa",
+            "significant_after_bonferroni": true
+          },
+          {
+            "feature": "blood_glucose_level",
+            "cohens_d": 1.6523,
+            "auc": 0.783,
+            "mannwhitney_p": 0.0,
+            "pearson_r": 0.4244,
+            "mean_positive": 194.03,
+            "mean_negative": 132.82,
+            "significant": true,
+            "conclusion": "Có khác biệt có ý nghĩa",
+            "significant_after_bonferroni": true
+          }
+        ],
+        "bonferroni_alpha": 0.025,
+        "bonferroni_note": "Hiệu chỉnh đa kiểm định (Bonferroni) cho 2 phép Mann-Whitney U trong họ kiểm định này: ngưỡng ý nghĩa sau hiệu chỉnh = 0,05/2 = 0.02500 thay vì 0,05.",
+        "warning_message": null
+      },
+      {
+        "check": "Feature Importance Consistency",
+        "status": "✅ Pass",
+        "criterion": "Pass: mọi biến định nghĩa nằm trong Top-8 theo Mutual Information | Warning: một phần | Fail: không biến nào",
+        "detail": "Biến định nghĩa nằm trong Top-8 (theo Mutual Information, đã xử lý đúng tên biến hạng mục sau one-hot): ['blood_glucose_level', 'HbA1c_level'] (kỳ vọng: ['blood_glucose_level', 'HbA1c_level'])",
+        "top_features": [
+          {
+            "feature": "HbA1c_level",
+            "mi": 0.13047201760260285
+          },
+          {
+            "feature": "blood_glucose_level",
+            "mi": 0.11608771404173845
+          },
+          {
+            "feature": "age",
+            "mi": 0.04406939059295256
+          },
+          {
+            "feature": "bmi",
+            "mi": 0.021555259192194365
+          },
+          {
+            "feature": "hypertension_0",
+            "mi": 0.014836055334159326
+          },
+          {
+            "feature": "hypertension_1",
+            "mi": 0.013533318414220119
+          },
+          {
+            "feature": "heart_disease_0",
+            "mi": 0.012857625313675847
+          },
+          {
+            "feature": "heart_disease_1",
+            "mi": 0.010573535299939874
+          }
+        ]
+      }
+    ]
+  },
+  "hypertension_nhanes": {
+    "disease": "hypertension_nhanes",
+    "label_vi": "Tăng huyết áp (NHANES — dữ liệu lâm sàng thật)",
+    "overall_status": "❌ Fail",
+    "health_score": 66.7,
+    "health_score_breakdown": [
+      {
+        "check": "Missing Values",
+        "weight": 15,
+        "status": "❌ Fail",
+        "earned": 0.0
+      },
+      {
+        "check": "Duplicate Rows",
+        "weight": 15,
+        "status": "❌ Fail",
+        "earned": 0.0
+      },
+      {
+        "check": "Class Balance",
+        "weight": 15,
+        "status": "✅ Pass",
+        "earned": 15.0
+      },
+      {
+        "check": "Univariate Leakage Risk Screening",
+        "weight": 20,
+        "status": "✅ Pass",
+        "earned": 20.0
+      },
+      {
+        "check": "Label Validity",
+        "weight": 25,
+        "status": "✅ Pass",
+        "earned": 25.0
+      },
+      {
+        "check": "Feature Importance Consistency",
+        "weight": 0,
+        "status": "ℹ️ N/A",
+        "earned": 0.0
+      }
+    ],
+    "checks": [
+      {
+        "check": "Missing Values",
+        "status": "❌ Fail",
+        "criterion": "Pass: <1.0% | Warning: 1.0-5.0% | Fail: >5.0% (cột thiếu nhiều nhất) (chỉ xét 14 cột thực sự dùng làm đầu vào/nhãn, không tính toàn bộ cột thô)",
+        "detail": "Cột thiếu nhiều nhất: Smoke100n (27.65%)",
+        "metric_value": 27.65
+      },
+      {
+        "check": "Duplicate Rows",
+        "status": "❌ Fail",
+        "criterion": "Pass: <0.5% | Warning: 0.5-1.0% | Fail: >1.0% dòng trùng lặp",
+        "detail": "2,168 dòng trùng lặp (21.68%). Các bản ghi trùng lặp đã được loại bỏ tự động trong bước tiền xử lý (`clean()` → `drop_duplicates()`); hệ thống vẫn ghi nhận và báo cáo hiện tượng này ở đây để đảm bảo tính minh bạch và khả năng kiểm toán (audit) dữ liệu, không chỉ âm thầm sửa lỗi.",
+        "metric_value": 21.68
+      },
+      {
+        "check": "Class Balance",
+        "status": "✅ Pass",
+        "criterion": "Pass: lớp thiểu số ≥20.0% | Warning: 5.0-20.0% | Fail: <5.0% (tỉ lệ lệch hơn 95:5)",
+        "detail": "Tỉ lệ lớp thiểu số: 35.5% (cân bằng tốt)",
+        "metric_value": 35.53
+      },
+      {
+        "check": "Univariate Leakage Risk Screening",
+        "status": "✅ Pass",
+        "criterion": "Pass: mọi đặc trưng đơn lẻ (số + hạng mục sau one-hot) có AUC≤0.9 với nhãn | Warning: 0.9-0.98 | Fail: >0.98 (gần như bản sao của nhãn)",
+        "detail": "Không có đặc trưng đơn lẻ nào (số hoặc hạng mục, kể cả sau one-hot) vượt ngưỡng 0.9 AUC với nhãn",
+        "metric_value": 0.6887
+      },
+      {
+        "check": "Label Validity",
+        "status": "✅ Pass",
+        "criterion": "Một biến định nghĩa được coi là 'có khác biệt có ý nghĩa' nếu Mann-Whitney p<0.05 VÀ (|Cohen's d|≥0.2 HOẶC AUC≥0.6). Pass: mọi biến định nghĩa đạt tiêu chí | Fail: không biến nào đạt | Warning: hỗn hợp.",
+        "detail": "BPSysAve: Cohen's d=2.0533, AUC=0.935, Mann-Whitney p=0 → Có khác biệt có ý nghĩa | BPDiaAve: Cohen's d=1.0079, AUC=0.8016, Mann-Whitney p=2.839e-229 → Có khác biệt có ý nghĩa",
+        "raw_results": [
+          {
+            "feature": "BPSysAve",
+            "cohens_d": 2.0533,
+            "auc": 0.935,
+            "mannwhitney_p": 0.0,
+            "pearson_r": 0.701,
+            "mean_positive": 137.45,
+            "mean_negative": 112.06,
+            "significant": true,
+            "conclusion": "Có khác biệt có ý nghĩa",
+            "significant_after_bonferroni": true
+          },
+          {
+            "feature": "BPDiaAve",
+            "cohens_d": 1.0079,
+            "auc": 0.8016,
+            "mannwhitney_p": 2.8388817133241178e-229,
+            "pearson_r": 0.4346,
+            "mean_positive": 77.24,
+            "mean_negative": 65.7,
+            "significant": true,
+            "conclusion": "Có khác biệt có ý nghĩa",
+            "significant_after_bonferroni": true
+          }
+        ],
+        "bonferroni_alpha": 0.025,
+        "bonferroni_note": "Hiệu chỉnh đa kiểm định (Bonferroni) cho 2 phép Mann-Whitney U trong họ kiểm định này: ngưỡng ý nghĩa sau hiệu chỉnh = 0,05/2 = 0.02500 thay vì 0,05.",
+        "warning_message": null
+      },
+      {
+        "check": "Feature Importance Consistency",
+        "status": "ℹ️ N/A",
+        "criterion": "Không áp dụng: defining_features (['BPSysAve', 'BPDiaAve']) chủ đích không nằm trong tập đầu vào mô hình.",
+        "detail": "Các biến định nghĩa bị loại khỏi đầu vào mô hình để tránh dự đoán vòng tròn (nhãn được suy trực tiếp từ chính các biến này). Đối chiếu 'defining vs. feature importance' vì vậy không có ý nghĩa cho cấu hình dữ liệu này — xem Label Validity Check để đánh giá tính hợp lệ của nhãn."
+      }
+    ]
+  }
+}

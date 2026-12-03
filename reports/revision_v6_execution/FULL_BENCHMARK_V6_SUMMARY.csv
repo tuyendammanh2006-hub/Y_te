@@ -1,0 +1,7 @@
+task,status,repeats,models,n,nested_auc_fold_mean,ci_lo,ci_hi,selection_counts
+hypertension_nhanes_cdc,FULL 5x5x3x5 COMPLETE,5/5,5,11335,0.7377981410865329,0.7282238761352346,0.7473724060378311,"{""LogisticRegression"": 20, ""RandomForest"": 3, ""CatBoost"": 2}"
+cardio_screening,FULL 5x5x3x5 COMPLETE,5/5,5,68699,0.7907510901130727,0.7860953380442283,0.795406842181917,"{""CatBoost"": 25}"
+cardio,FULL 5x5x3x5 COMPLETE,5/5,5,68699,0.801601659940777,0.7975549933350468,0.8056483265465073,"{""CatBoost"": 25}"
+diabetes_screening,FULL 5x5x3x5 COMPLETE,5/5,5,96128,0.830433578747664,0.8254806673682082,0.8353864901271197,"{""LogisticRegression"": 21, ""CatBoost"": 4}"
+diabetes,FULL 5x5x3x5 COMPLETE,5/5,5,96128,0.9787345596042507,0.9774355239099809,0.9800335952985205,"{""CatBoost"": 25}"
+hypertension,FULL 5x5x3x5 COMPLETE,5/5,5,174982,0.4987523151566199,0.4949311592803537,0.5025734710328861,"{""LightGBM"": 10, ""RandomForest"": 6, ""XGBoost"": 5, ""CatBoost"": 3, ""LogisticRegression"": 1}"

@@ -1,0 +1,609 @@
+{
+ "generated_at_utc": "2026-12-03T15:41:35Z",
+ "current_official": [
+  {
+   "dataset_id": "cardio",
+   "track": "screening",
+   "tag": "cardio_screening",
+   "experiment_id": "split_conformal_v2",
+   "source_artifact": "reports/experiments/split_conformal/cardio_screening_split_conformal.json",
+   "source_sha256": "901c0b1ab8102db8bf687b6d060384dfff8eacbffabf34b8c79aff8275eb1705",
+   "timestamp_utc": "2026-11-28T15:27:51Z",
+   "method": "Split conformal (nonconformity = 1 - p_hat(y)), finite-sample quantile",
+   "algorithm": "CatBoost",
+   "split_seed": 20260101,
+   "split_strategy": "stratified 41219/13740/13740 train/calibration/test",
+   "alpha": 0.1,
+   "target_coverage": 0.9,
+   "q_hat": 0.709361133455144,
+   "calibration_coverage": 0.9000727802037846,
+   "independent_test_coverage": 0.903056768558952,
+   "independent_test_coverage_ci95": [
+    0.8979873373399618,
+    0.9079547604238083
+   ],
+   "n_test": 13740,
+   "mean_set_size": 1.4550218340611354,
+   "frac_singleton": 0.5449781659388646,
+   "frac_uncertain": 0.4550218340611354,
+   "frac_empty": 0.0,
+   "coverage_class_positive": 0.8958976621085134,
+   "coverage_class_negative": 0.9100734976221357,
+   "mondrian": {
+    "algorithm": "Class-conditional (Mondrian) Split Conformal: separate finite-sample q_hat_c per class c in {0,1}",
+    "q_hat_class_0": 0.6990500607178025,
+    "q_hat_class_1": 0.7114888786363349,
+    "calibration_eval": {
+     "n": 13740,
+     "coverage": 0.9001455604075691,
+     "mean_set_size": 1.4502183406113538,
+     "frac_singleton": 0.5497816593886463,
+     "frac_uncertain": 0.4502183406113537,
+     "frac_empty": 0.0,
+     "coverage_class_positive": 0.9001617409204529,
+     "n_class_positive": 6801,
+     "coverage_class_negative": 0.9001297016861219,
+     "n_class_negative": 6939,
+     "coverage_clopper_pearson_95": [
+      0.8950111416459782,
+      0.9051097994564508
+     ]
+    },
+    "independent_test": {
+     "n": 13740,
+     "coverage": 0.9027656477438137,
+     "mean_set_size": 1.4542940320232898,
+     "frac_singleton": 0.5457059679767103,
+     "frac_uncertain": 0.45429403202328966,
+     "frac_empty": 0.0,
+     "coverage_class_positive": 0.8975150713130422,
+     "n_class_positive": 6801,
+     "coverage_class_negative": 0.9079118028534371,
+     "n_class_negative": 6939,
+     "coverage_clopper_pearson_95": [
+      0.8976896571711799,
+      0.9076703249860577
+     ]
+    }
+   },
+   "repeated_splits": {
+    "n_splits": 20,
+    "algorithm_fixed": "CatBoost",
+    "coverage_mean": 0.9002583697234353,
+    "coverage_sd": 0.003599840908699458,
+    "coverage_min": 0.8926491994177583,
+    "coverage_max": 0.9072052401746725,
+    "mean_set_size_mean": 1.4505349344978167,
+    "frac_empty_mean": 0.0,
+    "frac_uncertain_mean": 0.45053493449781656,
+    "coverage_class_positive_mean": 0.89610351418909,
+    "coverage_class_negative_mean": 0.9043305951866264,
+    "note": "Thuật toán lấy từ split chính (chọn trên train của split đó) rồi giữ cố định cho các split lặp; tập test của split lặp có thể trùng với train của split chính ⇒ chỉ dùng để xem độ biến thiên coverage."
+   },
+   "exchangeability_checks": {
+    "calibration_vs_test_domain_classifier_auc": 0.4930652463403316,
+    "ks_statistic_scores": 0.01084425036390102,
+    "ks_p_value": 0.39157804930921103,
+    "note": "Kiểm tra chỉ có thể BÁC BỎ (không chứng minh) exchangeability. Chia ngẫu nhiên trong cùng dataset làm giả định đúng theo thiết kế; không áp dụng cho quần thể khác."
+   },
+   "limitations": [
+    "Đảm bảo marginal coverage chỉ ở mức trung bình trên dữ liệu exchangeable; không đảm bảo theo từng lớp/nhóm con.",
+    "Không áp dụng cho bệnh nhân từ quần thể khác (dịch chuyển phân phối).",
+    "Mô hình đóng băng được huấn luyện trên 60% dữ liệu; khác với mô hình triển khai (100% dữ liệu).",
+    "Tập rỗng {} là kết quả riêng biệt, không phải 'âm tính'."
+   ]
+  },
+  {
+   "dataset_id": "cardio",
+   "track": "full",
+   "tag": "cardio",
+   "experiment_id": "split_conformal_v2",
+   "source_artifact": "reports/experiments/split_conformal/cardio_split_conformal.json",
+   "source_sha256": "bdc9250c51249ca3ceaf04bc094cab1536518cbae9eb0e17916c7f35107e5f02",
+   "timestamp_utc": "2026-11-28T15:05:45Z",
+   "method": "Split conformal (nonconformity = 1 - p_hat(y)), finite-sample quantile",
+   "algorithm": "CatBoost",
+   "split_seed": 20260101,
+   "split_strategy": "stratified 41219/13740/13740 train/calibration/test",
+   "alpha": 0.1,
+   "target_coverage": 0.9,
+   "q_hat": 0.7250581103993334,
+   "calibration_coverage": 0.9000727802037846,
+   "independent_test_coverage": 0.9064046579330423,
+   "independent_test_coverage_ci95": [
+    0.9014116555086136,
+    0.9112247707262966
+   ],
+   "n_test": 13740,
+   "mean_set_size": 1.4415574963609898,
+   "frac_singleton": 0.5584425036390102,
+   "frac_uncertain": 0.4415574963609898,
+   "frac_empty": 0.0,
+   "coverage_class_positive": 0.9066313777385678,
+   "coverage_class_negative": 0.9061824470384782,
+   "mondrian": {
+    "algorithm": "Class-conditional (Mondrian) Split Conformal: separate finite-sample q_hat_c per class c in {0,1}",
+    "q_hat_class_0": 0.7435800348648061,
+    "q_hat_class_1": 0.7177316181438017,
+    "calibration_eval": {
+     "n": 13740,
+     "coverage": 0.9001455604075691,
+     "mean_set_size": 1.4311499272197963,
+     "frac_singleton": 0.5688500727802038,
+     "frac_uncertain": 0.4311499272197962,
+     "frac_empty": 0.0,
+     "coverage_class_positive": 0.9001617409204529,
+     "n_class_positive": 6801,
+     "coverage_class_negative": 0.9001297016861219,
+     "n_class_negative": 6939,
+     "coverage_clopper_pearson_95": [
+      0.8950111416459782,
+      0.9051097994564508
+     ]
+    },
+    "independent_test": {
+     "n": 13740,
+     "coverage": 0.9053129548762736,
+     "mean_set_size": 1.439665211062591,
+     "frac_singleton": 0.5603347889374091,
+     "frac_uncertain": 0.439665211062591,
+     "frac_empty": 0.0,
+     "coverage_class_positive": 0.9011910013233349,
+     "n_class_positive": 6801,
+     "coverage_class_negative": 0.9093529326992362,
+     "n_class_negative": 6939,
+     "coverage_clopper_pearson_95": [
+      0.9002948261993542,
+      0.9101586670459059
+     ]
+    }
+   },
+   "repeated_splits": {
+    "n_splits": 20,
+    "algorithm_fixed": "CatBoost",
+    "coverage_mean": 0.9008406113537119,
+    "coverage_sd": 0.0029813688932248793,
+    "coverage_min": 0.895414847161572,
+    "coverage_max": 0.9066229985443959,
+    "mean_set_size_mean": 1.4277328966521108,
+    "frac_empty_mean": 0.0,
+    "frac_uncertain_mean": 0.4277328966521107,
+    "coverage_class_positive_mean": 0.9021908542861343,
+    "coverage_class_negative_mean": 0.8995172215016574,
+    "note": "Thuật toán lấy từ split chính (chọn trên train của split đó) rồi giữ cố định cho các split lặp; tập test của split lặp có thể trùng với train của split chính ⇒ chỉ dùng để xem độ biến thiên coverage."
+   },
+   "exchangeability_checks": {
+    "calibration_vs_test_domain_classifier_auc": 0.4965540877684763,
+    "ks_statistic_scores": 0.012445414847161579,
+    "ks_p_value": 0.235753993913832,
+    "note": "Kiểm tra chỉ có thể BÁC BỎ (không chứng minh) exchangeability. Chia ngẫu nhiên trong cùng dataset làm giả định đúng theo thiết kế; không áp dụng cho quần thể khác."
+   },
+   "limitations": [
+    "Đảm bảo marginal coverage chỉ ở mức trung bình trên dữ liệu exchangeable; không đảm bảo theo từng lớp/nhóm con.",
+    "Không áp dụng cho bệnh nhân từ quần thể khác (dịch chuyển phân phối).",
+    "Mô hình đóng băng được huấn luyện trên 60% dữ liệu; khác với mô hình triển khai (100% dữ liệu).",
+    "Tập rỗng {} là kết quả riêng biệt, không phải 'âm tính'."
+   ]
+  },
+  {
+   "dataset_id": "diabetes",
+   "track": "screening",
+   "tag": "diabetes_screening",
+   "experiment_id": "split_conformal_v2",
+   "source_artifact": "reports/experiments/split_conformal/diabetes_screening_split_conformal.json",
+   "source_sha256": "2348b60869401f01f7bad94d612a9b093ba1e8d584cd26502fb3ac96bf5a938c",
+   "timestamp_utc": "2026-11-28T15:23:02Z",
+   "method": "Split conformal (nonconformity = 1 - p_hat(y)), finite-sample quantile",
+   "algorithm": "LogisticRegression",
+   "split_seed": 20260101,
+   "split_strategy": "stratified 57676/19226/19226 train/calibration/test",
+   "alpha": 0.1,
+   "target_coverage": 0.9,
+   "q_hat": 0.7155773687264182,
+   "calibration_coverage": 0.9000832206387184,
+   "independent_test_coverage": 0.8991990013523353,
+   "independent_test_coverage_ci95": [
+    0.894856806171171,
+    0.9034200422006154
+   ],
+   "n_test": 19226,
+   "mean_set_size": 1.4021637366066784,
+   "frac_singleton": 0.5978362633933215,
+   "frac_uncertain": 0.4021637366066785,
+   "frac_empty": 0.0,
+   "coverage_class_positive": 0.9274764150943396,
+   "coverage_class_negative": 0.8964632059326868,
+   "mondrian": {
+    "algorithm": "Class-conditional (Mondrian) Split Conformal: separate finite-sample q_hat_c per class c in {0,1}",
+    "q_hat_class_0": 0.718720910929649,
+    "q_hat_class_1": 0.6503662211379129,
+    "calibration_eval": {
+     "n": 19226,
+     "coverage": 0.9001352335379174,
+     "mean_set_size": 1.3294497035264745,
+     "frac_singleton": 0.6705502964735255,
+     "frac_uncertain": 0.32944970352647457,
+     "frac_empty": 0.0,
+     "coverage_class_positive": 0.9010017678255745,
+     "n_class_positive": 1697,
+     "coverage_class_negative": 0.9000513434879343,
+     "n_class_negative": 17529,
+     "coverage_clopper_pearson_95": [
+      0.8958104954559108,
+      0.9043385291161665
+     ]
+    },
+    "independent_test": {
+     "n": 19226,
+     "coverage": 0.8992510142515344,
+     "mean_set_size": 1.3359513159263496,
+     "frac_singleton": 0.6640486840736503,
+     "frac_uncertain": 0.33595131592634975,
+     "frac_empty": 0.0,
+     "coverage_class_positive": 0.9003537735849056,
+     "n_class_positive": 1696,
+     "coverage_class_negative": 0.8991443240159727,
+     "n_class_negative": 17530,
+     "coverage_clopper_pearson_95": [
+      0.8949097859202676,
+      0.9034710722424694
+     ]
+    }
+   },
+   "repeated_splits": {
+    "n_splits": 20,
+    "algorithm_fixed": "LogisticRegression",
+    "coverage_mean": 0.9005019244772704,
+    "coverage_sd": 0.0030451916587096676,
+    "coverage_min": 0.8934775824404453,
+    "coverage_max": 0.9056486008530116,
+    "mean_set_size_mean": 1.4045823364194319,
+    "frac_empty_mean": 0.0,
+    "frac_uncertain_mean": 0.40458233641943203,
+    "coverage_class_positive_mean": 0.9375589622641509,
+    "coverage_class_negative_mean": 0.8969167142042215,
+    "note": "Thuật toán lấy từ split chính (chọn trên train của split đó) rồi giữ cố định cho các split lặp; tập test của split lặp có thể trùng với train của split chính ⇒ chỉ dùng để xem độ biến thiên coverage."
+   },
+   "exchangeability_checks": {
+    "calibration_vs_test_domain_classifier_auc": 0.5038327008478941,
+    "ks_statistic_scores": 0.012327057110163298,
+    "ks_p_value": 0.10680324065758151,
+    "note": "Kiểm tra chỉ có thể BÁC BỎ (không chứng minh) exchangeability. Chia ngẫu nhiên trong cùng dataset làm giả định đúng theo thiết kế; không áp dụng cho quần thể khác."
+   },
+   "limitations": [
+    "Đảm bảo marginal coverage chỉ ở mức trung bình trên dữ liệu exchangeable; không đảm bảo theo từng lớp/nhóm con.",
+    "Không áp dụng cho bệnh nhân từ quần thể khác (dịch chuyển phân phối).",
+    "Mô hình đóng băng được huấn luyện trên 60% dữ liệu; khác với mô hình triển khai (100% dữ liệu).",
+    "Tập rỗng {} là kết quả riêng biệt, không phải 'âm tính'."
+   ]
+  },
+  {
+   "dataset_id": "diabetes",
+   "track": "full",
+   "tag": "diabetes",
+   "experiment_id": "split_conformal_v2",
+   "source_artifact": "reports/experiments/split_conformal/diabetes_split_conformal.json",
+   "source_sha256": "514fdba130805a38e3834bc25b823b4a6bc8a9382e701dd044115fa5b85506ff",
+   "timestamp_utc": "2026-11-28T15:11:23Z",
+   "method": "Split conformal (nonconformity = 1 - p_hat(y)), finite-sample quantile",
+   "algorithm": "CatBoost",
+   "split_seed": 20260101,
+   "split_strategy": "stratified 57676/19226/19226 train/calibration/test",
+   "alpha": 0.1,
+   "target_coverage": 0.9,
+   "q_hat": 0.44577644961864465,
+   "calibration_coverage": 0.9000832206387184,
+   "independent_test_coverage": 0.8932695308436492,
+   "independent_test_coverage_ci95": [
+    0.8888193524315938,
+    0.8976003782785752
+   ],
+   "n_test": 19226,
+   "mean_set_size": 0.9656714865286591,
+   "frac_singleton": 0.9656714865286591,
+   "frac_uncertain": 0.0,
+   "frac_empty": 0.034328513471340895,
+   "coverage_class_positive": 0.875,
+   "coverage_class_negative": 0.8950370792926412,
+   "mondrian": {
+    "algorithm": "Class-conditional (Mondrian) Split Conformal: separate finite-sample q_hat_c per class c in {0,1}",
+    "q_hat_class_0": 0.43632838615222375,
+    "q_hat_class_1": 0.503383004635753,
+    "calibration_eval": {
+     "n": 19226,
+     "coverage": 0.9001352335379174,
+     "mean_set_size": 0.9819515239779465,
+     "frac_singleton": 0.9819515239779465,
+     "frac_uncertain": 0.0,
+     "frac_empty": 0.01804847602205347,
+     "coverage_class_positive": 0.9010017678255745,
+     "n_class_positive": 1697,
+     "coverage_class_negative": 0.9000513434879343,
+     "n_class_negative": 17529,
+     "coverage_clopper_pearson_95": [
+      0.8958104954559108,
+      0.9043385291161665
+     ]
+    },
+    "independent_test": {
+     "n": 19226,
+     "coverage": 0.8928014147508582,
+     "mean_set_size": 0.9801830854051805,
+     "frac_singleton": 0.9801830854051805,
+     "frac_uncertain": 0.0,
+     "frac_empty": 0.019816914594819515,
+     "coverage_class_positive": 0.9009433962264151,
+     "n_class_positive": 1696,
+     "coverage_class_negative": 0.8920136908157444,
+     "n_class_negative": 17530,
+     "coverage_clopper_pearson_95": [
+      0.8883428951804465,
+      0.8971407471734646
+     ]
+    }
+   },
+   "repeated_splits": {
+    "n_splits": 20,
+    "algorithm_fixed": "CatBoost",
+    "coverage_mean": 0.9004004993238324,
+    "coverage_sd": 0.0021321549290653553,
+    "coverage_min": 0.8952460210132113,
+    "coverage_max": 0.9040362009778425,
+    "mean_set_size_mean": 0.9775226256111518,
+    "frac_empty_mean": 0.022477374388848437,
+    "frac_uncertain_mean": 0.0,
+    "coverage_class_positive_mean": 0.8912735849056606,
+    "coverage_class_negative_mean": 0.901283513976041,
+    "note": "Thuật toán lấy từ split chính (chọn trên train của split đó) rồi giữ cố định cho các split lặp; tập test của split lặp có thể trùng với train của split chính ⇒ chỉ dùng để xem độ biến thiên coverage."
+   },
+   "exchangeability_checks": {
+    "calibration_vs_test_domain_classifier_auc": 0.5045571994666496,
+    "ks_statistic_scores": 0.009674399251014265,
+    "ks_p_value": 0.32720062229619906,
+    "note": "Kiểm tra chỉ có thể BÁC BỎ (không chứng minh) exchangeability. Chia ngẫu nhiên trong cùng dataset làm giả định đúng theo thiết kế; không áp dụng cho quần thể khác."
+   },
+   "limitations": [
+    "Đảm bảo marginal coverage chỉ ở mức trung bình trên dữ liệu exchangeable; không đảm bảo theo từng lớp/nhóm con.",
+    "Không áp dụng cho bệnh nhân từ quần thể khác (dịch chuyển phân phối).",
+    "Mô hình đóng băng được huấn luyện trên 60% dữ liệu; khác với mô hình triển khai (100% dữ liệu).",
+    "Tập rỗng {} là kết quả riêng biệt, không phải 'âm tính'."
+   ]
+  },
+  {
+   "dataset_id": "hypertension_nhanes",
+   "track": "full",
+   "tag": "hypertension_nhanes",
+   "experiment_id": "split_conformal_v2",
+   "source_artifact": "reports/experiments/split_conformal/hypertension_nhanes_split_conformal.json",
+   "source_sha256": "e4fbd44f393aeb9ce3db006bdeea6c46c83df8164be84d2db0777dac64ac30bc",
+   "timestamp_utc": "2026-11-28T15:00:20Z",
+   "method": "Split conformal (nonconformity = 1 - p_hat(y)), finite-sample quantile",
+   "algorithm": "LogisticRegression",
+   "split_seed": 20260101,
+   "split_strategy": "stratified 2505/836/836 train/calibration/test",
+   "alpha": 0.1,
+   "target_coverage": 0.9,
+   "q_hat": 0.6937303485459528,
+   "calibration_coverage": 0.9019138755980861,
+   "independent_test_coverage": 0.888755980861244,
+   "independent_test_coverage_ci95": [
+    0.8654583603374392,
+    0.9092680759117041
+   ],
+   "n_test": 836,
+   "mean_set_size": 1.5466507177033493,
+   "frac_singleton": 0.4533492822966507,
+   "frac_uncertain": 0.5466507177033493,
+   "frac_empty": 0.0,
+   "coverage_class_positive": 0.9259259259259259,
+   "coverage_class_negative": 0.8682745825602969,
+   "mondrian": {
+    "algorithm": "Class-conditional (Mondrian) Split Conformal: separate finite-sample q_hat_c per class c in {0,1}",
+    "q_hat_class_0": 0.7085527506001466,
+    "q_hat_class_1": 0.6798080621637045,
+    "calibration_eval": {
+     "n": 836,
+     "coverage": 0.90311004784689,
+     "mean_set_size": 1.5322966507177034,
+     "frac_singleton": 0.4677033492822967,
+     "frac_uncertain": 0.5322966507177034,
+     "frac_empty": 0.0,
+     "coverage_class_positive": 0.9057239057239057,
+     "n_class_positive": 297,
+     "coverage_class_negative": 0.9016697588126159,
+     "n_class_negative": 539,
+     "coverage_clopper_pearson_95": [
+      0.8810150490878987,
+      0.9223103864386772
+     ]
+    },
+    "independent_test": {
+     "n": 836,
+     "coverage": 0.8899521531100478,
+     "mean_set_size": 1.5538277511961722,
+     "frac_singleton": 0.4461722488038278,
+     "frac_uncertain": 0.5538277511961722,
+     "frac_empty": 0.0,
+     "coverage_class_positive": 0.9023569023569024,
+     "n_class_positive": 297,
+     "coverage_class_negative": 0.8831168831168831,
+     "n_class_negative": 539,
+     "coverage_clopper_pearson_95": [
+      0.8667502392919136,
+      0.9103595119774035
+     ]
+    }
+   },
+   "repeated_splits": {
+    "n_splits": 20,
+    "algorithm_fixed": "LogisticRegression",
+    "coverage_mean": 0.8993421052631578,
+    "coverage_sd": 0.019839214673680973,
+    "coverage_min": 0.8672248803827751,
+    "coverage_max": 0.937799043062201,
+    "mean_set_size_mean": 1.5653708133971291,
+    "frac_empty_mean": 0.0,
+    "frac_uncertain_mean": 0.5653708133971291,
+    "coverage_class_positive_mean": 0.9235690235690235,
+    "coverage_class_negative_mean": 0.8859925788497216,
+    "note": "Thuật toán lấy từ split chính (chọn trên train của split đó) rồi giữ cố định cho các split lặp; tập test của split lặp có thể trùng với train của split chính ⇒ chỉ dùng để xem độ biến thiên coverage."
+   },
+   "exchangeability_checks": {
+    "calibration_vs_test_domain_classifier_auc": 0.42502461024243954,
+    "ks_statistic_scores": 0.03588516746411483,
+    "ks_p_value": 0.6550000133979794,
+    "note": "Kiểm tra chỉ có thể BÁC BỎ (không chứng minh) exchangeability. Chia ngẫu nhiên trong cùng dataset làm giả định đúng theo thiết kế; không áp dụng cho quần thể khác."
+   },
+   "limitations": [
+    "Đảm bảo marginal coverage chỉ ở mức trung bình trên dữ liệu exchangeable; không đảm bảo theo từng lớp/nhóm con.",
+    "Không áp dụng cho bệnh nhân từ quần thể khác (dịch chuyển phân phối).",
+    "Mô hình đóng băng được huấn luyện trên 60% dữ liệu; khác với mô hình triển khai (100% dữ liệu).",
+    "Tập rỗng {} là kết quả riêng biệt, không phải 'âm tính'."
+   ]
+  },
+  {
+   "dataset_id": "hypertension",
+   "track": "full",
+   "tag": "hypertension",
+   "experiment_id": "split_conformal_v2",
+   "source_artifact": "reports/experiments/split_conformal/hypertension_split_conformal.json",
+   "source_sha256": "7ad43305d552a17e0f0470ef21f49f4895200f82b6fe1080db4a51c76e3035fc",
+   "timestamp_utc": "2026-11-28T15:21:42Z",
+   "method": "Split conformal (nonconformity = 1 - p_hat(y)), finite-sample quantile",
+   "algorithm": "LightGBM",
+   "split_seed": 20260101,
+   "split_strategy": "stratified 104988/34997/34997 train/calibration/test",
+   "alpha": 0.1,
+   "target_coverage": 0.9,
+   "q_hat": 0.5471584735685369,
+   "calibration_coverage": 0.9000485755921936,
+   "independent_test_coverage": 0.8996771151813012,
+   "independent_test_coverage_ci95": [
+    0.8964820092447873,
+    0.9028057187524249
+   ],
+   "n_test": 34997,
+   "mean_set_size": 1.7417207189187645,
+   "frac_singleton": 0.25827928108123555,
+   "frac_uncertain": 0.7417207189187645,
+   "frac_empty": 0.0,
+   "coverage_class_positive": 0.9348093969869221,
+   "coverage_class_negative": 0.8098577235772357,
+   "mondrian": {
+    "algorithm": "Class-conditional (Mondrian) Split Conformal: separate finite-sample q_hat_c per class c in {0,1}",
+    "q_hat_class_0": 0.5720064571461332,
+    "q_hat_class_1": 0.5373615375496577,
+    "calibration_eval": {
+     "n": 34997,
+     "coverage": 0.9000771494699545,
+     "mean_set_size": 1.7999257079178215,
+     "frac_singleton": 0.20007429208217847,
+     "frac_uncertain": 0.7999257079178216,
+     "frac_empty": 0.0,
+     "coverage_class_positive": 0.9000675756250746,
+     "n_class_positive": 25157,
+     "coverage_class_negative": 0.9001016260162602,
+     "n_class_negative": 9840,
+     "coverage_clopper_pearson_95": [
+      0.8968875927129875,
+      0.903200136594961
+     ]
+    },
+    "independent_test": {
+     "n": 34997,
+     "coverage": 0.9032202760236592,
+     "mean_set_size": 1.80138297568363,
+     "frac_singleton": 0.19861702431636996,
+     "frac_uncertain": 0.80138297568363,
+     "frac_empty": 0.0,
+     "coverage_class_positive": 0.9044003657033828,
+     "n_class_positive": 25157,
+     "coverage_class_negative": 0.9002032520325203,
+     "n_class_negative": 9840,
+     "coverage_clopper_pearson_95": [
+      0.9000748672235094,
+      0.9062985864591406
+     ]
+    }
+   },
+   "repeated_splits": {
+    "n_splits": 20,
+    "algorithm_fixed": "LightGBM",
+    "coverage_mean": 0.9002443066548563,
+    "coverage_sd": 0.0019235139701134147,
+    "coverage_min": 0.896905449038489,
+    "coverage_max": 0.9037917535788782,
+    "mean_set_size_mean": 1.746606852015887,
+    "frac_empty_mean": 0.0,
+    "frac_uncertain_mean": 0.7466068520158871,
+    "coverage_class_positive_mean": 0.9346007075565449,
+    "coverage_class_negative_mean": 0.8124085365853659,
+    "note": "Thuật toán lấy từ split chính (chọn trên train của split đó) rồi giữ cố định cho các split lặp; tập test của split lặp có thể trùng với train của split chính ⇒ chỉ dùng để xem độ biến thiên coverage."
+   },
+   "exchangeability_checks": {
+    "calibration_vs_test_domain_classifier_auc": 0.4965401771170065,
+    "ks_statistic_scores": 0.005514758407863529,
+    "ks_p_value": 0.659625294995999,
+    "note": "Kiểm tra chỉ có thể BÁC BỎ (không chứng minh) exchangeability. Chia ngẫu nhiên trong cùng dataset làm giả định đúng theo thiết kế; không áp dụng cho quần thể khác."
+   },
+   "limitations": [
+    "Đảm bảo marginal coverage chỉ ở mức trung bình trên dữ liệu exchangeable; không đảm bảo theo từng lớp/nhóm con.",
+    "Không áp dụng cho bệnh nhân từ quần thể khác (dịch chuyển phân phối).",
+    "Mô hình đóng băng được huấn luyện trên 60% dữ liệu; khác với mô hình triển khai (100% dữ liệu).",
+    "Tập rỗng {} là kết quả riêng biệt, không phải 'âm tính'."
+   ]
+  }
+ ],
+ "exploratory": [
+  {
+   "dataset_id": "cardio",
+   "experiment_id": "legacy_oof_conformal_style",
+   "source_artifact": "reports/advanced_evaluation.json",
+   "source_sha256": "e1a45eafe7804c86cdb64e5c1a2e3d289c849c7894d68785530f687e6c7da05d",
+   "q_hat": 0.7228973991362988,
+   "empirical_coverage_same_data": 0.9000276568800128,
+   "pct_uncertain": 0.4268184398608422,
+   "pct_empty": 0.0,
+   "evidence_level": "EXPLORATORY: q_hat và coverage tính trên cùng dữ liệu"
+  },
+  {
+   "dataset_id": "diabetes",
+   "experiment_id": "legacy_oof_conformal_style",
+   "source_artifact": "reports/advanced_evaluation.json",
+   "source_sha256": "e1a45eafe7804c86cdb64e5c1a2e3d289c849c7894d68785530f687e6c7da05d",
+   "q_hat": 0.4732606041758499,
+   "empirical_coverage_same_data": 0.9000291278295606,
+   "pct_uncertain": 0.0,
+   "pct_empty": 0.016800515978695075,
+   "evidence_level": "EXPLORATORY: q_hat và coverage tính trên cùng dữ liệu"
+  },
+  {
+   "dataset_id": "hypertension",
+   "experiment_id": "legacy_oof_conformal_style",
+   "source_artifact": "reports/advanced_evaluation.json",
+   "source_sha256": "e1a45eafe7804c86cdb64e5c1a2e3d289c849c7894d68785530f687e6c7da05d",
+   "q_hat": 0.5281733604289137,
+   "empirical_coverage_same_data": 0.9000125727217657,
+   "pct_uncertain": 0.7632213599113051,
+   "pct_empty": 0.0,
+   "evidence_level": "EXPLORATORY: q_hat và coverage tính trên cùng dữ liệu"
+  },
+  {
+   "dataset_id": "hypertension_nhanes",
+   "experiment_id": "legacy_oof_conformal_style",
+   "source_artifact": "reports/advanced_evaluation.json",
+   "source_sha256": "e1a45eafe7804c86cdb64e5c1a2e3d289c849c7894d68785530f687e6c7da05d",
+   "q_hat": 0.6941408405345879,
+   "empirical_coverage_same_data": 0.9006463969355997,
+   "pct_uncertain": 0.5661958343308595,
+   "pct_empty": 0.0,
+   "evidence_level": "EXPLORATORY: q_hat và coverage tính trên cùng dữ liệu"
+  }
+ ],
+ "rejected_interpretations": [
+  {
+   "claim": "Coverage ≈ 90% đo trên cùng OOF chứng minh đảm bảo độ phủ cho bệnh nhân mới",
+   "reason": "Không độc lập; q_hat từ chính các score đó"
+  }
+ ]
+}

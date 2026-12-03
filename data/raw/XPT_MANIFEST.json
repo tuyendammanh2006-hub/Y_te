@@ -1,0 +1,58 @@
+[
+ {
+  "component": "DEMO",
+  "cycle": "2009-2010",
+  "file": "DEMO_F.xpt",
+  "bytes": 3631600,
+  "sha256": "78c4d4a6e5eafa9da3bbb24a90d140fef5d8c0cda932a7ff8ee609288d4fae07"
+ },
+ {
+  "component": "BMX",
+  "cycle": "2009-2010",
+  "file": "BMX_F.xpt",
+  "bytes": 1890560,
+  "sha256": "1fa42e07764037674c3f56e1e76f990e10c32245897597de3d731c57b91d869a"
+ },
+ {
+  "component": "BPX",
+  "cycle": "2009-2010",
+  "file": "BPX_F.xpt",
+  "bytes": 2219280,
+  "sha256": "d09af545c732e5fb72c437e870823ec5d9efaed1ef3522210dcc1d8f47b9be57"
+ },
+ {
+  "component": "BPQ",
+  "cycle": "2009-2010",
+  "file": "BPQ_F.xpt",
+  "bytes": 1161040,
+  "sha256": "e592c987f07002eb309a63dc7ebf6a7eaa83d740a4fd6ae69af15da40c65a21a"
+ },
+ {
+  "component": "DEMO",
+  "cycle": "2011-2012",
+  "file": "DEMO_G.xpt",
+  "bytes": 3753760,
+  "sha256": "eaf0525d1952626885af3e935415a1f66ad62c18698080e7354789c125af252d"
+ },
+ {
+  "component": "BMX",
+  "cycle": "2011-2012",
+  "file": "BMX_G.xpt",
+  "bytes": 1946720,
+  "sha256": "4814bfc3047ed400b9d43d285f8c3ea7c940ac6489404a9b699579715d158ec3"
+ },
+ {
+  "component": "BPX",
+  "cycle": "2011-2012",
+  "file": "BPX_G.xpt",
+  "bytes": 2021600,
+  "sha256": "1dd66110f41465d601cd54f1e3c6010baafb9375f09fbcaa3aef2536876146fd"
+ },
+ {
+  "component": "BPQ",
+  "cycle": "2011-2012",
+  "file": "BPQ_G.xpt",
+  "bytes": 743920,
+  "sha256": "39c5a0ee1d76e6f3df867c0057986a21f4a028038002c43214c5af8bdec83cae"
+ }
+]

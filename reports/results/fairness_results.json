@@ -1,0 +1,505 @@
+{
+ "generated_at_utc": "2026-12-03T15:41:35Z",
+ "datasets": {
+  "cardio": {
+   "source_artifact": "reports/experiments/fairness_extended/cardio_fairness_extended.json",
+   "source_sha256": "6b1ede33a27f3ca46a1b133622b9cfd0ea5ad5cc3a19071de8c3c28dc6a2ba75",
+   "data": {
+    "disease": "cardio",
+    "threshold": 0.5,
+    "source": "nested_cv_outer_oof",
+    "n": 68699,
+    "timestamp_utc": "2026-11-20T11:56:09Z",
+    "sex": {
+     "groups": {
+      "Nam": {
+       "n": 23965,
+       "prevalence": 0.49989568120175254,
+       "tpr": 0.6939899833055092,
+       "fpr": 0.22836879432624113,
+       "ppv": 0.7523301058727717,
+       "selection_rate": 0.4611308157730023
+      },
+      "Nữ": {
+       "n": 44734,
+       "prevalence": 0.49233245406178744,
+       "tpr": 0.7001452960406829,
+       "fpr": 0.22848965213562308,
+       "ppv": 0.7482167984860983,
+       "selection_rate": 0.4607010327714937
+      }
+     },
+     "gaps": {
+      "demographic_parity_diff": 0.00042978300150858795,
+      "equal_opportunity_diff": 0.006155312735173668,
+      "fpr_diff": 0.00012085780938195234,
+      "ppv_diff": 0.0041133073866733705,
+      "equalized_odds_gap": 0.006155312735173668
+     },
+     "gaps_bootstrap_ci95_conditional_on_oof": {
+      "demographic_parity_diff": [
+       0.00022635278655905316,
+       0.008605812538779116
+      ],
+      "equal_opportunity_diff": [
+       0.00029184357126179624,
+       0.016163075187981654
+      ],
+      "fpr_diff": [
+       0.00013223473554268355,
+       0.009767228721554336
+      ],
+      "ppv_diff": [
+       0.00010358180946901663,
+       0.013052301496421111
+      ],
+      "equalized_odds_gap": [
+       0.0015650917696747079,
+       0.016163075187981654
+      ]
+     },
+     "note": "Gap = max−min giữa các nhóm (≥0) nên CI bootstrap bị lệch dương; chỉ mang tính mô tả."
+    },
+    "age_group": {
+     "groups": {
+      "40-60": {
+       "n": 54181,
+       "prevalence": 0.4620069766154187,
+       "tpr": 0.6379833812719718,
+       "fpr": 0.1745857490823013,
+       "ppv": 0.7583456004558621,
+       "selection_rate": 0.3886786881009948
+      },
+      ">60": {
+       "n": 12836,
+       "prevalence": 0.6672639451542537,
+       "tpr": 0.8805604203152364,
+       "fpr": 0.6501990166237415,
+       "ppv": 0.7308847756565559,
+       "selection_rate": 0.8039108756622001
+      },
+      "<40": {
+       "n": 1682,
+       "prevalence": 0.24197384066587396,
+       "tpr": 0.5454545454545454,
+       "fpr": 0.047058823529411764,
+       "ppv": 0.7872340425531915,
+       "selection_rate": 0.16765755053507728
+      }
+     },
+     "gaps": {
+      "demographic_parity_diff": 0.6362533251271228,
+      "equal_opportunity_diff": 0.335105874860691,
+      "fpr_diff": 0.6031401930943296,
+      "ppv_diff": 0.056349266896635664,
+      "equalized_odds_gap": 0.6031401930943296
+     },
+     "gaps_bootstrap_ci95_conditional_on_oof": {
+      "demographic_parity_diff": [
+       0.6179580231764927,
+       0.6571211170722652
+      ],
+      "equal_opportunity_diff": [
+       0.29092066472995104,
+       0.391089160699128
+      ],
+      "fpr_diff": [
+       0.5845704924748064,
+       0.6219490807528211
+      ],
+      "ppv_diff": [
+       0.022798543309102755,
+       0.09753506771410135
+      ],
+      "equalized_odds_gap": [
+       0.5845704924748064,
+       0.6219490807528211
+      ]
+     },
+     "note": "Gap = max−min giữa các nhóm (≥0) nên CI bootstrap bị lệch dương; chỉ mang tính mô tả."
+    },
+    "interpretation_limits": [
+     "Không có ngưỡng chênh lệch chung phù hợp cho mọi ứng dụng y tế; ngưỡng 0.10 chỉ là quy ước tham khảo.",
+     "Các tiêu chí (parity, equal opportunity, predictive parity) không thể đồng thời thoả mãn khi tỷ lệ nền khác nhau.",
+     "Không điều chỉnh ngưỡng để cải thiện chỉ số; nhóm nhỏ có CI rộng.",
+     "Chênh lệch tỷ lệ bệnh nền giữa nhóm (prevalence) có thể khiến parity không phản ánh bất công của mô hình."
+    ]
+   }
+  },
+  "diabetes": {
+   "source_artifact": "reports/experiments/fairness_extended/diabetes_fairness_extended.json",
+   "source_sha256": "92ac1facf24ce428421064a255f727ed8649931d7b6c2b3600c39929587903ac",
+   "data": {
+    "disease": "diabetes",
+    "threshold": 0.5,
+    "source": "nested_cv_outer_oof",
+    "n": 96128,
+    "timestamp_utc": "2026-11-20T11:56:10Z",
+    "sex": {
+     "groups": {
+      "Nữ": {
+       "n": 56161,
+       "prevalence": 0.07918306297964779,
+       "tpr": 0.8985833145941083,
+       "fpr": 0.08011370228564799,
+       "ppv": 0.4909694065610026,
+       "selection_rate": 0.14492263314399673
+      },
+      "Nam": {
+       "n": 39967,
+       "prevalence": 0.10095829058973653,
+       "tpr": 0.9301115241635688,
+       "fpr": 0.10940109094957141,
+       "ppv": 0.4884174908901614,
+       "selection_rate": 0.1922586133560187
+      }
+     },
+     "gaps": {
+      "demographic_parity_diff": 0.04733598021202198,
+      "equal_opportunity_diff": 0.03152820956946045,
+      "fpr_diff": 0.029287388663923428,
+      "ppv_diff": 0.002551915670841176,
+      "equalized_odds_gap": 0.03152820956946045
+     },
+     "gaps_bootstrap_ci95_conditional_on_oof": {
+      "demographic_parity_diff": [
+       0.042454276494156194,
+       0.05187096906273328
+      ],
+      "equal_opportunity_diff": [
+       0.019474289097953436,
+       0.04280407362102031
+      ],
+      "fpr_diff": [
+       0.026099583599716723,
+       0.03308739655194507
+      ],
+      "ppv_diff": [
+       0.00019617590637228122,
+       0.01741187901185898
+      ],
+      "equalized_odds_gap": [
+       0.027073382277436712,
+       0.04280407362102031
+      ]
+     },
+     "note": "Gap = max−min giữa các nhóm (≥0) nên CI bootstrap bị lệch dương; chỉ mang tính mô tả."
+    },
+    "age_group": {
+     "groups": {
+      ">60": {
+       "n": 23975,
+       "prevalence": 0.2051303441084463,
+       "tpr": 0.9646197641317609,
+       "fpr": 0.27066169911318677,
+       "ppv": 0.47909513229650574,
+       "selection_rate": 0.41301355578727844
+      },
+      "40-60": {
+       "n": 28470,
+       "prevalence": 0.10028099754127151,
+       "tpr": 0.8770577933450088,
+       "fpr": 0.10501659184071833,
+       "ppv": 0.4820947246823258,
+       "selection_rate": 0.1824376536705304
+      },
+      "<40": {
+       "n": 43683,
+       "prevalence": 0.016230570244717624,
+       "tpr": 0.7066290550070522,
+       "fpr": 0.0052589938102108255,
+       "ppv": 0.6891334250343879,
+       "selection_rate": 0.01664262985600806
+      }
+     },
+     "gaps": {
+      "demographic_parity_diff": 0.3963709259312704,
+      "equal_opportunity_diff": 0.2579907091247087,
+      "fpr_diff": 0.26540270530297594,
+      "ppv_diff": 0.21003829273788216,
+      "equalized_odds_gap": 0.26540270530297594
+     },
+     "gaps_bootstrap_ci95_conditional_on_oof": {
+      "demographic_parity_diff": [
+       0.39002525226954443,
+       0.4024267590537639
+      ],
+      "equal_opportunity_diff": [
+       0.22521078022089527,
+       0.2920319200474182
+      ],
+      "fpr_diff": [
+       0.2588325082546359,
+       0.2713028721991094
+      ],
+      "ppv_diff": [
+       0.17438122750332563,
+       0.24966880046418838
+      ],
+      "equalized_odds_gap": [
+       0.2598229375847821,
+       0.2920319200474182
+      ]
+     },
+     "note": "Gap = max−min giữa các nhóm (≥0) nên CI bootstrap bị lệch dương; chỉ mang tính mô tả."
+    },
+    "interpretation_limits": [
+     "Không có ngưỡng chênh lệch chung phù hợp cho mọi ứng dụng y tế; ngưỡng 0.10 chỉ là quy ước tham khảo.",
+     "Các tiêu chí (parity, equal opportunity, predictive parity) không thể đồng thời thoả mãn khi tỷ lệ nền khác nhau.",
+     "Không điều chỉnh ngưỡng để cải thiện chỉ số; nhóm nhỏ có CI rộng.",
+     "Chênh lệch tỷ lệ bệnh nền giữa nhóm (prevalence) có thể khiến parity không phản ánh bất công của mô hình."
+    ]
+   }
+  },
+  "hypertension": {
+   "source_artifact": "reports/experiments/fairness_extended/hypertension_fairness_extended.json",
+   "source_sha256": "70f6d409d58fbe3bc8ce654c6b49547bcf65b3aacfc71d12c7392d53b5baee0a",
+   "data": {
+    "disease": "hypertension",
+    "threshold": 0.5,
+    "source": "nested_cv_outer_oof",
+    "n": 174982,
+    "timestamp_utc": "2026-11-20T11:56:07Z",
+    "sex": {
+     "groups": {
+      "Nữ": {
+       "n": 87675,
+       "prevalence": 0.7202623324779014,
+       "tpr": 0.6416570333655323,
+       "fpr": 0.6450297643317295,
+       "ppv": 0.7192048278310259,
+       "selection_rate": 0.6426005132591959
+      },
+      "Nam": {
+       "n": 87307,
+       "prevalence": 0.7173766135590502,
+       "tpr": 0.6008110869842892,
+       "fpr": 0.5964336372847011,
+       "ppv": 0.7188568590368121,
+       "selection_rate": 0.5995739173262167
+      }
+     },
+     "gaps": {
+      "demographic_parity_diff": 0.043026595932979195,
+      "equal_opportunity_diff": 0.04084594638124306,
+      "fpr_diff": 0.048596127047028426,
+      "ppv_diff": 0.00034796879421383764,
+      "equalized_odds_gap": 0.048596127047028426
+     },
+     "gaps_bootstrap_ci95_conditional_on_oof": {
+      "demographic_parity_diff": [
+       0.03827091826566956,
+       0.047579169966257946
+      ],
+      "equal_opportunity_diff": [
+       0.03586543584719992,
+       0.046049886564495296
+      ],
+      "fpr_diff": [
+       0.03990328923808397,
+       0.05717208995063961
+      ],
+      "ppv_diff": [
+       0.00014019781422960342,
+       0.00605290772243473
+      ],
+      "equalized_odds_gap": [
+       0.04168123878350742,
+       0.05717208995063961
+      ]
+     },
+     "note": "Gap = max−min giữa các nhóm (≥0) nên CI bootstrap bị lệch dương; chỉ mang tính mô tả."
+    },
+    "age_group": {
+     "groups": {
+      "40-60": {
+       "n": 48642,
+       "prevalence": 0.7148965914230501,
+       "tpr": 0.5820440559038362,
+       "fpr": 0.5879002019036631,
+       "ppv": 0.7128517592364315,
+       "selection_rate": 0.5837136630895111
+      },
+      "<40": {
+       "n": 53512,
+       "prevalence": 0.7215390940349828,
+       "tpr": 0.6603040584289451,
+       "fpr": 0.6609623515200322,
+       "ppv": 0.7213388411045722,
+       "selection_rate": 0.6604873673194798
+      },
+      ">60": {
+       "n": 72828,
+       "prevalence": 0.7194485637392212,
+       "tpr": 0.6186540957324986,
+       "fpr": 0.6134984338292874,
+       "ppv": 0.7211345939933259,
+       "selection_rate": 0.6172076673806778
+      }
+     },
+     "gaps": {
+      "demographic_parity_diff": 0.07677370422996865,
+      "equal_opportunity_diff": 0.0782600025251089,
+      "fpr_diff": 0.07306214961636914,
+      "ppv_diff": 0.008487081868140733,
+      "equalized_odds_gap": 0.0782600025251089
+     },
+     "gaps_bootstrap_ci95_conditional_on_oof": {
+      "demographic_parity_diff": [
+       0.07060218622708284,
+       0.08252406255760232
+      ],
+      "equal_opportunity_diff": [
+       0.0706757870399637,
+       0.08443634134033648
+      ],
+      "fpr_diff": [
+       0.0613823819773265,
+       0.0848881944185595
+      ],
+      "ppv_diff": [
+       0.003823793883057794,
+       0.015726649688331974
+      ],
+      "equalized_odds_gap": [
+       0.07225980966627384,
+       0.0851435944342134
+      ]
+     },
+     "note": "Gap = max−min giữa các nhóm (≥0) nên CI bootstrap bị lệch dương; chỉ mang tính mô tả."
+    },
+    "interpretation_limits": [
+     "Không có ngưỡng chênh lệch chung phù hợp cho mọi ứng dụng y tế; ngưỡng 0.10 chỉ là quy ước tham khảo.",
+     "Các tiêu chí (parity, equal opportunity, predictive parity) không thể đồng thời thoả mãn khi tỷ lệ nền khác nhau.",
+     "Không điều chỉnh ngưỡng để cải thiện chỉ số; nhóm nhỏ có CI rộng.",
+     "Chênh lệch tỷ lệ bệnh nền giữa nhóm (prevalence) có thể khiến parity không phản ánh bất công của mô hình."
+    ]
+   }
+  },
+  "hypertension_nhanes": {
+   "source_artifact": "reports/experiments/fairness_extended/hypertension_nhanes_fairness_extended.json",
+   "source_sha256": "2a8d407dc9a1e54534af8a4c6aa5bd7aa1f9074d0fb177a036b4315b62419da2",
+   "data": {
+    "disease": "hypertension_nhanes",
+    "threshold": 0.5,
+    "source": "nested_cv_outer_oof",
+    "n": 4177,
+    "timestamp_utc": "2026-11-20T11:56:11Z",
+    "sex": {
+     "groups": {
+      "Nam": {
+       "n": 2049,
+       "prevalence": 0.404099560761347,
+       "tpr": 0.7294685990338164,
+       "fpr": 0.4520884520884521,
+       "ppv": 0.5224913494809689,
+       "selection_rate": 0.5641776476329917
+      },
+      "Nữ": {
+       "n": 2128,
+       "prevalence": 0.3082706766917293,
+       "tpr": 0.6310975609756098,
+       "fpr": 0.250679347826087,
+       "ppv": 0.5287356321839081,
+       "selection_rate": 0.36795112781954886
+      }
+     },
+     "gaps": {
+      "demographic_parity_diff": 0.19622651981344286,
+      "equal_opportunity_diff": 0.09837103805820668,
+      "fpr_diff": 0.20140910426236514,
+      "ppv_diff": 0.006244282702939197,
+      "equalized_odds_gap": 0.20140910426236514
+     },
+     "gaps_bootstrap_ci95_conditional_on_oof": {
+      "demographic_parity_diff": [
+       0.1679569302098584,
+       0.2317350786831647
+      ],
+      "equal_opportunity_diff": [
+       0.04215184443644564,
+       0.14517309749794421
+      ],
+      "fpr_diff": [
+       0.16328939026855604,
+       0.2363270338490264
+      ],
+      "ppv_diff": [
+       0.0007052696188852986,
+       0.05187616465562679
+      ],
+      "equalized_odds_gap": [
+       0.16328939026855604,
+       0.2363270338490264
+      ]
+     },
+     "note": "Gap = max−min giữa các nhóm (≥0) nên CI bootstrap bị lệch dương; chỉ mang tính mô tả."
+    },
+    "age_group": {
+     "groups": {
+      "<40": {
+       "n": 1591,
+       "prevalence": 0.19798868636077938,
+       "tpr": 0.19682539682539682,
+       "fpr": 0.04780564263322884,
+       "ppv": 0.5040650406504065,
+       "selection_rate": 0.07730986800754243
+      },
+      "40-60": {
+       "n": 1467,
+       "prevalence": 0.38513974096796183,
+       "tpr": 0.6814159292035398,
+       "fpr": 0.42572062084257206,
+       "ppv": 0.5006501950585176,
+       "selection_rate": 0.5241990456714383
+      },
+      ">60": {
+       "n": 1119,
+       "prevalence": 0.5397676496872207,
+       "tpr": 0.945364238410596,
+       "fpr": 0.9242718446601942,
+       "ppv": 0.545367717287488,
+       "selection_rate": 0.935656836461126
+      }
+     },
+     "gaps": {
+      "demographic_parity_diff": 0.8583469684535835,
+      "equal_opportunity_diff": 0.7485388415851992,
+      "fpr_diff": 0.8764662020269653,
+      "ppv_diff": 0.04471752222897041,
+      "equalized_odds_gap": 0.8764662020269653
+     },
+     "gaps_bootstrap_ci95_conditional_on_oof": {
+      "demographic_parity_diff": [
+       0.8414665210755989,
+       0.8793131353811571
+      ],
+      "equal_opportunity_diff": [
+       0.7019368279590044,
+       0.7987145365170288
+      ],
+      "fpr_diff": [
+       0.8500423365927929,
+       0.9065996620473508
+      ],
+      "ppv_diff": [
+       0.017612004219883855,
+       0.13645401628470802
+      ],
+      "equalized_odds_gap": [
+       0.8500423365927929,
+       0.9065996620473508
+      ]
+     },
+     "note": "Gap = max−min giữa các nhóm (≥0) nên CI bootstrap bị lệch dương; chỉ mang tính mô tả."
+    },
+    "interpretation_limits": [
+     "Không có ngưỡng chênh lệch chung phù hợp cho mọi ứng dụng y tế; ngưỡng 0.10 chỉ là quy ước tham khảo.",
+     "Các tiêu chí (parity, equal opportunity, predictive parity) không thể đồng thời thoả mãn khi tỷ lệ nền khác nhau.",
+     "Không điều chỉnh ngưỡng để cải thiện chỉ số; nhóm nhỏ có CI rộng.",
+     "Chênh lệch tỷ lệ bệnh nền giữa nhóm (prevalence) có thể khiến parity không phản ánh bất công của mô hình."
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,167 @@
+{
+  "model_diagnostics": [
+    {
+      "disease": "hypertension",
+      "track": "full",
+      "label_vi": "Tăng huyết áp",
+      "model": "LGBMClassifier",
+      "source": "nested_cv_outer_oof",
+      "auc_train": 0.7814,
+      "auc_test": 0.499,
+      "gap_train_minus_test": 0.2824,
+      "overfit_flag": true,
+      "underfit_flag": false,
+      "verdict": "⚠️ Có dấu hiệu Overfitting (chênh lệch AUC in-sample − Nested Outer OOF > 0.05)",
+      "leakage": {
+        "n_total_rows": 174982,
+        "approx_cross_duplicate_rows": 0,
+        "approx_cross_duplicate_pct": 0.0,
+        "status": "✅ Pass",
+        "note": "Trùng lặp TỔ HỢP ĐẶC TRƯNG trong toàn bộ dữ liệu (khái niệm 'chồng chéo train/test' không còn áp dụng dưới phương pháp 5-Fold CV — rò rỉ tiền xử lý được chặn bằng thiết kế nhờ fit lại preprocessor trong từng fold). Tỉ lệ cao có thể do thu thập trùng bệnh nhân, KHÔNG hẳn là rò rỉ dữ liệu cổ điển nếu số đặc trưng ít/rời rạc và cỡ mẫu lớn."
+      }
+    },
+    {
+      "disease": "cardio",
+      "track": "full",
+      "label_vi": "Bệnh tim mạch",
+      "model": "CatBoostClassifier",
+      "source": "nested_cv_outer_oof",
+      "auc_train": 0.8164,
+      "auc_test": 0.8014,
+      "gap_train_minus_test": 0.0149,
+      "overfit_flag": false,
+      "underfit_flag": false,
+      "verdict": "✅ Không có dấu hiệu overfitting/underfitting đáng kể",
+      "leakage": {
+        "n_total_rows": 68699,
+        "approx_cross_duplicate_rows": 1024,
+        "approx_cross_duplicate_pct": 1.49,
+        "status": "ℹ️ Cần lưu ý",
+        "note": "Trùng lặp TỔ HỢP ĐẶC TRƯNG trong toàn bộ dữ liệu (khái niệm 'chồng chéo train/test' không còn áp dụng dưới phương pháp 5-Fold CV — rò rỉ tiền xử lý được chặn bằng thiết kế nhờ fit lại preprocessor trong từng fold). Tỉ lệ cao có thể do thu thập trùng bệnh nhân, KHÔNG hẳn là rò rỉ dữ liệu cổ điển nếu số đặc trưng ít/rời rạc và cỡ mẫu lớn."
+      }
+    },
+    {
+      "disease": "cardio",
+      "track": "screening",
+      "label_vi": "Bệnh tim mạch",
+      "model": "CatBoostClassifier",
+      "source": "nested_cv_outer_oof",
+      "auc_train": 0.8046,
+      "auc_test": 0.7905,
+      "gap_train_minus_test": 0.0141,
+      "overfit_flag": false,
+      "underfit_flag": false,
+      "verdict": "✅ Không có dấu hiệu overfitting/underfitting đáng kể",
+      "leakage": {
+        "n_total_rows": 68699,
+        "approx_cross_duplicate_rows": 1462,
+        "approx_cross_duplicate_pct": 2.13,
+        "status": "ℹ️ Cần lưu ý",
+        "note": "Trùng lặp TỔ HỢP ĐẶC TRƯNG trong toàn bộ dữ liệu (khái niệm 'chồng chéo train/test' không còn áp dụng dưới phương pháp 5-Fold CV — rò rỉ tiền xử lý được chặn bằng thiết kế nhờ fit lại preprocessor trong từng fold). Tỉ lệ cao có thể do thu thập trùng bệnh nhân, KHÔNG hẳn là rò rỉ dữ liệu cổ điển nếu số đặc trưng ít/rời rạc và cỡ mẫu lớn."
+      }
+    },
+    {
+      "disease": "diabetes",
+      "track": "full",
+      "label_vi": "Đái tháo đường",
+      "model": "CatBoostClassifier",
+      "source": "nested_cv_outer_oof",
+      "auc_train": 0.9849,
+      "auc_test": 0.9787,
+      "gap_train_minus_test": 0.0062,
+      "overfit_flag": false,
+      "underfit_flag": false,
+      "verdict": "✅ Không có dấu hiệu overfitting/underfitting đáng kể",
+      "leakage": {
+        "n_total_rows": 96128,
+        "approx_cross_duplicate_rows": 102,
+        "approx_cross_duplicate_pct": 0.11,
+        "status": "✅ Pass",
+        "note": "Trùng lặp TỔ HỢP ĐẶC TRƯNG trong toàn bộ dữ liệu (khái niệm 'chồng chéo train/test' không còn áp dụng dưới phương pháp 5-Fold CV — rò rỉ tiền xử lý được chặn bằng thiết kế nhờ fit lại preprocessor trong từng fold). Tỉ lệ cao có thể do thu thập trùng bệnh nhân, KHÔNG hẳn là rò rỉ dữ liệu cổ điển nếu số đặc trưng ít/rời rạc và cỡ mẫu lớn."
+      }
+    },
+    {
+      "disease": "diabetes",
+      "track": "screening",
+      "label_vi": "Đái tháo đường",
+      "model": "CatBoostClassifier",
+      "source": "nested_cv_outer_oof",
+      "auc_train": 0.8483,
+      "auc_test": 0.8299,
+      "gap_train_minus_test": 0.0184,
+      "overfit_flag": false,
+      "underfit_flag": false,
+      "verdict": "✅ Không có dấu hiệu overfitting/underfitting đáng kể",
+      "leakage": {
+        "n_total_rows": 96128,
+        "approx_cross_duplicate_rows": 24529,
+        "approx_cross_duplicate_pct": 25.52,
+        "status": "⚠️ Warning",
+        "note": "Trùng lặp TỔ HỢP ĐẶC TRƯNG trong toàn bộ dữ liệu (khái niệm 'chồng chéo train/test' không còn áp dụng dưới phương pháp 5-Fold CV — rò rỉ tiền xử lý được chặn bằng thiết kế nhờ fit lại preprocessor trong từng fold). Tỉ lệ cao có thể do thu thập trùng bệnh nhân, KHÔNG hẳn là rò rỉ dữ liệu cổ điển nếu số đặc trưng ít/rời rạc và cỡ mẫu lớn."
+      }
+    },
+    {
+      "disease": "hypertension_nhanes",
+      "track": "full",
+      "label_vi": "Tăng huyết áp (NHANES-derived)",
+      "model": "LogisticRegression",
+      "source": "nested_cv_outer_oof",
+      "auc_train": 0.7325,
+      "auc_test": 0.7288,
+      "gap_train_minus_test": 0.0037,
+      "overfit_flag": false,
+      "underfit_flag": false,
+      "verdict": "✅ Không có dấu hiệu overfitting/underfitting đáng kể",
+      "leakage": {
+        "n_total_rows": 4177,
+        "approx_cross_duplicate_rows": 0,
+        "approx_cross_duplicate_pct": 0.0,
+        "status": "✅ Pass",
+        "note": "Trùng lặp TỔ HỢP ĐẶC TRƯNG trong toàn bộ dữ liệu (khái niệm 'chồng chéo train/test' không còn áp dụng dưới phương pháp 5-Fold CV — rò rỉ tiền xử lý được chặn bằng thiết kế nhờ fit lại preprocessor trong từng fold). Tỉ lệ cao có thể do thu thập trùng bệnh nhân, KHÔNG hẳn là rò rỉ dữ liệu cổ điển nếu số đặc trưng ít/rời rạc và cỡ mẫu lớn."
+      }
+    },
+    {
+      "disease": "hypertension_nhanes",
+      "track": "screening",
+      "label_vi": "Tăng huyết áp (NHANES-derived)",
+      "model": "LogisticRegression",
+      "source": "nested_cv_outer_oof",
+      "auc_train": 0.7276,
+      "auc_test": 0.7241,
+      "gap_train_minus_test": 0.0035,
+      "overfit_flag": false,
+      "underfit_flag": false,
+      "verdict": "✅ Không có dấu hiệu overfitting/underfitting đáng kể",
+      "leakage": {
+        "n_total_rows": 4177,
+        "approx_cross_duplicate_rows": 0,
+        "approx_cross_duplicate_pct": 0.0,
+        "status": "✅ Pass",
+        "note": "Trùng lặp TỔ HỢP ĐẶC TRƯNG trong toàn bộ dữ liệu (khái niệm 'chồng chéo train/test' không còn áp dụng dưới phương pháp 5-Fold CV — rò rỉ tiền xử lý được chặn bằng thiết kế nhờ fit lại preprocessor trong từng fold). Tỉ lệ cao có thể do thu thập trùng bệnh nhân, KHÔNG hẳn là rò rỉ dữ liệu cổ điển nếu số đặc trưng ít/rời rạc và cỡ mẫu lớn."
+      }
+    }
+  ],
+  "pending_nested_cv_rerun": [],
+  "leakage_risk_cross_check": [
+    {
+      "disease": "hypertension",
+      "status": "✅ Pass",
+      "detail": "Không có đặc trưng đơn lẻ nào (số hoặc hạng mục, kể cả sau one-hot) vượt ngưỡng 0.9 AUC với nhãn"
+    },
+    {
+      "disease": "cardio",
+      "status": "✅ Pass",
+      "detail": "Không có đặc trưng đơn lẻ nào (số hoặc hạng mục, kể cả sau one-hot) vượt ngưỡng 0.9 AUC với nhãn"
+    },
+    {
+      "disease": "diabetes",
+      "status": "✅ Pass",
+      "detail": "Không có đặc trưng đơn lẻ nào (số hoặc hạng mục, kể cả sau one-hot) vượt ngưỡng 0.9 AUC với nhãn"
+    },
+    {
+      "disease": "hypertension_nhanes",
+      "status": "✅ Pass",
+      "detail": "Không có đặc trưng đơn lẻ nào (số hoặc hạng mục, kể cả sau one-hot) vượt ngưỡng 0.9 AUC với nhãn"
+    }
+  ]
+}

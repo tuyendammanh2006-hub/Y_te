@@ -1,0 +1,12 @@
+{
+  "default_policy": "legacy_v2",
+  "available_policies": {
+    "legacy_v2": "Backward-compatible policy that generated stored model/conformal artifacts.",
+    "strict_v3": "Preserves raw sub-year age for Diabetes; excludes nonpositive NHANES SBP/DBP before label derivation; applies post-transform deduplication."
+  },
+  "model_metrics_policy": "legacy_v2",
+  "strict_v3_model_metrics_retrained": false,
+  "run_repeated_nested_cv": "python src/repeated_nested_cv.py --disease <name> --mode research --track <full|screening> --cleaning-policy strict_v3",
+  "run_split_conformal": "python src/split_conformal.py --disease <name> --track full --cleaning-policy strict_v3",
+  "do_not_overwrite_legacy_artifacts": true
+}

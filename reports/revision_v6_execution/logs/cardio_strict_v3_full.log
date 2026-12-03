@@ -1,0 +1,58 @@
+  [cardio] repeat 1/5 (seed=42)
+  [cardio] repeat 1/5 (seed=42)
+    outer 1/5: chọn CatBoost (inner AUC 0.8013) -> outer AUC 0.7994
+    outer 2/5: chọn CatBoost (inner AUC 0.8001) -> outer AUC 0.8045
+    outer 3/5: chọn CatBoost (inner AUC 0.7983) -> outer AUC 0.8095
+    outer 4/5: chọn CatBoost (inner AUC 0.8017) -> outer AUC 0.7976
+    outer 5/5: chọn CatBoost (inner AUC 0.8016) -> outer AUC 0.7964
+    xong repeat 1 trong 324.3s | pooled nested AUC=0.8014
+  [cardio] repeat 2/5 (seed=1042)
+    outer 1/5: chọn CatBoost (inner AUC 0.8013) -> outer AUC 0.8003
+    outer 2/5: chọn CatBoost (inner AUC 0.8003) -> outer AUC 0.8023
+    outer 3/5: chọn CatBoost (inner AUC 0.8015) -> outer AUC 0.7980
+    outer 4/5: chọn CatBoost (inner AUC 0.8008) -> outer AUC 0.8024
+    outer 5/5: chọn CatBoost (inner AUC 0.7996) -> outer AUC 0.8065
+    xong repeat 2 trong 312.3s | pooled nested AUC=0.8019
+  [cardio] repeat 3/5 (seed=2042)
+    outer 1/5: chọn CatBoost (inner AUC 0.8009) -> outer AUC 0.8013
+  [cardio] repeat 0: đã có checkpoint, bỏ qua
+  [cardio] repeat 1: đã có checkpoint, bỏ qua
+  [cardio] repeat 3/5 (seed=2042)
+    outer 1/5: chọn CatBoost (inner AUC 0.8009) -> outer AUC 0.8013
+    outer 2/5: chọn CatBoost (inner AUC 0.8021) -> outer AUC 0.7955
+    outer 3/5: chọn CatBoost (inner AUC 0.8008) -> outer AUC 0.8014
+    outer 4/5: chọn CatBoost (inner AUC 0.7998) -> outer AUC 0.8060
+    outer 5/5: chọn CatBoost (inner AUC 0.8003) -> outer AUC 0.8036
+    xong repeat 3 trong 223.4s | pooled nested AUC=0.8015
+  [cardio] repeat 4/5 (seed=3042)
+    outer 1/5: chọn CatBoost (inner AUC 0.8010) -> outer AUC 0.8003
+    outer 2/5: chọn CatBoost (inner AUC 0.8018) -> outer AUC 0.7975
+    outer 3/5: chọn CatBoost (inner AUC 0.8009) -> outer AUC 0.7998
+    outer 4/5: chọn CatBoost (inner AUC 0.8005) -> outer AUC 0.8031
+    outer 5/5: chọn CatBoost (inner AUC 0.7988) -> outer AUC 0.8070
+    xong repeat 4 trong 224.8s | pooled nested AUC=0.8015
+  [cardio] repeat 5/5 (seed=4042)
+    outer 1/5: chọn CatBoost (inner AUC 0.8019) -> outer AUC 0.7962
+    outer 2/5: chọn CatBoost (inner AUC 0.7990) -> outer AUC 0.8046
+    outer 3/5: chọn CatBoost (inner AUC 0.8005) -> outer AUC 0.8002
+    outer 4/5: chọn CatBoost (inner AUC 0.8006) -> outer AUC 0.8034
+    outer 5/5: chọn CatBoost (inner AUC 0.8003) -> outer AUC 0.8031
+    xong repeat 5 trong 230.5s | pooled nested AUC=0.8015
+[cardio/full/research/strict_v3] status=COMPLETE repeats=5/5
+  ROC-AUC fold-level mean=0.8016 corrected 95% CI=(0.7976, 0.8056)
+Traceback (most recent call last):
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 604, in <module>
+    s = run_repeated_nested_cv(a.disease, a.mode, a.track, a.repeats, resume=not a.no_resume,
+                               cleaning_policy=a.cleaning_policy, grouping_strategy=a.grouping_strategy,
+                               ignore_overrides=a.ignore_overrides,
+                               log=lambda m: print(m, flush=True))
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 434, in run_repeated_nested_cv
+    log(f"  [{tag}] repeat {r}: \u0111� c� checkpoint, b\u1ecf qua")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\damma\Downloads\Y_te\Y_te_v2_RESEARCH_REVISION_V5\src\repeated_nested_cv.py", line 607, in <lambda>
+    log=lambda m: print(m, flush=True))
+                  ~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\damma\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u0111' in position 21: character maps to <undefined>

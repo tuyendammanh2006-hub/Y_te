@@ -1,0 +1,25 @@
+Y_te_v2 Deep Research V4 — Verification log
+Date: 2026-11-29
+
+Targeted regression command:
+pytest -q tests/test_grouped_nested_cv.py tests/test_revision_v4_integrity.py tests/test_repeated_nested_cv.py tests/test_split_conformal.py tests/test_data_pipeline.py tests/test_group_cv.py
+
+Result:
+46 passed in 13.79s
+
+Compilation command:
+python -m compileall -q src tests
+Result: passed (exit code 0)
+
+DOCX/PDF:
+- DOCX rendered to PDF with 20 pages.
+- PDF independently rendered with PDFium at 150 dpi to 20 page images.
+- Contact sheets and selected full-resolution pages visually reviewed.
+- A4 page geometry confirmed by pdfinfo.
+
+Limits of verification:
+- This is a targeted test subset, not the entire project suite.
+- The full suite is not certified in this environment because optional dependency `cleanlab` is absent.
+- No strict_v3 model retraining has completed.
+- No exact-feature-profile grouped nested-CV model runs have completed.
+- No CDC original NHANES cycle analysis or external clinical validation has completed.

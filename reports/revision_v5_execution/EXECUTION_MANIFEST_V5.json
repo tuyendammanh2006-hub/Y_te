@@ -1,0 +1,803 @@
+{
+  "manifest_version": "5.0",
+  "created_utc": "2026-11-29T08:12:03Z",
+  "git": {
+    "release_commit": "9457ba91a26152671dd9394680f54d5c40e06d96",
+    "status_porcelain": [
+      "?? reports/revision_v5_execution/MULTIPLICITY_HOLM_V5.json",
+      "?? reports/revision_v5_execution/holm_model_vs_lr_12_tests.csv",
+      "?? reports/revision_v5_execution/holm_selected_vs_baselines_36_tests.csv",
+      "?? reports/revision_v5_execution/logs/",
+      "?? scripts/adjust_multiplicity_v5.py"
+    ],
+    "code_files_committed": true,
+    "execution_provenance_note": "Most Nested CV results were created immediately before release commit 9457ba9 with a dirty working tree based on ce367a2; the modified code files were then committed unchanged as 9457ba9. Two Cardio legacy runs were repeated after the release commit. Original run JSON keeps recorded runtime git_commit/dirty flag; do not rewrite it. Source commit equivalence is documented; this is not the same as a pristine clean checkout execution.",
+    "artifact_release_commit": "21c08b6d9c87df16ba1d8afaf0ebc53ab3569684",
+    "final_worktree_expected": "clean after manifest/.gitignore release commit; per-run dirty flags remain unchanged as recorded at execution time",
+    "status_porcelain_at_artifact_commit": []
+  },
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "cpu_count": 3,
+    "lockfile": "requirements-lock-portable-py313.txt",
+    "lockfile_sha256": "4454f91446dc9e08f49dec65aa14d1ff1a726d5edef9b90f836e4faeb76da386",
+    "runtime_note": "Python 3.13.5, Linux x86_64, 3 logical CPUs, thread caps=1. Portable exact-version lock supplied; original pip-freeze snapshot retained. Docker and R unavailable; no container image or R survey runtime. The portable project lock excludes the unrelated moviepy package, which conflicts with the preloaded container Pillow version.",
+    "runtime_lock_snapshot": "requirements-lock-current-py313.txt",
+    "runtime_lock_snapshot_sha256": "503ddd5a292a3326ee08a2b458289d110d8324a5cbded14021a918fb2d0cd627"
+  },
+  "raw_data_sha256": {
+    "data/raw/cardio_train.csv": "21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c",
+    "data/raw/cardio_train_cleaned.csv": "ff446f471bea69526ade98f2267467fa704ff8f5a7f06fcb53393d15c9f378ce",
+    "data/raw/diabetes_prediction_dataset.csv": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+    "data/raw/hypertension_dataset.csv": "51b64d8b95f2ad8bc1f15e54978dbcf0281e59640383ed993e12b41aee8f1084",
+    "data/raw/nhanes_cdc_2009_2012.csv": "57ba3b9c02e70de72329d4099087d8957110c5151cfaebe7b4eed0df8a7373a3"
+  },
+  "nested_cv_runs": [
+    {
+      "task": "cardio",
+      "cleaning_policy": "legacy_v2",
+      "status": "COMPLETE",
+      "repeats_completed": 2,
+      "repeats_planned": 2,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "baselines": [
+        "Majority",
+        "AgeOnly_LR",
+        "AgeBMI_LR"
+      ],
+      "seed": 42,
+      "n": 68699,
+      "prevalence": 0.49497081471346016,
+      "input_sha256": "ff446f471bea69526ade98f2267467fa704ff8f5a7f06fcb53393d15c9f378ce",
+      "run_record_git_commit": "9457ba91a26152671dd9394680f54d5c40e06d96",
+      "git_dirty_at_start": true,
+      "configuration_sha256": "db33c54c2e38e075cc6b39e7db2d5ce468cd8ccfad70a770e1576c76ae74629c",
+      "summary_sha256": "e75e2c4597e14dd6383ca9c4e1da9c8f0adfb546d14e46ccd985c5f353d3fbcb",
+      "split_artifacts": {
+        "reports/experiments/repeated_nested_cv/quick/cardio/repeat_1_probs.npz": "09fdf4d13de390e1c168362b7cf291e6c18fb9d3b2fb2d57d4531d3744524e6a",
+        "reports/experiments/repeated_nested_cv/quick/cardio/repeat_0_probs.npz": "3a3a44209c0a926041e6bb8aef1242f40c1d9d9548dab1d8ce3b4ac0f308016c"
+      },
+      "sample_index_map_sha256": "0a5bfe2abb13b17220f1a1e18d4a96232f9d2a76c897c51f5a258fd483dab4d5",
+      "note": "Quick diagnostic profile; 2 models, 2 repeats, 3 outer x 2 inner folds; not full 5-model official research profile."
+    },
+    {
+      "task": "cardio_screening",
+      "cleaning_policy": "legacy_v2",
+      "status": "COMPLETE",
+      "repeats_completed": 2,
+      "repeats_planned": 2,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "baselines": [
+        "Majority",
+        "AgeOnly_LR",
+        "AgeBMI_LR"
+      ],
+      "seed": 42,
+      "n": 68699,
+      "prevalence": 0.49497081471346016,
+      "input_sha256": "ff446f471bea69526ade98f2267467fa704ff8f5a7f06fcb53393d15c9f378ce",
+      "run_record_git_commit": "9457ba91a26152671dd9394680f54d5c40e06d96",
+      "git_dirty_at_start": true,
+      "configuration_sha256": "a74daf612e6b1d029df3556e9417eb9ba62548b6cabf595704ca6ddf9676427d",
+      "summary_sha256": "fea81028f2b5d5c2988b562d7d24302a225fd907308980cdb3bd69dc42381794",
+      "split_artifacts": {
+        "reports/experiments/repeated_nested_cv/quick/cardio_screening/repeat_1_probs.npz": "3b17846d0744dc3850727265b552e9668ed347b31b685fa24738485754e4d5b1",
+        "reports/experiments/repeated_nested_cv/quick/cardio_screening/repeat_0_probs.npz": "cd83a19a4d19b56e5c2024410df7727a522771fc23c3cf3e0ce84fc326813989"
+      },
+      "sample_index_map_sha256": "0a5bfe2abb13b17220f1a1e18d4a96232f9d2a76c897c51f5a258fd483dab4d5",
+      "note": "Quick diagnostic profile; 2 models, 2 repeats, 3 outer x 2 inner folds; not full 5-model official research profile."
+    },
+    {
+      "task": "diabetes",
+      "cleaning_policy": "legacy_v2",
+      "status": "COMPLETE",
+      "repeats_completed": 2,
+      "repeats_planned": 2,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "baselines": [
+        "Majority",
+        "AgeOnly_LR",
+        "AgeBMI_LR"
+      ],
+      "seed": 42,
+      "n": 96128,
+      "prevalence": 0.08823651797603196,
+      "input_sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+      "run_record_git_commit": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "git_dirty_at_start": true,
+      "configuration_sha256": "8ef1af70cdb1aa3b87b1daf4b2ee521e391a185b294c0645166206bc1e6d0190",
+      "summary_sha256": "016619df7171abee06ae5026ba46961635376a4dd2e3a38bb74e5f7b5934f415",
+      "split_artifacts": {
+        "reports/experiments/repeated_nested_cv/quick/diabetes/repeat_1_probs.npz": "170e5d46a0f5f10bf3851aef8c8f6b734601fe856733587f351950875e0b2db2",
+        "reports/experiments/repeated_nested_cv/quick/diabetes/repeat_0_probs.npz": "0c6b3cb4845c6ab61f3e941e10bde8b50949b63fcde785abc06f7f62e481897e"
+      },
+      "sample_index_map_sha256": "cf2ed96ac0e521ffef5152c94c2c09202dafea2a9f34ef4f572092d439ff798f",
+      "note": "Quick diagnostic profile; 2 models, 2 repeats, 3 outer x 2 inner folds; not full 5-model official research profile."
+    },
+    {
+      "task": "diabetes_screening",
+      "cleaning_policy": "legacy_v2",
+      "status": "COMPLETE",
+      "repeats_completed": 2,
+      "repeats_planned": 2,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "baselines": [
+        "Majority",
+        "AgeOnly_LR",
+        "AgeBMI_LR"
+      ],
+      "seed": 42,
+      "n": 96128,
+      "prevalence": 0.08823651797603196,
+      "input_sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+      "run_record_git_commit": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "git_dirty_at_start": true,
+      "configuration_sha256": "f8d603b69499a2ec95c037465d0e853966910410a102d422143da6d78effa8f3",
+      "summary_sha256": "f7d9ff086e8071e437838fe08c3163af966681572c4b241609d9dd613712db23",
+      "split_artifacts": {
+        "reports/experiments/repeated_nested_cv/quick/diabetes_screening/repeat_1_probs.npz": "783321250fa946f6fdd0640c147c5a5ca3e14a20aa9f24dcf15862deb5ec6fd9",
+        "reports/experiments/repeated_nested_cv/quick/diabetes_screening/repeat_0_probs.npz": "6ffb0712c847897744d6a56fa0f7720d99a55d8c7caa2cc61b0289c16734d31f"
+      },
+      "sample_index_map_sha256": "cf2ed96ac0e521ffef5152c94c2c09202dafea2a9f34ef4f572092d439ff798f",
+      "note": "Quick diagnostic profile; 2 models, 2 repeats, 3 outer x 2 inner folds; not full 5-model official research profile."
+    },
+    {
+      "task": "hypertension",
+      "cleaning_policy": "legacy_v2",
+      "status": "COMPLETE",
+      "repeats_completed": 2,
+      "repeats_planned": 2,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "baselines": [
+        "Majority",
+        "AgeOnly_LR",
+        "AgeBMI_LR"
+      ],
+      "seed": 42,
+      "n": 174982,
+      "prevalence": 0.71882250745791,
+      "input_sha256": "51b64d8b95f2ad8bc1f15e54978dbcf0281e59640383ed993e12b41aee8f1084",
+      "run_record_git_commit": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "git_dirty_at_start": true,
+      "configuration_sha256": "00a0cf933dd75a47b7c5bf5238b54d48969aada9bada43d884dd3a724143e20e",
+      "summary_sha256": "b4c0d42adacb25e51ec9a2bbd68e3c3f2b9dfabece79b80af48c23d705b687e1",
+      "split_artifacts": {
+        "reports/experiments/repeated_nested_cv/quick/hypertension/repeat_1_probs.npz": "9f8f687fef1ac8fd5142769a3894ca6dd1a2248e9694b7a4b72d1adb5a6b7f20",
+        "reports/experiments/repeated_nested_cv/quick/hypertension/repeat_0_probs.npz": "029c48d69a39a063fa260489b67785a6c637fd762ecda1df46577c230c753217"
+      },
+      "sample_index_map_sha256": "48e3315edb0c33958a97882849f10d5a5ba1210d03635ec2113e0fe2ca61d359",
+      "note": "Quick diagnostic profile; 2 models, 2 repeats, 3 outer x 2 inner folds; not full 5-model official research profile."
+    },
+    {
+      "task": "hypertension_nhanes_cdc",
+      "cleaning_policy": "legacy_v2",
+      "status": "COMPLETE",
+      "repeats_completed": 2,
+      "repeats_planned": 2,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "baselines": [
+        "Majority",
+        "AgeOnly_LR",
+        "AgeBMI_LR"
+      ],
+      "seed": 42,
+      "n": 11428,
+      "prevalence": 0.3716310815540777,
+      "input_sha256": "57ba3b9c02e70de72329d4099087d8957110c5151cfaebe7b4eed0df8a7373a3",
+      "run_record_git_commit": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "git_dirty_at_start": true,
+      "configuration_sha256": "55e77e7cb287204068dd150d835fd248b4b67e94231d3669509f1172eb3bfe69",
+      "summary_sha256": "26b1abc24a1c08f15ec050d491bb9f4822c1dff1b1e99c0ede53404a1015b212",
+      "split_artifacts": {
+        "reports/experiments/repeated_nested_cv/quick/hypertension_nhanes_cdc/repeat_1_probs.npz": "73e188cddd7bfb504f256b436abe910bf126bb3643f885827ae14b1f0cc0ede3",
+        "reports/experiments/repeated_nested_cv/quick/hypertension_nhanes_cdc/repeat_0_probs.npz": "d2187438ed9ff04d598cb48d5b3077455d55cc7edf1bb0db631e0d21f555ceb0"
+      },
+      "sample_index_map_sha256": "7606595f1db562c83eb079b400eb9b79a77004f91baa6c33fce3ce3fa7904104",
+      "note": "Quick diagnostic profile; 2 models, 2 repeats, 3 outer x 2 inner folds; not full 5-model official research profile."
+    },
+    {
+      "task": "cardio",
+      "cleaning_policy": "strict_v3",
+      "status": "COMPLETE",
+      "repeats_completed": 2,
+      "repeats_planned": 2,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "baselines": [
+        "Majority",
+        "AgeOnly_LR",
+        "AgeBMI_LR"
+      ],
+      "seed": 42,
+      "n": 68699,
+      "prevalence": 0.49497081471346016,
+      "input_sha256": "ff446f471bea69526ade98f2267467fa704ff8f5a7f06fcb53393d15c9f378ce",
+      "run_record_git_commit": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "git_dirty_at_start": true,
+      "configuration_sha256": "adccc8d519153e8c529c177e57852c968cbfc9f12ba3815a60e48c76e16efc78",
+      "summary_sha256": "87440b7baf96ea5b02dfec942f0fa84225e19ca39dbe7d084e51abef4d562338",
+      "split_artifacts": {
+        "reports/experiments/repeated_nested_cv/quick_strict_v3/cardio/repeat_1_probs.npz": "09fdf4d13de390e1c168362b7cf291e6c18fb9d3b2fb2d57d4531d3744524e6a",
+        "reports/experiments/repeated_nested_cv/quick_strict_v3/cardio/repeat_0_probs.npz": "3a3a44209c0a926041e6bb8aef1242f40c1d9d9548dab1d8ce3b4ac0f308016c"
+      },
+      "sample_index_map_sha256": "0a5bfe2abb13b17220f1a1e18d4a96232f9d2a76c897c51f5a258fd483dab4d5",
+      "note": "Quick diagnostic profile; 2 models, 2 repeats, 3 outer x 2 inner folds; not full 5-model official research profile."
+    },
+    {
+      "task": "cardio_screening",
+      "cleaning_policy": "strict_v3",
+      "status": "COMPLETE",
+      "repeats_completed": 2,
+      "repeats_planned": 2,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "baselines": [
+        "Majority",
+        "AgeOnly_LR",
+        "AgeBMI_LR"
+      ],
+      "seed": 42,
+      "n": 68699,
+      "prevalence": 0.49497081471346016,
+      "input_sha256": "ff446f471bea69526ade98f2267467fa704ff8f5a7f06fcb53393d15c9f378ce",
+      "run_record_git_commit": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "git_dirty_at_start": true,
+      "configuration_sha256": "5ad990949876caba17724e06b657aee7d5800dbdb4d9ec3abcdacd79f245b64a",
+      "summary_sha256": "86a172b082c6b11f158ed26ef97eeec34b683527243afa9fa1f29f19094e29fd",
+      "split_artifacts": {
+        "reports/experiments/repeated_nested_cv/quick_strict_v3/cardio_screening/repeat_1_probs.npz": "3b17846d0744dc3850727265b552e9668ed347b31b685fa24738485754e4d5b1",
+        "reports/experiments/repeated_nested_cv/quick_strict_v3/cardio_screening/repeat_0_probs.npz": "cd83a19a4d19b56e5c2024410df7727a522771fc23c3cf3e0ce84fc326813989"
+      },
+      "sample_index_map_sha256": "0a5bfe2abb13b17220f1a1e18d4a96232f9d2a76c897c51f5a258fd483dab4d5",
+      "note": "Quick diagnostic profile; 2 models, 2 repeats, 3 outer x 2 inner folds; not full 5-model official research profile."
+    },
+    {
+      "task": "diabetes",
+      "cleaning_policy": "strict_v3",
+      "status": "COMPLETE",
+      "repeats_completed": 2,
+      "repeats_planned": 2,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "baselines": [
+        "Majority",
+        "AgeOnly_LR",
+        "AgeBMI_LR"
+      ],
+      "seed": 42,
+      "n": 96128,
+      "prevalence": 0.08823651797603196,
+      "input_sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+      "run_record_git_commit": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "git_dirty_at_start": true,
+      "configuration_sha256": "9f24487088a661911301c55a1e8bf8e7d48be12f69a7b4c6dc36194f37c6928c",
+      "summary_sha256": "1bf4b651e3451820dfd4b3c54d04a2285546c184d7e85a5cc47f5f93d0ef7845",
+      "split_artifacts": {
+        "reports/experiments/repeated_nested_cv/quick_strict_v3/diabetes/repeat_1_probs.npz": "2abff1348331106107df2f28d1136823f046d32c484d4a3d86a27853e94a976f",
+        "reports/experiments/repeated_nested_cv/quick_strict_v3/diabetes/repeat_0_probs.npz": "d48451cb69d342c9b4151bc15a8ae89312fec3055c59087265fafae10ccadfb5"
+      },
+      "sample_index_map_sha256": "cf2ed96ac0e521ffef5152c94c2c09202dafea2a9f34ef4f572092d439ff798f",
+      "note": "Quick diagnostic profile; 2 models, 2 repeats, 3 outer x 2 inner folds; not full 5-model official research profile."
+    },
+    {
+      "task": "diabetes_screening",
+      "cleaning_policy": "strict_v3",
+      "status": "COMPLETE",
+      "repeats_completed": 2,
+      "repeats_planned": 2,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "baselines": [
+        "Majority",
+        "AgeOnly_LR",
+        "AgeBMI_LR"
+      ],
+      "seed": 42,
+      "n": 96128,
+      "prevalence": 0.08823651797603196,
+      "input_sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+      "run_record_git_commit": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "git_dirty_at_start": true,
+      "configuration_sha256": "98658388fdac0594d3510d7024313e2c65a82d1fbe68e6c33606bc3dc29a8965",
+      "summary_sha256": "66e62fa08a804917f9e8c49bd1adff8c0574b5683f38fa5a553cc2a63bd88571",
+      "split_artifacts": {
+        "reports/experiments/repeated_nested_cv/quick_strict_v3/diabetes_screening/repeat_1_probs.npz": "b5ca4575324cddeb645eae91221c7bb325f7296adfb6f9e0c1a035c75dbe865d",
+        "reports/experiments/repeated_nested_cv/quick_strict_v3/diabetes_screening/repeat_0_probs.npz": "74a414a97a31bf1ed7f76d5a0cdc3375029f463ac59b170b19a450290c6d5d05"
+      },
+      "sample_index_map_sha256": "cf2ed96ac0e521ffef5152c94c2c09202dafea2a9f34ef4f572092d439ff798f",
+      "note": "Quick diagnostic profile; 2 models, 2 repeats, 3 outer x 2 inner folds; not full 5-model official research profile."
+    },
+    {
+      "task": "hypertension",
+      "cleaning_policy": "strict_v3",
+      "status": "COMPLETE",
+      "repeats_completed": 2,
+      "repeats_planned": 2,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "baselines": [
+        "Majority",
+        "AgeOnly_LR",
+        "AgeBMI_LR"
+      ],
+      "seed": 42,
+      "n": 174982,
+      "prevalence": 0.71882250745791,
+      "input_sha256": "51b64d8b95f2ad8bc1f15e54978dbcf0281e59640383ed993e12b41aee8f1084",
+      "run_record_git_commit": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "git_dirty_at_start": true,
+      "configuration_sha256": "ab1d68549add31e6868e52ceb8ae387117e1376f25df42759efaed33e326aacc",
+      "summary_sha256": "b34536518711e84c418aad816a5bfd6ef329755651eb91c62d04b78be4e5c74c",
+      "split_artifacts": {
+        "reports/experiments/repeated_nested_cv/quick_strict_v3/hypertension/repeat_1_probs.npz": "9f8f687fef1ac8fd5142769a3894ca6dd1a2248e9694b7a4b72d1adb5a6b7f20",
+        "reports/experiments/repeated_nested_cv/quick_strict_v3/hypertension/repeat_0_probs.npz": "029c48d69a39a063fa260489b67785a6c637fd762ecda1df46577c230c753217"
+      },
+      "sample_index_map_sha256": "48e3315edb0c33958a97882849f10d5a5ba1210d03635ec2113e0fe2ca61d359",
+      "note": "Quick diagnostic profile; 2 models, 2 repeats, 3 outer x 2 inner folds; not full 5-model official research profile."
+    },
+    {
+      "task": "hypertension_nhanes_cdc",
+      "cleaning_policy": "strict_v3",
+      "status": "COMPLETE",
+      "repeats_completed": 2,
+      "repeats_planned": 2,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "baselines": [
+        "Majority",
+        "AgeOnly_LR",
+        "AgeBMI_LR"
+      ],
+      "seed": 42,
+      "n": 11335,
+      "prevalence": 0.37088663431848257,
+      "input_sha256": "57ba3b9c02e70de72329d4099087d8957110c5151cfaebe7b4eed0df8a7373a3",
+      "run_record_git_commit": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "git_dirty_at_start": true,
+      "configuration_sha256": "296a50c84f2eb83ba92b7f5060f7e5f36bb938438bc3caa56e1c71669e188ccd",
+      "summary_sha256": "9b39774c46e3f861c28785ad9676fca17123e06c598e33fa911104fb5693d664",
+      "split_artifacts": {
+        "reports/experiments/repeated_nested_cv/quick_strict_v3/hypertension_nhanes_cdc/repeat_1_probs.npz": "57906feaffa2459e0774d967fd63b98529154f026abd851f083b47cc7a10dc3e",
+        "reports/experiments/repeated_nested_cv/quick_strict_v3/hypertension_nhanes_cdc/repeat_0_probs.npz": "a83d2f56452a8478bf759bcbc0144bc7c943df24fd5fa608affc94a53f1083c4"
+      },
+      "sample_index_map_sha256": "010b6b2aa596e56fe602e13ac9a77accfafdf7015ba1227d489e89ad4053aa39",
+      "note": "Quick diagnostic profile; 2 models, 2 repeats, 3 outer x 2 inner folds; not full 5-model official research profile."
+    }
+  ],
+  "grouped_nested_cv": [
+    {
+      "task": "cardio",
+      "strategy": "exact_feature_vector",
+      "repeats": 1,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "seed": 42,
+      "auc": 0.7955492232130434,
+      "summary_sha256": "8e2b5035998b343def442e47a5266069689d332999f6b0899b6cf64e712ac2f9",
+      "note": "One repeat; sensitivity analysis only."
+    },
+    {
+      "task": "cardio_screening",
+      "strategy": "exact_feature_vector",
+      "repeats": 1,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "seed": 42,
+      "auc": 0.7827513828599533,
+      "summary_sha256": "0e7bb4f8d927e534f0ba72fc09417eb88ba7a1c133052273d6352d5a910217fb",
+      "note": "One repeat; sensitivity analysis only."
+    },
+    {
+      "task": "diabetes",
+      "strategy": "exact_feature_vector",
+      "repeats": 1,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "seed": 42,
+      "auc": 0.9760527202354385,
+      "summary_sha256": "37cde1d5c9d19e4235ed43cd29dc1afd898d661084e1ed6f4e90a2143b498b8e",
+      "note": "One repeat; sensitivity analysis only."
+    },
+    {
+      "task": "diabetes_screening",
+      "strategy": "exact_feature_vector",
+      "repeats": 1,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "seed": 42,
+      "auc": 0.8300961305549398,
+      "summary_sha256": "96e4f497b449ad9f697354ff9fb225d3ca56557c923306b71dc5a1d9161fe9c1",
+      "note": "One repeat; sensitivity analysis only."
+    },
+    {
+      "task": "hypertension",
+      "strategy": "exact_feature_vector",
+      "repeats": 1,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "seed": 42,
+      "auc": 0.49901586598887226,
+      "summary_sha256": "2663e6a183dcec72ffbb06378ba0c0b5a9ad136a7212c7015774b012c6964b5b",
+      "note": "One repeat; sensitivity analysis only."
+    },
+    {
+      "task": "hypertension_nhanes_cdc",
+      "strategy": "exact_feature_vector",
+      "repeats": 1,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "seed": 42,
+      "auc": 0.7375052053583068,
+      "summary_sha256": "70929f87f024fafa588bd5b46397226437d2273d0d1ce5db6617f5d887ca80e8",
+      "note": "One repeat; sensitivity analysis only."
+    },
+    {
+      "task": "hypertension_nhanes_cdc",
+      "strategy": "participant_id_SEQN",
+      "repeats": 1,
+      "outer_splits": 3,
+      "inner_splits": 2,
+      "seed": 42,
+      "auc": 0.7375052053583068,
+      "summary_sha256": "ba3f28211443dc0f2211d1e0d2402c415da5c4ff352dfac8a47c709a112152f6",
+      "note": "SEQN unique in supplied extract, so participant-level grouping yields the same non-splitting constraint but adds no repeated-patient grouping."
+    }
+  ],
+  "split_conformal_runs": [
+    {
+      "tag": "cardio_screening_strict_v3",
+      "seed": 20260101,
+      "fractions": {
+        "train": 0.6,
+        "calibration": 0.2,
+        "test": 0.2
+      },
+      "n_train": 41219,
+      "n_calibration": 13740,
+      "n_test": 13740,
+      "candidate_models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "selected_model": "LogisticRegression",
+      "target_coverage": 0.9,
+      "calibration_coverage": 0.9000727802037846,
+      "test_coverage": 0.904585152838428,
+      "index_sha256": {
+        "train": "966adccf22eca5c2",
+        "calibration": "b3a3d3e7d76a8629",
+        "test": "b236be6d8e3bd0a7"
+      },
+      "source_sha256": "ff446f471bea69526ade98f2267467fa704ff8f5a7f06fcb53393d15c9f378ce",
+      "git_commit_in_run": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "split_artifact_sha256": "e9fbd8bceaa193a76ea67fbba02bf558ffb5727a41315411cd73b6783c840d51",
+      "summary_sha256": "4a0cc373371c2ac2c0a54a6049fe9f8d535bb415aeb8470e92830758b400ce22",
+      "locked_predictions_sha256": "1598e9ce1d607b33ae60f79555c99130c837d627d4b7d1124b9ced652c9d0a14",
+      "fairness_sha256": "d9512319e249902e1158bf9cb8a15a3cbf6b816a1a018f87cbea036e2597d41f",
+      "robustness_sha256": "be4405ffb7156eada4706ab3c18d0ff2638ee9eb7b24bdaf15a1bf30246ac6ca",
+      "note": "Split conformal with train-only inner model selection; independent calibration partition and locked test from same source population, not external validation."
+    },
+    {
+      "tag": "cardio_strict_v3",
+      "seed": 20260101,
+      "fractions": {
+        "train": 0.6,
+        "calibration": 0.2,
+        "test": 0.2
+      },
+      "n_train": 41219,
+      "n_calibration": 13740,
+      "n_test": 13740,
+      "candidate_models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "selected_model": "LightGBM",
+      "target_coverage": 0.9,
+      "calibration_coverage": 0.9000727802037846,
+      "test_coverage": 0.9072052401746725,
+      "index_sha256": {
+        "train": "966adccf22eca5c2",
+        "calibration": "b3a3d3e7d76a8629",
+        "test": "b236be6d8e3bd0a7"
+      },
+      "source_sha256": "ff446f471bea69526ade98f2267467fa704ff8f5a7f06fcb53393d15c9f378ce",
+      "git_commit_in_run": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "split_artifact_sha256": "2698945911d340d8fb9dc4557efb3f4ea85d372d1439f78ecf79eff35b268dc5",
+      "summary_sha256": "b57308464405c2a67fa940f3752fd88178b34309dc9a8c5f019e55d3d6a853cf",
+      "locked_predictions_sha256": "0ec54d3876634db9d923c998b00b954258889ffd303c6b36f3211ee6c8f131b5",
+      "fairness_sha256": "050174fc032bf07bdf0b36e166821a126c53b28217564ee3f69e7acbf915d607",
+      "robustness_sha256": "17bd2b18deeee4e6d1fb011ceae3a45adcd69bc2ceef4e9a7668e4a62818cca2",
+      "note": "Split conformal with train-only inner model selection; independent calibration partition and locked test from same source population, not external validation."
+    },
+    {
+      "tag": "diabetes_screening_strict_v3",
+      "seed": 20260101,
+      "fractions": {
+        "train": 0.6,
+        "calibration": 0.2,
+        "test": 0.2
+      },
+      "n_train": 57676,
+      "n_calibration": 19226,
+      "n_test": 19226,
+      "candidate_models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "selected_model": "LogisticRegression",
+      "target_coverage": 0.9,
+      "calibration_coverage": 0.9000832206387184,
+      "test_coverage": 0.8991990013523353,
+      "index_sha256": {
+        "train": "944a54b91fbbf427",
+        "calibration": "f278794f5432fa8a",
+        "test": "946873610d1051e5"
+      },
+      "source_sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+      "git_commit_in_run": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "split_artifact_sha256": "7fcffc3031f9c81b46416d0739bd6c20cb790c0759f4db0d51f3e6461adc3776",
+      "summary_sha256": "b82b05d27d70f8f5e0853c2ea75d2e49a373f9addf7259eeb52608279db70f7d",
+      "locked_predictions_sha256": "7c8a9275da6e051b99e1991a773e768b5ec64e01e30e53d40989047d0cf4c600",
+      "fairness_sha256": "ffc0f63d14565d01eea95264f7cd683ef17427d7cc007fcdb260984c79f9bcec",
+      "robustness_sha256": "1209767e9f1f3c506dce2a49e895bd963a3c350c069370cd734e9a206ce61b89",
+      "note": "Split conformal with train-only inner model selection; independent calibration partition and locked test from same source population, not external validation."
+    },
+    {
+      "tag": "diabetes_strict_v3",
+      "seed": 20260101,
+      "fractions": {
+        "train": 0.6,
+        "calibration": 0.2,
+        "test": 0.2
+      },
+      "n_train": 57676,
+      "n_calibration": 19226,
+      "n_test": 19226,
+      "candidate_models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "selected_model": "LightGBM",
+      "target_coverage": 0.9,
+      "calibration_coverage": 0.9000832206387184,
+      "test_coverage": 0.8976906272755644,
+      "index_sha256": {
+        "train": "944a54b91fbbf427",
+        "calibration": "f278794f5432fa8a",
+        "test": "946873610d1051e5"
+      },
+      "source_sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+      "git_commit_in_run": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "split_artifact_sha256": "3a59f740e15b1d05a512ee3da0eca8558897083506c71cac321ebc4b043e57ee",
+      "summary_sha256": "38acc0c58b4819899cb8cde8a47bf85d46379bad11f292031d21c39b65e60ee0",
+      "locked_predictions_sha256": "aeec16aad258df53f85aced2766b41bc8890132641b4d8bd963d7cafb72fbaa3",
+      "fairness_sha256": "0cecdfe8cd87943296c481535b17543a5897f969d9df6abd7734213aafda4652",
+      "robustness_sha256": "7b61cc0a44538dacb9f01e25fc031b87cd041c89bbfceb8dfe1f4c100724e720",
+      "note": "Split conformal with train-only inner model selection; independent calibration partition and locked test from same source population, not external validation."
+    },
+    {
+      "tag": "hypertension_nhanes_cdc_strict_v3",
+      "seed": 20260101,
+      "fractions": {
+        "train": 0.6,
+        "calibration": 0.2,
+        "test": 0.2
+      },
+      "n_train": 6801,
+      "n_calibration": 2267,
+      "n_test": 2267,
+      "candidate_models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "selected_model": "LogisticRegression",
+      "target_coverage": 0.9,
+      "calibration_coverage": 0.9007498897220997,
+      "test_coverage": 0.894133215703573,
+      "index_sha256": {
+        "train": "762492e2c4e59c00",
+        "calibration": "d0b1479c99293bf9",
+        "test": "e4e011aec67c7c95"
+      },
+      "source_sha256": "57ba3b9c02e70de72329d4099087d8957110c5151cfaebe7b4eed0df8a7373a3",
+      "git_commit_in_run": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "split_artifact_sha256": "2ca3953a115aa4369ce38d8d6f74a626e344c132ef08c210628c96d9d506770b",
+      "summary_sha256": "db47ed05225edb32062e69dbe34d084d738b84c3c7d12e00f82fcf428cb6e28d",
+      "locked_predictions_sha256": "3be1d339455965ba6c6431d6c34d25ff7368f96a07fec5816158c1d13a6228e4",
+      "fairness_sha256": "644959b40ea83c0bea6bc44bf4ac4720ad7ddd8f0f05178cd1f2331165f02aee",
+      "robustness_sha256": "a703871b8137086e0aef97d1b0125017b4512ae8eb1839157a5a14dc4997e866",
+      "note": "Split conformal with train-only inner model selection; independent calibration partition and locked test from same source population, not external validation."
+    },
+    {
+      "tag": "hypertension_strict_v3",
+      "seed": 20260101,
+      "fractions": {
+        "train": 0.6,
+        "calibration": 0.2,
+        "test": 0.2
+      },
+      "n_train": 104988,
+      "n_calibration": 34997,
+      "n_test": 34997,
+      "candidate_models": [
+        "LogisticRegression",
+        "LightGBM"
+      ],
+      "selected_model": "LightGBM",
+      "target_coverage": 0.9,
+      "calibration_coverage": 0.9000485755921936,
+      "test_coverage": 0.8996771151813012,
+      "index_sha256": {
+        "train": "16a062fa3462df14",
+        "calibration": "15832fd7f6510d9a",
+        "test": "856da7aab6c0f285"
+      },
+      "source_sha256": "51b64d8b95f2ad8bc1f15e54978dbcf0281e59640383ed993e12b41aee8f1084",
+      "git_commit_in_run": "ce367a224abe330b4e813b9d43e835c6dc8d7d92",
+      "split_artifact_sha256": "caecbe24447cb615b2779a75315ffd2f55687e59b4accf83c7b262538009d4b4",
+      "summary_sha256": "143765004b6f51b70bd7cf8ad196b57262f18a1a5115c1344d177d7926feb7e8",
+      "locked_predictions_sha256": "7f03cdf97d36b94df25b0ea00f57a2533e7aab20bf8117713549cdedc6c58a15",
+      "fairness_sha256": "26bb632a348092608ff043e3e8f5b9f65ff250a7bb77add68a88855f0b0ca0c4",
+      "robustness_sha256": "719c365e63bd1dbb8a67dc65e274bfca3c34fc77abb977141cb50701dae9903f",
+      "note": "Split conformal with train-only inner model selection; independent calibration partition and locked test from same source population, not external validation."
+    }
+  ],
+  "fairness_robustness": "For each of the 6 strict_v3 locked test prediction sets, generated subgroup table and simulated robustness table using the exact same saved test predictions. NHANES group CIs are participant bootstrap/Wilson internal estimates, not survey-design CIs.",
+  "multiplicity": {
+    "file": "reports/revision_v5_execution/MULTIPLICITY_HOLM_V5.json",
+    "sha256": "2e8db671d9ccb2d8033746cd20e7f73948173fff47190f7f4ced4691a36015f3",
+    "families": {
+      "LightGBM_vs_LR": 12,
+      "nested_selected_vs_baselines": 36
+    }
+  },
+  "nhanes_cdc": {
+    "audit_file": "reports/revision_v5_execution/NHANES_CDC_SOURCE_AUDIT_V1.json",
+    "audit_sha256": "ce60d562b09f12a66d35bed4a2d0395f9c1c3e1e2af0840f111e2afc28bd2781",
+    "endpoint": "survey_measured_elevated_bp_single_exam",
+    "primary_adult_n": 11335,
+    "events": 4204,
+    "weighted_prevalence": 0.34112820045282966,
+    "weighted_prevalence_ci95": [
+      0.32334287254409516,
+      0.35891352836156415
+    ],
+    "survey_design": {
+      "weight": "WTMEC4YR",
+      "strata": "SDMVSTRA",
+      "psu": "SDMVPSU",
+      "n_strata": 29,
+      "n_psu": 62,
+      "df": 33
+    },
+    "limitations": "Merged user-supplied extract only; component XPT hashes and merge code not supplied; BPQ self-reported diagnosis/treatment variables absent; endpoint is single-exam measured elevated BP, not confirmed clinical diagnosis."
+  },
+  "tests": {
+    "targeted_pytest_command": "pytest -q tests/test_data_pipeline.py tests/test_nhanes_cdc_source.py tests/test_grouped_nested_cv.py tests/test_repeated_nested_cv.py tests/test_split_conformal.py tests/test_stat_tests.py tests/test_config.py tests/test_reproducibility_manifest.py",
+    "targeted_pytest_result": "96 passed in 6.61s (final QA rerun)",
+    "full_pytest": "Attempted but timed out; not reported as passed.",
+    "pip_check_note": "Preloaded container-wide environment has an unrelated moviepy 2.2.1 vs Pillow 12.3.0 conflict; moviepy is not a project dependency and is excluded from portable project lock.",
+    "targeted_test_rerun_final": {
+      "command": "pytest -q tests/test_data_pipeline.py tests/test_nhanes_cdc_source.py tests/test_grouped_nested_cv.py tests/test_repeated_nested_cv.py tests/test_split_conformal.py tests/test_stat_tests.py tests/test_config.py tests/test_reproducibility_manifest.py",
+      "result": "96 passed in 6.61s"
+    }
+  },
+  "research_profile_gate": {
+    "official_profile": "not completed",
+    "required": "5 outer x 3 inner x 5 repeats with full candidate model panel and fully clean checkout",
+    "reason": "resource/time limits; current outputs are quick diagnostic and one-repeat grouped sensitivity; full CDC strict full-model attempt timed out before all folds."
+  },
+  "subgroup_supplement": {
+    "file": "submission/SUPPLEMENTARY_FAIRNESS_SUBGROUPS_V5.csv",
+    "rows": 35,
+    "sha256": "bf2478bfd7fb7f5b21c87577c7fdebc5d24dd0dc3955c0a326faf346a3c9a65e",
+    "data_dictionary": "submission/SUPPLEMENTARY_FAIRNESS_SUBGROUPS_V5_README.md"
+  },
+  "reproducibility_note": "Most Nested CV and Conformal artifacts were generated before release commit 9457ba9, with git_dirty_at_start=true. The model code modifications were subsequently committed unchanged in 9457ba9. The run JSON metadata has not been rewritten. Results are from a single Python 3.13.5 runtime and one lock snapshot, but a pristine clean-checkout run with all per-run dirty flags false has not been completed.",
+  "supplementary_docs": {
+    "experiment_summary": {
+      "file": "reports/revision_v5_execution/EXPERIMENT_RESULTS_SUMMARY_V5.md",
+      "sha256": "05755d6acf01743e574c46fa41f32be04ef641179e65a4bdda0c348c92914dec"
+    },
+    "test_results": {
+      "file": "reports/revision_v5_execution/TEST_RESULTS_V5.txt",
+      "sha256": "020fb6ce9bfe8fc6bd6c334b9101c89a2c380b4a70fa779c78b0ace97c1b5b96"
+    },
+    "subgroup_readme": {
+      "file": "submission/SUPPLEMENTARY_FAIRNESS_SUBGROUPS_V5_README.md",
+      "sha256": "903e48347fe05650d925d8914177f07873068dc0710f0dc59081623ff068361b"
+    }
+  },
+  "release_artifacts": {
+    "report_docx": {
+      "path": "submission/Y_te_v2_AIESI_2027_Bao_cao_thuc_nghiem_V5.docx",
+      "sha256": "e1be5cb1469c87048e69aa2c3cd43649e89629de13781b3f313077eb81d9a2c2"
+    },
+    "report_pdf": {
+      "path": "submission/Y_te_v2_AIESI_2027_Bao_cao_thuc_nghiem_V5.pdf",
+      "sha256": "2db5a0fc250446b2269f6672369e90266b43782d89bd156dd0c085850b207011",
+      "pages": 16
+    },
+    "subgroup_csv": {
+      "path": "submission/SUPPLEMENTARY_FAIRNESS_SUBGROUPS_V5.csv",
+      "sha256": "bf2478bfd7fb7f5b21c87577c7fdebc5d24dd0dc3955c0a326faf346a3c9a65e"
+    },
+    "portable_lock": {
+      "path": "requirements-lock-portable-py313.txt",
+      "sha256": "4454f91446dc9e08f49dec65aa14d1ff1a726d5edef9b90f836e4faeb76da386"
+    },
+    "report_builder": {
+      "path": "scripts/build_v5_scientific_report.py",
+      "sha256": "58a7af77592a1ce538b790f7530161aca9593123f4e58e1a2438f770dfcb6fc7"
+    },
+    "report_qa": {
+      "path": "reports/revision_v5_execution/REPORT_QA_V5.md",
+      "sha256": "53ecbf53e69f46dc9564aa2d1eaf7aad2213c79dac584436976075b8470d2827"
+    }
+  },
+  "report_render_qa": {
+    "renderer": "LibreOffice headless",
+    "page_count": 16,
+    "pages_rendered_and_reviewed": 16,
+    "orphan_reference_page_resolved": true,
+    "journal_and_book_titles_italicized": true,
+    "rendered_preview_pages_are_local_only": true
+  },
+  "created_utc_final": "2026-11-29T08:30:12+00:00"
+}

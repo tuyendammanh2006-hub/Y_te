@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+catboost_info/
+models/
+*.pkl
+*.joblib
+*.tmp
+reports/experiments/
+reports/revision_v5_execution/conformal/
+reports/revision_v5_execution/run_matrix_log.jsonl
+reports/revision_v5_execution/release_manifest.json
+data/processed/*
+!data/processed/.gitkeep
+
+# Local document render previews (final PDF is tracked in submission/)
+submission/rendered/

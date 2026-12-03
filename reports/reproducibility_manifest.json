@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-09-23",
+  "repository_root": "Y_te_v2",
+  "python_command": "python -m pytest -q",
+  "raw_datasets": {
+    "cardio_train.csv": {
+      "sha256": "21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c",
+      "bytes": 2941524,
+      "rows": 70000,
+      "columns": 13,
+      "delimiter": ";"
+    },
+    "cardio_train_cleaned.csv": {
+      "sha256": "ff446f471bea69526ade98f2267467fa704ff8f5a7f06fcb53393d15c9f378ce",
+      "bytes": 2886198,
+      "rows": 68723,
+      "columns": 13,
+      "delimiter": ","
+    },
+    "diabetes_prediction_dataset.csv": {
+      "sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+      "bytes": 3810356,
+      "rows": 100000,
+      "columns": 9,
+      "delimiter": ","
+    },
+    "hypertension_dataset.csv": {
+      "sha256": "51b64d8b95f2ad8bc1f15e54978dbcf0281e59640383ed993e12b41aee8f1084",
+      "bytes": 18962020,
+      "rows": 174982,
+      "columns": 23,
+      "delimiter": ","
+    },
+    "nhanes_raw.csv": {
+      "sha256": "83a8de3f0a96dfc0abbe1abd38a9b2d377e89dc209c1c1057c3cccaa20d3b295",
+      "bytes": 3206008,
+      "rows": 10000,
+      "columns": 76,
+      "delimiter": ","
+    }
+  },
+  "model_artifact_versions": {
+    "training_requirements": "requirements.txt pins scikit-learn==1.8.0",
+    "observed_runtime_warning": "Packaged sklearn estimators were created with 1.8.0 and loaded under 1.9.0 during the verification run.",
+    "verification_result": "128 passed, 90 warnings"
+  },
+  "provenance_status": {
+    "nhanes": "Documented in data/raw/NHANES_SOURCE.md",
+    "kaggle": "Canonical URL, snapshot/version, uploader, access date, license, and source hash provenance still require confirmation from the original download records."
+  }
+}

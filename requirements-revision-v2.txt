@@ -1,0 +1,17 @@
+# Môi trường ĐÃ DÙNG để chạy các thí nghiệm revision V2 (Python 3.12.3).
+# requirements.txt gốc được giữ nguyên để tái lập các artifact lịch sử (models/*.pkl tạo bằng scikit-learn 1.8.0).
+# Cài file này để tái lập kết quả revision V2: pip install -r requirements-revision-v2.txt
+pandas==3.0.6
+numpy==2.5.4
+scikit-learn==1.9.1
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+shap==0.54.1
+scipy==1.18.1
+joblib==1.6.0
+streamlit==1.67.0
+plotly==7.1.0
+pytest==9.2.0
+matplotlib==3.11.2
+statsmodels==0.15.0

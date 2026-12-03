@@ -1,0 +1,30 @@
+{
+ "generated_at_utc": "2026-12-03T15:41:35Z",
+ "note": "Single source of truth. Báo cáo Markdown phải sinh từ các file trong thư mục này.",
+ "files": [
+  "model_metrics.json",
+  "statistical_tests.json",
+  "conformal_results.json",
+  "fairness_results.json",
+  "robustness_results.json",
+  "dataset_quality_results.json",
+  "experiment_manifest.json"
+ ],
+ "record_counts_by_category": {
+  "historical": 28,
+  "current_official": 107,
+  "quick_mode": 96,
+  "exploratory": 4
+ },
+ "current_official_available": true,
+ "datasets": [
+  "cardio",
+  "diabetes",
+  "hypertension",
+  "hypertension_nhanes"
+ ],
+ "status_legend": {
+  "CURRENT": "hash nguồn khớp",
+  "STALE": "nguồn đã đổi/mất (xem validation_report.json)"
+ }
+}

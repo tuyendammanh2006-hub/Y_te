@@ -1,0 +1,501 @@
+{
+ "generated_at_utc": "2026-12-03T15:41:35Z",
+ "experiments": [
+  {
+   "experiment_id": "repeated_nested_cv_research",
+   "dataset_id": "cardio",
+   "track": "full",
+   "mode": "research",
+   "status": "COMPLETE",
+   "repeats_completed": 5,
+   "repeats_planned": 5,
+   "config_hash": "8a1e56aa058929f2",
+   "models": [
+    "LogisticRegression",
+    "RandomForest",
+    "XGBoost",
+    "LightGBM",
+    "CatBoost"
+   ],
+   "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10"
+   },
+   "official": true,
+   "artifact_dir": "reports/experiments/repeated_nested_cv/research/cardio"
+  },
+  {
+   "experiment_id": "repeated_nested_cv_research",
+   "dataset_id": "cardio",
+   "track": "screening",
+   "mode": "research",
+   "status": "COMPLETE",
+   "repeats_completed": 5,
+   "repeats_planned": 5,
+   "config_hash": "5d3ff8560049edc6",
+   "models": [
+    "LogisticRegression",
+    "RandomForest",
+    "XGBoost",
+    "LightGBM",
+    "CatBoost"
+   ],
+   "environment": {
+    "python": "3.12.7",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.4.1",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.1",
+    "xgboost": "3.2.0",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10"
+   },
+   "official": true,
+   "artifact_dir": "reports/experiments/repeated_nested_cv/research/cardio_screening"
+  },
+  {
+   "experiment_id": "repeated_nested_cv_research",
+   "dataset_id": "diabetes",
+   "track": "full",
+   "mode": "research",
+   "status": "COMPLETE",
+   "repeats_completed": 5,
+   "repeats_planned": 5,
+   "config_hash": "67c47e8945b2ead4",
+   "models": [
+    "LogisticRegression",
+    "RandomForest",
+    "XGBoost",
+    "LightGBM",
+    "CatBoost"
+   ],
+   "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10"
+   },
+   "official": true,
+   "artifact_dir": "reports/experiments/repeated_nested_cv/research/diabetes"
+  },
+  {
+   "experiment_id": "repeated_nested_cv_research",
+   "dataset_id": "diabetes",
+   "track": "screening",
+   "mode": "research",
+   "status": "COMPLETE",
+   "repeats_completed": 5,
+   "repeats_planned": 5,
+   "config_hash": "81555ada794f34ed",
+   "models": [
+    "LogisticRegression",
+    "RandomForest",
+    "XGBoost",
+    "LightGBM",
+    "CatBoost"
+   ],
+   "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10"
+   },
+   "official": true,
+   "artifact_dir": "reports/experiments/repeated_nested_cv/research/diabetes_screening"
+  },
+  {
+   "experiment_id": "repeated_nested_cv_research",
+   "dataset_id": "hypertension",
+   "track": "full",
+   "mode": "research",
+   "status": "COMPLETE",
+   "repeats_completed": 3,
+   "repeats_planned": 3,
+   "config_hash": "5f04e6dcfedcf3b6",
+   "models": [
+    "LogisticRegression",
+    "XGBoost",
+    "LightGBM",
+    "CatBoost"
+   ],
+   "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10"
+   },
+   "official": true,
+   "artifact_dir": "reports/experiments/repeated_nested_cv/research/hypertension"
+  },
+  {
+   "experiment_id": "repeated_nested_cv_research",
+   "dataset_id": "hypertension_nhanes",
+   "track": "full",
+   "mode": "research",
+   "status": "COMPLETE",
+   "repeats_completed": 5,
+   "repeats_planned": 5,
+   "config_hash": "f78f3870fac5623d",
+   "models": [
+    "LogisticRegression",
+    "RandomForest",
+    "XGBoost",
+    "LightGBM",
+    "CatBoost"
+   ],
+   "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10"
+   },
+   "official": true,
+   "artifact_dir": "reports/experiments/repeated_nested_cv/research/hypertension_nhanes"
+  },
+  {
+   "experiment_id": "repeated_nested_cv_quick",
+   "dataset_id": "cardio",
+   "track": "full",
+   "mode": "quick",
+   "status": "COMPLETE",
+   "repeats_completed": 2,
+   "repeats_planned": 2,
+   "config_hash": "4b72778ed0ea7379",
+   "models": [
+    "LogisticRegression",
+    "LightGBM"
+   ],
+   "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.0",
+    "xgboost": "3.1.3",
+    "lightgbm": "4.6.0",
+    "catboost": "1.2.8",
+    "git_commit": "9457ba91a26152671dd9394680f54d5c40e06d96"
+   },
+   "official": false,
+   "artifact_dir": "reports/experiments/repeated_nested_cv/quick/cardio"
+  },
+  {
+   "experiment_id": "repeated_nested_cv_quick",
+   "dataset_id": "cardio",
+   "track": "screening",
+   "mode": "quick",
+   "status": "COMPLETE",
+   "repeats_completed": 2,
+   "repeats_planned": 2,
+   "config_hash": "69335ea4fa3d7b5d",
+   "models": [
+    "LogisticRegression",
+    "LightGBM"
+   ],
+   "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.0",
+    "xgboost": "3.1.3",
+    "lightgbm": "4.6.0",
+    "catboost": "1.2.8",
+    "git_commit": "9457ba91a26152671dd9394680f54d5c40e06d96"
+   },
+   "official": false,
+   "artifact_dir": "reports/experiments/repeated_nested_cv/quick/cardio_screening"
+  },
+  {
+   "experiment_id": "repeated_nested_cv_quick",
+   "dataset_id": "diabetes",
+   "track": "full",
+   "mode": "quick",
+   "status": "COMPLETE",
+   "repeats_completed": 2,
+   "repeats_planned": 2,
+   "config_hash": "e37e768471b74971",
+   "models": [
+    "LogisticRegression",
+    "LightGBM"
+   ],
+   "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.0",
+    "xgboost": "3.1.3",
+    "lightgbm": "4.6.0",
+    "catboost": "1.2.8",
+    "git_commit": "ce367a224abe330b4e813b9d43e835c6dc8d7d92"
+   },
+   "official": false,
+   "artifact_dir": "reports/experiments/repeated_nested_cv/quick/diabetes"
+  },
+  {
+   "experiment_id": "repeated_nested_cv_quick",
+   "dataset_id": "diabetes",
+   "track": "screening",
+   "mode": "quick",
+   "status": "COMPLETE",
+   "repeats_completed": 2,
+   "repeats_planned": 2,
+   "config_hash": "a5a03e8e3f4e5ce4",
+   "models": [
+    "LogisticRegression",
+    "LightGBM"
+   ],
+   "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.0",
+    "xgboost": "3.1.3",
+    "lightgbm": "4.6.0",
+    "catboost": "1.2.8",
+    "git_commit": "ce367a224abe330b4e813b9d43e835c6dc8d7d92"
+   },
+   "official": false,
+   "artifact_dir": "reports/experiments/repeated_nested_cv/quick/diabetes_screening"
+  },
+  {
+   "experiment_id": "repeated_nested_cv_quick",
+   "dataset_id": "hypertension",
+   "track": "full",
+   "mode": "quick",
+   "status": "COMPLETE",
+   "repeats_completed": 2,
+   "repeats_planned": 2,
+   "config_hash": "597cd663fe7f7806",
+   "models": [
+    "LogisticRegression",
+    "LightGBM"
+   ],
+   "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.0",
+    "xgboost": "3.1.3",
+    "lightgbm": "4.6.0",
+    "catboost": "1.2.8",
+    "git_commit": "ce367a224abe330b4e813b9d43e835c6dc8d7d92"
+   },
+   "official": false,
+   "artifact_dir": "reports/experiments/repeated_nested_cv/quick/hypertension"
+  },
+  {
+   "experiment_id": "repeated_nested_cv_quick",
+   "dataset_id": "hypertension_nhanes_cdc",
+   "track": "full",
+   "mode": "quick",
+   "status": "COMPLETE",
+   "repeats_completed": 2,
+   "repeats_planned": 2,
+   "config_hash": "410ad106ed746021",
+   "models": [
+    "LogisticRegression",
+    "LightGBM"
+   ],
+   "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.0",
+    "xgboost": "3.1.3",
+    "lightgbm": "4.6.0",
+    "catboost": "1.2.8",
+    "git_commit": "ce367a224abe330b4e813b9d43e835c6dc8d7d92"
+   },
+   "official": false,
+   "artifact_dir": "reports/experiments/repeated_nested_cv/quick/hypertension_nhanes_cdc"
+  },
+  {
+   "experiment_id": "split_conformal_v2",
+   "dataset_id": "cardio",
+   "track": "screening",
+   "mode": "research",
+   "status": "COMPLETE",
+   "split_seed": 20260101,
+   "algorithm": "CatBoost",
+   "official": true,
+   "artifact_dir": "reports/experiments/split_conformal"
+  },
+  {
+   "experiment_id": "split_conformal_v2",
+   "dataset_id": "cardio",
+   "track": "full",
+   "mode": "research",
+   "status": "COMPLETE",
+   "split_seed": 20260101,
+   "algorithm": "CatBoost",
+   "official": true,
+   "artifact_dir": "reports/experiments/split_conformal"
+  },
+  {
+   "experiment_id": "split_conformal_v2",
+   "dataset_id": "diabetes",
+   "track": "screening",
+   "mode": "research",
+   "status": "COMPLETE",
+   "split_seed": 20260101,
+   "algorithm": "LogisticRegression",
+   "official": true,
+   "artifact_dir": "reports/experiments/split_conformal"
+  },
+  {
+   "experiment_id": "split_conformal_v2",
+   "dataset_id": "diabetes",
+   "track": "full",
+   "mode": "research",
+   "status": "COMPLETE",
+   "split_seed": 20260101,
+   "algorithm": "CatBoost",
+   "official": true,
+   "artifact_dir": "reports/experiments/split_conformal"
+  },
+  {
+   "experiment_id": "split_conformal_v2",
+   "dataset_id": "hypertension_nhanes",
+   "track": "full",
+   "mode": "research",
+   "status": "COMPLETE",
+   "split_seed": 20260101,
+   "algorithm": "LogisticRegression",
+   "official": true,
+   "artifact_dir": "reports/experiments/split_conformal"
+  },
+  {
+   "experiment_id": "split_conformal_v2",
+   "dataset_id": "hypertension",
+   "track": "full",
+   "mode": "research",
+   "status": "COMPLETE",
+   "split_seed": 20260101,
+   "algorithm": "LightGBM",
+   "official": true,
+   "artifact_dir": "reports/experiments/split_conformal"
+  },
+  {
+   "experiment_id": "label_noise_experiment",
+   "datasets": [
+    "hypertension_nhanes",
+    "cardio",
+    "diabetes"
+   ],
+   "mode": "research",
+   "status": "COMPLETE",
+   "seeds_detector": 10,
+   "base_seed": 20261120,
+   "official": true,
+   "artifact_dir": "reports/experiments/label_noise_experiment"
+  }
+ ],
+ "source_artifacts": {
+  "data/raw/provenance_registry.json": "efaaadacf728f03dde43442e0f602a578fbd147a07471b9a912bd2a49774d1a4",
+  "models/cardio_best_model_metadata.json": "b07fbb19f0718b870363a665811695ad2feef92d63b8925e395458f7729a458e",
+  "models/cardio_screening_best_model_metadata.json": "9bb263753556584ba75172e68405daa543fe3d770681aa5fe9776a62604da43e",
+  "models/diabetes_best_model_metadata.json": "a042daf84004ac94745b608518eaeefff86d6c94936e258db4fd53e7764f926f",
+  "models/diabetes_screening_best_model_metadata.json": "93e6c5509188578e0640e6957936bcc16c4d7f666ceb875446a5048734b6383a",
+  "models/hypertension_best_model_metadata.json": "d54815587c12cb97770808cf5414c42ba005694125aa30d3eb29c12e246263ff",
+  "models/hypertension_nhanes_best_model_metadata.json": "40dab79735529dcc757c1dde4ca1ae84973cdfaa04652b89a2b2bc1626b06e37",
+  "models/hypertension_nhanes_screening_best_model_metadata.json": "2fbaff46ccc7bcd20aa0e8fa447790b0415962c206dce52cd981eb506ff7f64b",
+  "reports/experiments/calibration_extended/cardio_calibration_extended.json": "4df5634ca5f0bb679997e4dc80819cbb70a311b02cf120cc23df8c7ba210adec",
+  "reports/experiments/calibration_extended/diabetes_calibration_extended.json": "14101d545e08cca3d1e48bb626869313a566120fe4bc7e820c593a2751cd7221",
+  "reports/experiments/calibration_extended/hypertension_calibration_extended.json": "5d63dcd40a887e8559c4f8b3a46017a3b5e558a5775b124c91d7655b0f9da9c8",
+  "reports/experiments/calibration_extended/hypertension_nhanes_calibration_extended.json": "115bd705eb563149c851e3e0ba2ef551e6677e3ef2b3a41d83aef17e62290cf3",
+  "reports/experiments/fairness_extended/cardio_fairness_extended.json": "6b1ede33a27f3ca46a1b133622b9cfd0ea5ad5cc3a19071de8c3c28dc6a2ba75",
+  "reports/experiments/fairness_extended/diabetes_fairness_extended.json": "92ac1facf24ce428421064a255f727ed8649931d7b6c2b3600c39929587903ac",
+  "reports/experiments/fairness_extended/hypertension_fairness_extended.json": "70f6d409d58fbe3bc8ce654c6b49547bcf65b3aacfc71d12c7392d53b5baee0a",
+  "reports/experiments/fairness_extended/hypertension_nhanes_fairness_extended.json": "2a8d407dc9a1e54534af8a4c6aa5bd7aa1f9074d0fb177a036b4315b62419da2",
+  "reports/experiments/label_validity/cardio_label_validity_extended.json": "37d969354895a4ad0217ad795e0d758ef549af575b11c36018334d2ed342f894",
+  "reports/experiments/label_validity/diabetes_label_validity_extended.json": "4b534d05ad4ed1ed89e31140fd03b88a8a6900018bb9d1f5bafee1ddf1aa6acc",
+  "reports/experiments/label_validity/hypertension_label_validity_extended.json": "2446d89cdf34679687c15a6e43a4c4bd1c4acda75fb3bc622df29e57260753f0",
+  "reports/experiments/label_validity/hypertension_nhanes_label_validity_extended.json": "df1649f5059087ea9d5aae6a974942e22740d5076846ebb4a344b60b05218c55",
+  "reports/experiments/robustness_extended/cardio_robustness_extended.json": "210f382ea145d063ac15497329e057440dd9e84a43667643034d822006e4781a",
+  "reports/experiments/robustness_extended/diabetes_robustness_extended.json": "a58bd68c21dc3d25d79302fe889ed541e6d896c24803f5246c11148ac87f3e79",
+  "reports/experiments/robustness_extended/hypertension_nhanes_robustness_extended.json": "4117d8c6280c4bc15d90048c93e68cda3fef12229d03c57220cdfed7ce50d10d",
+  "reports/experiments/robustness_extended/hypertension_robustness_extended.json": "777b3cc8b1eeea96e5e2e8ec17814fd5f08fb3c4ed47739ce55826ba71acdabd",
+  "reports/advanced_evaluation.json": "e1a45eafe7804c86cdb64e5c1a2e3d289c849c7894d68785530f687e6c7da05d",
+  "reports/data_quality_report.json": "039a663c6f794cb195ac206f031aaa1c4e2772192184af86bd586756fa940888",
+  "reports/experiments/health_score_sensitivity/summary.json": "9d5218c7f5afae59c7c05d7936d808136b7ebf1a52183b175a0a24d4d6cf23ed",
+  "reports/experiments/label_noise_experiment/summary.json": "a7352cea38a82c94f33cbd99071c090450f2f62815ea8212efba928a064daa6b",
+  "reports/experiments/repeated_nested_cv/quick/cardio/summary.json": "e75e2c4597e14dd6383ca9c4e1da9c8f0adfb546d14e46ccd985c5f353d3fbcb",
+  "reports/experiments/repeated_nested_cv/quick/cardio_screening/summary.json": "fea81028f2b5d5c2988b562d7d24302a225fd907308980cdb3bd69dc42381794",
+  "reports/experiments/repeated_nested_cv/quick/diabetes/summary.json": "016619df7171abee06ae5026ba46961635376a4dd2e3a38bb74e5f7b5934f415",
+  "reports/experiments/repeated_nested_cv/quick/diabetes_screening/summary.json": "f7d9ff086e8071e437838fe08c3163af966681572c4b241609d9dd613712db23",
+  "reports/experiments/repeated_nested_cv/quick/hypertension/summary.json": "b4c0d42adacb25e51ec9a2bbd68e3c3f2b9dfabece79b80af48c23d705b687e1",
+  "reports/experiments/repeated_nested_cv/quick/hypertension_nhanes_cdc/summary.json": "26b1abc24a1c08f15ec050d491bb9f4822c1dff1b1e99c0ede53404a1015b212",
+  "reports/experiments/repeated_nested_cv/research/cardio/summary.json": "47ff896cbd4d5467f04c9da23a3a16876574f188de41e0ad782abc8433d97a18",
+  "reports/experiments/repeated_nested_cv/research/cardio_screening/summary.json": "94c7e69667d4d48f70c36c5c041992e759e93a2ce8f6ba6abee98d1887722459",
+  "reports/experiments/repeated_nested_cv/research/diabetes/summary.json": "a5fedf5805c20723ee1a998cc4d02b43e259423bd22c30757f6a7ea8a38678d4",
+  "reports/experiments/repeated_nested_cv/research/diabetes_screening/summary.json": "a4b363c77a0f70e489da028d76e6c65be38be05219c26cd3c728300112075b5f",
+  "reports/experiments/repeated_nested_cv/research/hypertension/summary.json": "ae3070a99cd5b6c141e74bebea5ffc790b4eff8e2fab2e7597893bcfbac1be5e",
+  "reports/experiments/repeated_nested_cv/research/hypertension_nhanes/summary.json": "0e9c60184382913f1acf488736c23991666b56bc8168518a8b91caa5cd45f843",
+  "reports/experiments/split_conformal/cardio_screening_split_conformal.json": "901c0b1ab8102db8bf687b6d060384dfff8eacbffabf34b8c79aff8275eb1705",
+  "reports/experiments/split_conformal/cardio_split_conformal.json": "bdc9250c51249ca3ceaf04bc094cab1536518cbae9eb0e17916c7f35107e5f02",
+  "reports/experiments/split_conformal/diabetes_screening_split_conformal.json": "2348b60869401f01f7bad94d612a9b093ba1e8d584cd26502fb3ac96bf5a938c",
+  "reports/experiments/split_conformal/diabetes_split_conformal.json": "514fdba130805a38e3834bc25b823b4a6bc8a9382e701dd044115fa5b85506ff",
+  "reports/experiments/split_conformal/hypertension_nhanes_split_conformal.json": "e4fbd44f393aeb9ce3db006bdeea6c46c83df8164be84d2db0777dac64ac30bc",
+  "reports/experiments/split_conformal/hypertension_split_conformal.json": "7ad43305d552a17e0f0470ef21f49f4895200f82b6fe1080db4a51c76e3035fc",
+  "reports/revision_v2/final_test_results.json": "93edf46824ab346d15c759d099dfe746c360ed3d037748e20d31739d755972f6"
+ },
+ "final_test_run": {
+  "status": "RUN",
+  "passed": 226,
+  "failed": 0,
+  "skipped": 0,
+  "warnings": 0,
+  "seconds": 217.97,
+  "summary_line": "226 passed, 1 warning in 217.97s (0:03:37)",
+  "compileall": "OK",
+  "python": "3.12.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+   "scikit-learn": "1.8.0",
+   "pandas": "2.3.3",
+   "numpy": "2.4.1"
+  },
+  "timestamp_utc": "2026-11-28T16:21:38Z",
+  "command": "python -m compileall -q src app run_app.py; pytest -q",
+  "baseline_before_revision": "128 passed, 90 warnings in 28.76s"
+ }
+}

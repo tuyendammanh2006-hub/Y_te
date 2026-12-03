@@ -1,0 +1,7 @@
+variant,n_domain,events_unweighted,prevalence_unweighted,prevalence_weighted_WTMEC4YR,ci95_lower,ci95_upper,df,note
+A_measured_elevated_single_exam (primary),11335,4204.0,0.37088663431848257,0.34112820045282966,0.32334287254409516,0.35891352836156415,33.0,Taylor linearization; BPQ domain = adults with a valid BPQ020 answer
+B_self_reported_told_hypertension_BPQ020,11317,3874.0,0.3423168684280286,0.3025258077519051,0.28458137791891597,0.3204702375848942,33.0,Taylor linearization; BPQ domain = adults with a valid BPQ020 answer
+C_current_antihypertensive_medication_BPQ050A,11317,2976.0,0.2629672174604577,0.22893356204909215,0.20953783943919646,0.24832928465898785,33.0,Taylor linearization; BPQ domain = adults with a valid BPQ020 answer
+D_measured_elevated_OR_on_medication,11317,5428.0,0.47963241141645313,0.44495385877542654,0.42299099601129375,0.4669167215395593,33.0,Taylor linearization; BPQ domain = adults with a valid BPQ020 answer
+E_measured_elevated_OR_told_hypertension,11317,5816.0,0.5139171158434214,0.47743413455520073,0.45591839043388327,0.4989498786765182,33.0,Taylor linearization; BPQ domain = adults with a valid BPQ020 answer
+"crosstab_measured_vs_told (JSON keys: outer=told 0/1, inner=measured 0/1)",11317,,,,,,,"{""0"": {""0"": 5501, ""1"": 1942}, ""1"": {""0"": 1618, ""1"": 2256}}"
